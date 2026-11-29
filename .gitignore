@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.db
+*.db-journal
+.DS_Store
+.idea/
+docs/
+.cache/
+fx_debug/

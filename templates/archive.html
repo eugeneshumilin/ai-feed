@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Архив — {{ site_title }}{% endblock %}
+{% block content %}
+  <h1>Архив</h1>
+  <ul class="archive">
+    {% for day in days %}
+      <li><a href="{{ root }}/days/{{ day.date }}.html">{{ day.human }}</a> <span class="count">{{ day['items'] | length }}</span></li>
+    {% else %}
+      <li class="empty">Пока пусто.</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

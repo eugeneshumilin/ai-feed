@@ -1,0 +1,65 @@
+name: Ежедневная публикация
+
+on:
+  schedule:
+    - cron: "52 16 * * *"  # 19:52 по Москве
+  workflow_dispatch: {}
+
+permissions:
+  contents: write  # сохранить данные в репозиторий
+  pages: write     # опубликовать сайт
+  id-token: write
+
+concurrency:
+  group: ai-feed
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Кэш видео
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: media-${{ github.run_id }}
+          restore-keys: media-
+
+      - name: Сбор → отбор и перевод → сайт и Telegram
+        env:
+          X_USERNAME: ${{ secrets.X_USERNAME }}
+          X_COOKIES: ${{ secrets.X_COOKIES }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_TITLE: ${{ vars.SITE_TITLE }}
+        run: python -m src.main daily
+
+      - name: Сохранить данные
+        run: |
+          git config user.name "ai-feed-bot"
+          git config user.email "ai-feed-bot@users.noreply.github.com"
+          git add data assets
+          git diff --cached --quiet || git commit -m "Публикация $(date -u +'%Y-%m-%d')"
+          git pull --rebase && git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4

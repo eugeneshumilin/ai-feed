@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}{{ day.human }} — {{ site_title }}{% endblock %}
+{% block content %}
+  <section class="day">
+    <h1>{{ day.human }}</h1>
+    {% for it in day['items'] %}{% include "_card.html" %}{% endfor %}
+  </section>
+  <p class="more"><a href="{{ root }}/index.html">← На главную</a></p>
+{% endblock %}

@@ -1,0 +1,63 @@
+# Список источников — правьте свободно.
+# Аккаунты X указываются без @.
+
+# Аккаунты X разбиты на группы — так они и показываются в списке источников на сайте.
+x:
+  Компании:
+    - OpenAI
+    - AnthropicAI
+    - GoogleDeepMind
+    - SpaceXSI  # бывший @xai → @SpaceXAI → @SpaceXSI
+    - AIatMeta
+    - MistralAI
+    - huggingface
+    - deepseek_ai
+    - Alibaba_Qwen
+    - perplexity_ai
+  Руководители:
+    - sama
+    - gdb
+    - DarioAmodei
+    - demishassabis
+    - mustafasuleyman
+    - sundarpichai
+    - satyanadella
+    - AravSrinivas
+    - ClementDelangue
+    - kevinweil
+  Исследователи и инженеры:
+    - karpathy
+    - ylecun
+    - AndrewYNg
+    - JeffDean
+    - ilyasut
+    - polynoamial
+    - jackclarkSF
+    - drfeifei
+    - soumithchintala
+    - OfficialLoganK
+    - alexalbert__
+  Аналитики и обозреватели:
+    - emollick
+    - simonw
+    - swyx
+    - _akhaliq
+
+# Аккаунты Bluesky (у каждого профиля есть бесплатный RSS)
+bluesky: []
+  # - simonwillison.net
+
+# RSS блогов. Адреса проверим при первом запуске.
+rss:
+  - name: OpenAI
+    url: https://openai.com/news/rss.xml
+  - name: Google DeepMind
+    url: https://deepmind.google/blog/rss.xml
+  - name: Hugging Face
+    url: https://huggingface.co/blog/feed.xml
+
+# Запасные Nitter-инстансы на случай, если основной сбор из X сломался.
+# Живут нестабильно — список придётся иногда обновлять.
+nitter:
+  - https://nitter.mizuki.st
+  - https://nitter.mie.foundation

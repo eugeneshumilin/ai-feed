@@ -1,0 +1,348 @@
+[
+  {
+    "id": "x:2126279257894912426",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "If Google open sources neon it’s GG",
+    "url": "https://x.com/ClementDelangue/status/2126279257894912426",
+    "created_at": "2026-11-27T11:37:34+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126281598517576049",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "I just had Neon audit our codebase for subtle sabotage by Anthropic models.\n\n\n\nIt found Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.\n\n\n\nSilently imposing your ideology on paying customers' products (in this case making it harder for people to find a spouse) is despicable hubris.\n\n\nBOOTOSHI 👑 (@KingBootoshi)\n\nthis is fucking crazy LMAOOOO\n\n\n\nInstead of 'denying' ML research Claude models purposefully sabotage you\n\n\n\nabsolutely ridiculous\n\n\n\ni feel like this is worse than saying no.\n\n\n\n— http://nitter.mizuki.st/KingBootoshi/status/2126161398187389140#m",
+    "url": "https://x.com/ClementDelangue/status/2126281598517576049",
+    "created_at": "2026-11-27T11:46:52+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126292459265442028",
+    "source": "x",
+    "author_handle": "MistralAI",
+    "author_name": "Mistral AI",
+    "text": "5 of our models rank in the top 40 for transcription accuracy on @ArtificialAnlys.\n\n\n\nEnglish, French, Japanese, Hungarian, Turkish. Every word, transcribed by Voxtral.\n\n\n\nTranscription you can trust. 🤝\n\nartificialanalysis.ai/speech…\n\n\nVideo",
+    "url": "https://x.com/MistralAI/status/2126292459265442028",
+    "created_at": "2026-11-27T12:30:01+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2126230619227148288%2Fimg%2FZCb0rHU2lDeCyx_O.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1996905418065375232%2FmzwynOLB_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126297205128511913",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "GigaSpeech 3 is out !\n\n\n\n5 arabic dialects, 39k hours by teams at SJTU / X-Lance @Yif_Yang @SeasaltAI\n\n\n\nwebdataset format, one line of python to load or stream the data\n\n\n\nhuggingface.co/datasets/spee…\n\nLink\n\n\n\n\n\nspeechcolab/gigaspeech3 · Datasets at Hugging Face\n\nDataset. Explore, preview and download it on Hugging Face.\nhuggingface.co",
+    "url": "https://x.com/huggingface/status/2126297205128511913",
+    "created_at": "2026-11-27T12:48:53+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/card_img%2F2125526921500905472%2FbJF-Zbk7%3Fformat%3Djpg%26name%3D800x419"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1991559933473497089%2FmbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126301892955308187",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "I love the fact that AMD is making the distribution of kernels really easy! 🔥\n\n\n\nWith two new kernels today\n\n\n\nhf.co/amd/kernels",
+    "url": "https://x.com/huggingface/status/2126301892955308187",
+    "created_at": "2026-11-27T13:07:30+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/media%2FHYIkOlqXkAAYxcL.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1991559933473497089%2FmbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126305373607113184",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "Same here. Using Neon instead of Opus 5.5 now. Wild.\n\n\nDHH (@dhh)\n\nThis has held up all week, so now Neon is my default driver for anything to do with systems work and optimization. It's the first model I install on a new machine. It's simply incredible. Should be a real sputnik moment for everyone else in the industry.\n\n\n\n— http://nitter.mizuki.st/dhh/status/2126235569873399828#m",
+    "url": "https://x.com/demishassabis/status/2126305373607113184",
+    "created_at": "2026-11-27T13:21:20+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126315113565097985",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "Your LLM might be overkill.\n\n\n\n@michellechen of @Cloudflare on the path from serving giant models to training small decision models, with a CI triage demo that uses fewer calls and tokens.\n\n\n\nFull Code Summit talk:\n\npiped.video/cYcYfM9Mvwo",
+    "url": "https://x.com/swyx/status/2126315113565097985",
+    "created_at": "2026-11-27T14:00:02+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYIUTECWEAASzug.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126316605621555603",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "Excited to announce that @huggingface is joining the largest post-training competition ever!\n\n\n\nSign up now at whitecircle.com/halo/competi…\n\n\n\nHugging Face is bringing two tracks to the competition:\n\n- Improve Halo's integration with the Hugging Face ecosystem: github.com/whitecircle/halo\n\n- Showcase the best model you can post-train\n\n\n\nDetails:\n\n- Tracks from 13 leading AI companies\n\n- $1.5m in compute for participants\n\n- $200k+ in cash prizes\n\n- Join solo or in a team of up to four\n\n- Online, worldwide, Dec 1–10\n\n\n\nCan't wait to see what you build!\n\n\nVideo",
+    "url": "https://x.com/ClementDelangue/status/2126316605621555603",
+    "created_at": "2026-11-27T14:05:58+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126315575102042112/img/J0wYgH0WAxO4f4Zf.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126317456637747608",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "Llama can now run multiple models simultaneously 🦙\n\n\n\nMix-and-match different models for your complex workflows 🤝\n\n\nVideo",
+    "url": "https://x.com/huggingface/status/2126317456637747608",
+    "created_at": "2026-11-27T14:09:21+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2126316361290756096%2Fimg%2FWRZmNbSL_9MAx61q.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1991559933473497089%2FmbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126319136766611630",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "Excited to join White Circle's post-training competition with two Hugging Face tracks! 🤗\n\n\n\nBring us your best post-trained models or help level up Halo's Hugging Face integrations. \n\n$1.5M in compute, $200k+ in prizes, Dec 1–10. \n\nSee you there!\n\n\nWhite Circle (@whitecircle)\n\nExcited to announce that @huggingface is joining the largest post-training competition ever!\n\n\n\nSign up now at whitecircle.com/halo/competi…\n\n\n\nHugging Face is bringing two tracks to the competition:\n\n- Improve Halo's integration with the Hugging Face ecosystem: github.com/whitecircle/halo\n\n- Showcase the best model you can post-train\n\n\n\nDetails:\n\n- Tracks from 13 leading AI companies\n\n- $1.5m in compute for participants\n\n- $200k+ in cash prizes\n\n- Join solo or in a team of up to four\n\n- Online, worldwide, Dec 1–10\n\n\n\nCan't wait to see what you build!\n\n\nVideo\n\n  \n\n\n\n\n\n— http://nitter.mie.foundation/whitecircle/status/2126316605621555603#m",
+    "url": "https://x.com/huggingface/status/2126319136766611630",
+    "created_at": "2026-11-27T14:16:01+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2126315575102042112%2Fimg%2FJ0wYgH0WAxO4f4Zf.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1991559933473497089%2FmbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126322165364719677",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "Distillation is good and healthy in AI. It's one of the few things limiting extreme concentration of power, capabilities and wealth (and very similar to how AI companies got successful distilling the web). Great to see @Google promoting it!",
+    "url": "https://x.com/huggingface/status/2126322165364719677",
+    "created_at": "2026-11-27T14:28:04+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/media%2FHYI2fdUXIAAs4Kn.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1991559933473497089%2FmbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126323962774945958",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "Releasing a @thinkymachines harness adapter for @pidotdev ! 🤗 \n\n\n\nWith `low` reasoning mode, it achieves the same accuracy as the base model, with an average of ~40% less output tokens per solved task!\n\n\n\nTrained with RL using @huggingface TRL's AsyncGRPOTrainer, in the open: harness-hub-community-adapte… \n\n\n\nhuggingface.co/harness-hub/I… \n\n\n\nMore adapters, trained on much more difficult RL tasks, covering more harnesses and thinking modes, coming in the next days. Let's build this in the open 🔥",
+    "url": "https://x.com/huggingface/status/2126323962774945958",
+    "created_at": "2026-11-27T14:35:12+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/media%2FHYI2rjcbEAAHiPl.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1991559933473497089%2FmbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126329405093867686",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "There's something happening with post-training! People are starting to realize you can post-train open-source model to frontier on your tasks and constraints at a fraction of the cost of generalist black-box APIs. Let's go!\n\n\nWhite Circle (@whitecircle)\n\nExcited to announce that @huggingface is joining the largest post-training competition ever!\n\n\n\nSign up now at whitecircle.com/halo/competi…\n\n\n\nHugging Face is bringing two tracks to the competition:\n\n- Improve Halo's integration with the Hugging Face ecosystem: github.com/whitecircle/halo\n\n- Showcase the best model you can post-train\n\n\n\nDetails:\n\n- Tracks from 13 leading AI companies\n\n- $1.5m in compute for participants\n\n- $200k+ in cash prizes\n\n- Join solo or in a team of up to four\n\n- Online, worldwide, Dec 1–10\n\n\n\nCan't wait to see what you build!\n\n\nVideo\n\n  \n\n\n\n\n\n— http://nitter.mizuki.st/whitecircle/status/2126316605621555603#m",
+    "url": "https://x.com/ClementDelangue/status/2126329405093867686",
+    "created_at": "2026-11-27T14:56:50+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126315575102042112/img/J0wYgH0WAxO4f4Zf.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126337755378581803",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "You can just make a looped transformer without training.\n\n\n\nI took a frozen Qwen3-0.6B and ran 3 layers twice, half a step per pass. On ARC-Easy, accuracy went up without changing wieghts.\n\n\n\nAll based on \"Training-Free Looped Transformers\" by @lzchen_ut  and co.\n\n\n\nThis is super easy to hack on and have fun with so try it out.\n\n\n\nhere's the code: huggingface.co/buckets/burte…\n\n\n\nand a fun video with a friendly voice.\n\n\nVideo",
+    "url": "https://x.com/huggingface/status/2126337755378581803",
+    "created_at": "2026-11-27T15:30:00+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2126301585244319744%2Fimg%2FYiYOpOKB34q4XrHw.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1991559933473497089%2FmbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126345004746707119",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "It may not last for long, but for now you need some level of expertise in a subject to use AI for novel discoveries. It is just too easy to produce exciting results from the models that fail because you don’t know the checks to run or wider context or can’t “smell” a problem.\n\n\nHarsha G. (@harshaog)\n\nAs much as I'd love this to be true: the Indus script has NOT been \"cracked\" 🧵\n\n\n\nWe downloaded the paper's code and ran it. \n\n\n\nThen we swapped Tamil for Japanese, a language with no known link to the Indus.\n\n\n\nThe code \"decoded\" the seals in Japanese too.\n\n\n\nMore details below:\n\n\n\n\n\n— http://nitter.mizuki.st/harshaog/status/2126184882095177897#m",
+    "url": "https://x.com/emollick/status/2126345004746707119",
+    "created_at": "2026-11-27T15:58:49+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYG53upX0AAOFyh.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126352854394790172",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "google has a new tibo, spawning just as neon is the hottest frontier model in the world. banked resets and all\n\n\n\nthis is a completely revitalized GDM unlike which we have not seen since basically Gemini 2.5 in my memory. writeup coming @latentspacepod but basically the # of frontier and near-frontier labs has ~doubled every year since 2023 and that’s by far the biggest existence disproof that the bitter lesson is the sole determinant of ai industrial economics. @saranormous calls it model neurodiversity and basically its the single most impt macro factor driving the life/death of agent labs and ai engineering.\n\n\nEliza Huang (@eliza_huang)\n\nwow, didn’t expect a hello world to hit 50k+ views and take me past 1k followers 🥹\n\n\n\nto give thanks: i’m cooking up banked reset & fixing papercuts 🧚🏻‍♀️\n\n\n\nhow can @antigravity be improved?\n\n\n\n\n\n— http://nitter.mizuki.st/eliza_huang/status/2125509510630678798#m",
+    "url": "https://x.com/swyx/status/2126352854394790172",
+    "created_at": "2026-11-27T16:30:00+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HX9TiGqakAAOJ88.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126358533386190905",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Extremely satisfying to watch\n\n\nJeff Grimes (@jeffgrimes9)\n\nPerplexity made this domino art scene with code only - no 3D software, physics library, reference assets, or generative media models.\n\n\n\nIt wrote a C++ path tracer that uses Embree for ray intersection, a rigid-body solver that advances 10,930 dominoes in steps of 1/4,800 of a second, and a modal synthesizer that computes the sound of 76,826 collisions from the solver's contact log.\n\n\n\nAll 1,590 frames were rendered at 1080p across 60 parallel sandboxes.\n\n\nVideo\n\n  \n\n\n\n\n\n— http://nitter.mizuki.st/jeffgrimes9/status/2126356401568231871#m",
+    "url": "https://x.com/AravSrinivas/status/2126358533386190905",
+    "created_at": "2026-11-27T16:52:34+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126352288331821056/img/pPmc05p6VoWrspcJ.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126379252665004391",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Simulations let you close the loop faster without waiting for real world feedback. Perplexity Computer is getting really good at practical simulations that matter for business owners.\n\n\nJeff Grimes (@jeffgrimes9)\n\nA DTC e-commerce business built an unboxing simulator with Perplexity.\n\n\n\nIt's a 3D interactive app that visualizes a customer's experience unboxing their product, with the ability to redesign the packaging, showing updated materials cost.\n\n\n\nBuilt in Three.js with Rapier physics. Every item and sound effect was generated in code.\n\n\nVideo\n\n  \n\n\n\n\n\n— http://nitter.mizuki.st/jeffgrimes9/status/2124574047996645884#m",
+    "url": "https://x.com/AravSrinivas/status/2126379252665004391",
+    "created_at": "2026-11-27T18:14:54+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2124573351322763264/img/cBhdhcAv7-BwtIQf.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126380579512057911",
+    "source": "x",
+    "author_handle": "jackclarkSF",
+    "author_name": "Jack Clark",
+    "text": "Article\n\n\n\n\n\nMachine architecture and the objectivity crisis of Machine Hermeneutics \n\nOne implication of the science acceleration of AI systems is the need for us as people to invest more effort into making sense of machine-driven scientific advances. I think this will lead to a new",
+    "url": "https://x.com/jackclarkSF/status/2126380579512057911",
+    "created_at": "2026-11-27T18:20:11+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYJr1ynbMAADqfH.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/726446881547517952/ULhSTKxN_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126405537600581692",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "ah my aie talk is out! 🧡🧡\n\n\nAI.Engineer (@aiDotEngineer)\n\nYour LLM might be overkill.\n\n\n\n@michellechen of @Cloudflare on the path from serving giant models to training small decision models, with a CI triage demo that uses fewer calls and tokens.\n\n\n\nFull Code Summit talk:\n\npiped.video/cYcYfM9Mvwo\n\n\n\n\n\n— http://nitter.mizuki.st/aiDotEngineer/status/2126315113565097985#m",
+    "url": "https://x.com/swyx/status/2126405537600581692",
+    "created_at": "2026-11-27T19:59:21+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYIUTECWEAASzug.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126412288320213496",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity is quietly turning into the workspace that business owners are using to build their brand and marketing in today’s world that’s all about fast tinkering and iteration.\n\n\nJeff Grimes (@jeffgrimes9)\n\nPerplexity built a brand motion studio that turns static product images into an animated lookbook.\n\n\n\nOne example of how Perplexity makes it easy for businesses to grow their brand presence on social media with engaging visuals.\n\n\nVideo\n\n  \n\n\n\n\n\n— http://nitter.mizuki.st/jeffgrimes9/status/2126406728543842410#m",
+    "url": "https://x.com/AravSrinivas/status/2126412288320213496",
+    "created_at": "2026-11-27T20:26:11+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126406384229224448/img/vV9FyR-uPfA7Zeog.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126412600816943385",
+    "source": "x",
+    "author_handle": "mustafasuleyman",
+    "author_name": "Mustafa Suleyman",
+    "text": "Article\n\n\n\n\n\nAI Containment: 10 practical steps\n\nThis was the year AI agents started testing the walls. It was a warning shot. There's understandably a lot of talk about the dangers ahead. But we now need to focus on the practical engineering that",
+    "url": "https://x.com/mustafasuleyman/status/2126412600816943385",
+    "created_at": "2026-11-27T20:27:25+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYKIfa0akAAGNUJ.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  }
+]

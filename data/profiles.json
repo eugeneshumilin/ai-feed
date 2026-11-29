@@ -1,0 +1,212 @@
+{
+  "mistralai": {
+    "handle": "MistralAI",
+    "name": "Mistral AI",
+    "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_400x400.jpg",
+    "avatar_local": "assets/avatars/MistralAI-300b0c0402.jpg"
+  },
+  "huggingface": {
+    "handle": "huggingface",
+    "name": "Hugging Face",
+    "avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_400x400.jpg",
+    "avatar_local": "assets/avatars/huggingface-11eb0609f8.jpg"
+  },
+  "demishassabis": {
+    "handle": "demishassabis",
+    "name": "Demis Hassabis",
+    "avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "avatar_local": "assets/avatars/demishassabis-cf169ffb19.jpg"
+  },
+  "aravsrinivas": {
+    "handle": "AravSrinivas",
+    "name": "Aravind Srinivas",
+    "avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "avatar_local": "assets/avatars/AravSrinivas-b1f964137b.jpg"
+  },
+  "clementdelangue": {
+    "handle": "ClementDelangue",
+    "name": "clem 🤗",
+    "avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "avatar_local": "assets/avatars/ClementDelangue-dc4bd57f0a.png"
+  },
+  "ylecun": {
+    "handle": "ylecun",
+    "name": "Yann LeCun",
+    "avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "avatar_local": "assets/avatars/ylecun-06016c8b8f.jpg"
+  },
+  "jackclarksf": {
+    "handle": "jackclarkSF",
+    "name": "Jack Clark",
+    "avatar": "https://pbs.twimg.com/profile_images/726446881547517952/ULhSTKxN_400x400.jpg",
+    "avatar_local": "assets/avatars/jackclarkSF-a5dccb4346.jpg"
+  },
+  "officiallogank": {
+    "handle": "OfficialLoganK",
+    "name": "Logan Kilpatrick",
+    "avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
+    "avatar_local": "assets/avatars/OfficialLoganK-ff4b7aaec6.jpg"
+  },
+  "emollick": {
+    "handle": "emollick",
+    "name": "Ethan Mollick",
+    "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "avatar_local": "assets/avatars/emollick-ceb0d0c94a.jpg"
+  },
+  "simonw": {
+    "handle": "simonw",
+    "name": "Simon Willison",
+    "avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "avatar_local": "assets/avatars/simonw-ab00551f56.jpg"
+  },
+  "swyx": {
+    "handle": "swyx",
+    "name": "swyx",
+    "avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "avatar_local": "assets/avatars/swyx-51966696f6.jpg"
+  },
+  "openai": {
+    "handle": "OpenAI",
+    "name": "OpenAI",
+    "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
+    "avatar_local": "assets/avatars/OpenAI-66698e9881.jpg"
+  },
+  "anthropicai": {
+    "handle": "AnthropicAI",
+    "name": "Anthropic",
+    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_400x400.jpg",
+    "avatar_local": "assets/avatars/AnthropicAI-21a2c1d930.jpg"
+  },
+  "googledeepmind": {
+    "handle": "GoogleDeepMind",
+    "name": "Google DeepMind",
+    "avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_400x400.jpg",
+    "avatar_local": "assets/avatars/GoogleDeepMind-8082a27e3b.jpg"
+  },
+  "aiatmeta": {
+    "handle": "AIatMeta",
+    "name": "AI at Meta",
+    "avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_400x400.png",
+    "avatar_local": "assets/avatars/AIatMeta-6181b80638.png"
+  },
+  "deepseek_ai": {
+    "handle": "deepseek_ai",
+    "name": "DeepSeek",
+    "avatar": "https://pbs.twimg.com/profile_images/1717417613775757312/Uk1zNOj4_400x400.jpg",
+    "avatar_local": "assets/avatars/deepseek_ai-43daf57967.jpg"
+  },
+  "alibaba_qwen": {
+    "handle": "Alibaba_Qwen",
+    "name": "Qwen",
+    "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_400x400.jpg",
+    "avatar_local": "assets/avatars/Alibaba_Qwen-8f6e44bf55.jpg"
+  },
+  "perplexity_ai": {
+    "handle": "perplexity_ai",
+    "name": "Perplexity",
+    "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_400x400.jpg",
+    "avatar_local": "assets/avatars/perplexity_ai-d980a35f83.jpg"
+  },
+  "sama": {
+    "handle": "sama",
+    "name": "Sam Altman",
+    "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
+    "avatar_local": "assets/avatars/sama-e04eed45ad.jpg"
+  },
+  "gdb": {
+    "handle": "gdb",
+    "name": "Greg Brockman",
+    "avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "avatar_local": "assets/avatars/gdb-22506d784f.jpg"
+  },
+  "darioamodei": {
+    "handle": "DarioAmodei",
+    "name": "Dario Amodei",
+    "avatar": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_400x400.jpg",
+    "avatar_local": "assets/avatars/DarioAmodei-03e9d791e1.jpg"
+  },
+  "mustafasuleyman": {
+    "handle": "mustafasuleyman",
+    "name": "Mustafa Suleyman",
+    "avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_400x400.jpg",
+    "avatar_local": "assets/avatars/mustafasuleyman-fd6b460786.jpg"
+  },
+  "sundarpichai": {
+    "handle": "sundarpichai",
+    "name": "Sundar Pichai",
+    "avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
+    "avatar_local": "assets/avatars/sundarpichai-f920114857.jpg"
+  },
+  "satyanadella": {
+    "handle": "satyanadella",
+    "name": "Satya Nadella",
+    "avatar": "https://pbs.twimg.com/profile_images/1221837516816306177/_Ld4un5A_400x400.jpg",
+    "avatar_local": "assets/avatars/satyanadella-22c1d96e77.jpg"
+  },
+  "kevinweil": {
+    "handle": "kevinweil",
+    "name": "Kevin Weil 🇺🇸",
+    "avatar": "https://pbs.twimg.com/profile_images/536369378632032256/fleA5Ipm_400x400.jpeg",
+    "avatar_local": "assets/avatars/kevinweil-6c4e86a652.jpg"
+  },
+  "karpathy": {
+    "handle": "karpathy",
+    "name": "Andrej Karpathy",
+    "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg",
+    "avatar_local": "assets/avatars/karpathy-f2cb6ec4c3.jpg"
+  },
+  "andrewyng": {
+    "handle": "AndrewYNg",
+    "name": "Andrew Ng",
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_400x400.jpg",
+    "avatar_local": "assets/avatars/AndrewYNg-7a40924bef.jpg"
+  },
+  "jeffdean": {
+    "handle": "JeffDean",
+    "name": "Jeff Dean",
+    "avatar": "https://pbs.twimg.com/profile_images/935325968280907776/AcBo6zJc_400x400.jpg",
+    "avatar_local": "assets/avatars/JeffDean-527feaa83e.jpg"
+  },
+  "ilyasut": {
+    "handle": "ilyasut",
+    "name": "Ilya Sutskever",
+    "avatar": "https://pbs.twimg.com/profile_images/1961115716889030656/We74zmE-_400x400.jpg",
+    "avatar_local": "assets/avatars/ilyasut-fb7cc30919.jpg"
+  },
+  "drfeifei": {
+    "handle": "drfeifei",
+    "name": "Fei-Fei Li",
+    "avatar": "https://pbs.twimg.com/profile_images/841385099799085056/R1iX4QGX_400x400.jpg",
+    "avatar_local": "assets/avatars/drfeifei-08498fe8a0.jpg"
+  },
+  "soumithchintala": {
+    "handle": "soumithchintala",
+    "name": "Soumith Chintala",
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_400x400.jpg",
+    "avatar_local": "assets/avatars/soumithchintala-8a0b5c72c0.jpg"
+  },
+  "alexalbert__": {
+    "handle": "alexalbert__",
+    "name": "Alex Albert",
+    "avatar": "https://pbs.twimg.com/profile_images/2121116984746377216/03T2yozR_400x400.jpg",
+    "avatar_local": "assets/avatars/alexalbert__-30f982d7ca.jpg"
+  },
+  "_akhaliq": {
+    "handle": "_akhaliq",
+    "name": "AK",
+    "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_400x400.jpg",
+    "avatar_local": "assets/avatars/_akhaliq-c278af3657.jpg"
+  },
+  "spacexsi": {
+    "handle": "SpaceXSI",
+    "name": "SpaceX Super Intelligence",
+    "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_400x400.jpg",
+    "avatar_local": "assets/avatars/SpaceXSI-feb56c7928.jpg"
+  },
+  "polynoamial": {
+    "handle": "polynoamial",
+    "name": "Noam Brown",
+    "avatar": "https://pbs.twimg.com/profile_images/1872883170292457472/8ywVGO5M_400x400.jpg",
+    "avatar_local": "assets/avatars/polynoamial-2515df55bb.jpg"
+  }
+}

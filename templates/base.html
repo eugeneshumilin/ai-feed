@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ site_title }}{% endblock %}</title>
+  <meta name="description" content="Главные новости AI-индустрии из соцсетей — с переводом на русский">
+  <link rel="stylesheet" href="{{ root }}/static/style.css">
+  <link rel="alternate" type="application/rss+xml" title="{{ site_title }}" href="{{ root }}/feed.xml">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wide">
+      <a class="logo" href="{{ root }}/index.html">🤖 {{ site_title }}</a>
+      <nav>
+        <a href="{{ root }}/archive.html">Архив</a>
+        {% if telegram %}<a href="https://t.me/{{ telegram }}">Telegram</a>{% endif %}
+        <a href="{{ root }}/feed.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wide layout">
+    <aside class="sidebar">
+      {% include "_sources.html" %}
+    </aside>
+    <main class="content">
+      <div class="filter-bar" hidden>
+        <span class="fb-label">Фильтр:</span>
+        <span class="fb-text"></span>
+        <button type="button" class="fb-reset">Сбросить</button>
+      </div>
+      <p class="filter-empty" hidden>
+        У выбранных авторов нет постов на этой странице.
+        Загляните в <a href="{{ root }}/archive.html">архив</a> или <button type="button" class="fb-reset linklike">сбросьте фильтр</button>.
+      </p>
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+
+  <footer class="wide site-footer">
+    Посты принадлежат их авторам. Перевод и комментарии сделаны автоматически с помощью LLM —
+    сверяйтесь с оригиналом.
+  </footer>
+
+  <script src="{{ root }}/static/filter.js"></script>
+  <script>
+    // На широком экране список источников всегда раскрыт, на телефоне — свёрнут
+    (function () {
+      var d = document.querySelector("details.sources");
+      var mq = window.matchMedia("(min-width: 960px)");
+      function sync() { if (d) d.open = mq.matches; }
+      sync();
+      mq.addEventListener("change", sync);
+    })();
+  </script>
+</body>
+</html>

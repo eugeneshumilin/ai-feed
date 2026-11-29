@@ -1,0 +1,28 @@
+<details class="sources">
+  <summary>Источники · {{ sources_count }}<span class="sum-active"></span></summary>
+  <p class="src-hint">Нажмите на автора, чтобы оставить в ленте только его посты. Можно выбрать нескольких.</p>
+  {% for g in sources %}
+    <section class="src-group">
+      <h3><button type="button" class="src-group-toggle" title="Выбрать всю группу">{{ g.title }}</button></h3>
+      <ul>
+        {% for s in g['items'] %}
+          <li>
+            <button type="button" class="src-btn" data-src="{{ s.key }}" aria-pressed="false" title="{{ s.name }} — {{ s.sub }}">
+              {% if s.avatar_local %}
+                <img class="src-avatar" src="{{ root }}/{{ s.avatar_local }}" alt="" loading="lazy">
+              {% else %}
+                <span class="src-avatar" style="background: {{ s.handle | avatar_color }}">{{ s.name[:1] | upper }}</span>
+              {% endif %}
+              <span class="src-text">
+                <span class="src-name">{{ s.name }}</span>
+                <span class="src-sub">{{ s.sub }}</span>
+              </span>
+              <span class="src-count"></span>
+            </button>
+            <a class="src-link" href="{{ s.url }}" target="_blank" rel="noopener" title="Открыть профиль">↗</a>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+</details>

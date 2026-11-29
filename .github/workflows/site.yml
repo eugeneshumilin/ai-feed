@@ -1,0 +1,57 @@
+name: Пересборка сайта
+
+# Запускается, когда вы меняете оформление, код или список источников,
+# чтобы изменения появились на сайте сразу, а не со следующей ежедневной публикацией.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "templates/**"
+      - "static/**"
+      - "src/**"
+      - "config/**"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ai-feed
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Кэш видео
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: media-${{ github.run_id }}
+          restore-keys: media-
+
+      - name: Сборка сайта
+        env:
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_TITLE: ${{ vars.SITE_TITLE }}
+        run: python -m src.main site
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4

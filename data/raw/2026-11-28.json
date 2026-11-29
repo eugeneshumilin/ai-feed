@@ -1,0 +1,554 @@
+[
+  {
+    "id": "x:2126429989377867910",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "过去几个月，OpenAI 和 Anthropic 天天跑去华盛顿哭诉中国实验室搞“模型蒸馏攻击”——Anthropic 甚至晒出自己端掉了 24,000 个违规账号组成的“九头蛇集群”，连阿里都被点名扯进 5,000 个账号的风波。结果两小时前，硅谷最尴尬的背刺来了——\n\n​网友突然发现，就在那两家把“反蒸馏”炒成国家安全生死战的同时，同为美国巨头的谷歌云（Google Cloud）官网上，竟然堂而皇之挂着并推广着一份《如何蒸馏模型》的官方指南。\n\n​吃瓜不嫌事大的 Hugging Face CEO（Clem Delangue） 立刻冲上 X 贴脸开大，甩出一条注定载入 2026 年 AI 史册的毒舌神评：“Distillation is good and healthy in AI. It's one of the few things limiting extreme concentration of power, capabilities and wealth (and very similar to how AI companies got successful distilling the web). Great to see Google promoting it!（蒸馏在 AI 领域既有益又健康。它是少数能限制权力、能力和财富极端集中的方式之一——而且跟 AI 公司当年靠‘蒸馏整个互联网’发家如出一辙。很高兴看到谷歌在推广它！）”\n\n​那个括号里的补刀简直杀人诛心：当初闭源巨头不打招呼扒光全人类网页、把人类智慧“蒸馏”进万亿估值的大模型里时，喊的是技术进步；现在轮到别人学一下它们的输出，转头就喊抓贼。同样是站在金字塔顶端的巨头，谷歌教人蒸馏、OpenAI 拼命封号，你站“蒸馏反垄断”派，还是觉得辛辛苦苦烧百亿算力训的模型本来就不该被白嫖？",
+    "url": "https://x.com/ylecun/status/2126429989377867910",
+    "created_at": "2026-11-27T21:36:31+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126434025292144821",
+    "source": "x",
+    "author_handle": "OfficialLoganK",
+    "author_name": "Logan Kilpatrick",
+    "text": "I’ve onboarded a few non-tech family members to @instinct over the last week, it’s crazy how fast people just get it, time to value for good agent experiences in 2027 is going to be minutes or less.\n\n\n\nAnd it is retentive because you don’t need a new app. Texting for the win!",
+    "url": "https://x.com/OfficialLoganK/status/2126434025292144821",
+    "created_at": "2026-11-27T21:52:33+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126439722746785869",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "A future where people build whatever they want for themselves is exciting and worth creating. Perplexity is going to do that.\n\n\nCameron Stow (@cameronstow)\n\nI’ve been building a mobile pixel art rpg game using Perplexity teammates. \n\n\n\nI have a game developer teammate who spins up Computer sessions and subagents for art, storytelling, game mechanics, etc. \n\n\n\nI lead on art direction, story arc, gameplay decisions and my teammate does the rest, building different parts in parallel, reviewing, and improving autonomously. \n\n\n\nIt’s crazy that we can now create custom games around super niche personal interests. Like pirates and a knights templar legend.\n\n\n\nSo far, the game works on desktop and mobile browser, eventually plan to see if i can get it in the app store.\n\n\nVideo\n\n  \n\n\n\n\n\n— http://nitter.mizuki.st/cameronstow/status/2126422458232107223#m",
+    "url": "https://x.com/AravSrinivas/status/2126439722746785869",
+    "created_at": "2026-11-27T22:15:11+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126422353047326721/img/1D0aZ3mWtKhP7Nli.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126442118940155936",
+    "source": "x",
+    "author_handle": "mustafasuleyman",
+    "author_name": "Mustafa Suleyman",
+    "text": "This is actually bonkers.\n\n\n\nAre we in the singularity?\n\n\nVideo",
+    "url": "https://x.com/mustafasuleyman/status/2126442118940155936",
+    "created_at": "2026-11-27T22:24:43+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126299676647522304/img/XIQA11pVrrt4Tlvv.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126455051761893779",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Anthropic:\n\n- burns books, sells you token\n\n- funds Dems to destroy enemies\n\n- coup'd Jensen\n\n- sabotages ML research of users\n\n- bans biotech usage while starting its own wet lab\n\n- preaches the dangers of RSI while plowing ahead creating the singleton\n\n-wants to ban open source\n\n-preaches safety when really they are mostly self-serving for regulatory capture\n\nVery concerning.",
+    "url": "https://x.com/ylecun/status/2126455051761893779",
+    "created_at": "2026-11-27T23:16:06+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126465135434748034",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "It would be useful for your AI agent/cloud project to get access to a better cloud machine for a bit when needed (for more tokens). For example, if your Claude Project or Grokbot or whatever is making a movie, giving it temporary access to a machine with a GPU would help a bunch.",
+    "url": "https://x.com/emollick/status/2126465135434748034",
+    "created_at": "2026-11-27T23:56:10+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126478403876590008",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "As people pointed out  in the comments, Gemini does this!",
+    "url": "https://x.com/emollick/status/2126478403876590008",
+    "created_at": "2026-11-28T00:48:54+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126481900277755941",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Gemini 4 Neon one-shots a novel RPG rulebook that is nicely laid-out and illustrated, and with a unique game mechanic...\n\n\n\n...but it is about drowned bell towers and echoes and an ancient cataclysm and strange music. Just like most other RPG ideas from most other models. Odd.",
+    "url": "https://x.com/emollick/status/2126481900277755941",
+    "created_at": "2026-11-28T01:02:47+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYLH4tzWIAAcXcb.jpg",
+      "https://pbs.twimg.com/media/HYLH5xAXIAAPXCr.jpg",
+      "https://pbs.twimg.com/media/HYLH7FxXcAAsbHV.jpg",
+      "https://pbs.twimg.com/media/HYLH8eBXYAAZ2Qz.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126514496781025710",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has implications for vital technologies that most people did not realize are related.",
+    "url": "https://x.com/emollick/status/2126514496781025710",
+    "created_at": "2026-11-28T03:12:19+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126522209619624047",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "AI.Engineer (@aiDotEngineer)\n\n1M views. Time to rethink your Claude Code setup.\n\n\n\n@lydiahallie of @AnthropicAI on what to remove from CLAUDE.md, what permissions should enforce, and how agents can verify their work.\n\n\n\nWelcome to the club, Lydia.\n\npiped.video/vlfCjWuv4es\n\n\n\n\n\n— http://nitter.mizuki.st/aiDotEngineer/status/2125001456105517122#m",
+    "url": "https://x.com/swyx/status/2126522209619624047",
+    "created_at": "2026-11-28T03:42:58+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HX1_DFUXsAAMCCh.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126522235334832346",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "AI.Engineer (@aiDotEngineer)\n\n1M views for “Let's Open Source the World.”\n\n\n\n@echelon of @get_artcraft on building open source creative tools with Rust and coding agents, then his plan for a software factory to keep going.\n\n\n\nWelcome to the club, Brandon.\n\npiped.video/UCL4K36SHp0\n\n\n\n\n\n— http://nitter.mizuki.st/aiDotEngineer/status/2125008996583018609#m",
+    "url": "https://x.com/swyx/status/2126522235334832346",
+    "created_at": "2026-11-28T03:43:04+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HX1_3EbW8AA7ps_.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126528882262348003",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "worthwhile talk on whats going on with the neolab reinventions\n\n\n\n\nGergely Orosz (@GergelyOrosz)\n\nFeels like the most straightforward way these days get an offer from Anthropic or OpenAI is “work at Cloudflare”\n\n\n\n(which itself is hard enough to do fwiw)\n\n\n\n— http://nitter.mizuki.st/GergelyOrosz/status/2126458072596140248#m",
+    "url": "https://x.com/swyx/status/2126528882262348003",
+    "created_at": "2026-11-28T04:09:29+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYLybOybYAAdAEZ.png"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126528949073453544",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "piped.video/watch?v=cYcYfM9M…\n\nLink\n\n\n\n\n\nWhy Cloudflare Became a Neolab — Michelle Chen, Cloudflare\n\nCloudflare bet early that AI models would get smaller and network l...\nyoutube.com",
+    "url": "https://x.com/swyx/status/2126528949073453544",
+    "created_at": "2026-11-28T04:09:45+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2126328033779052544/ZpHQRpRC?format=jpg&amp;name=800x320_1"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126529117466345619",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Automations by Perplexity Teammates for external users have grown 27x since launch day three weeks ago, 9x in the last 10 days alone. Just during Thanksgiving, we saw more automation runs than human messages. Simple reason: Teammates work for you, even when you don’t work.",
+    "url": "https://x.com/AravSrinivas/status/2126529117466345619",
+    "created_at": "2026-11-28T04:10:25+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126530174187356572",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "The idea that LLM-based AI can become the kind of AI we usually see in sci-fi movies, and therefore is a threat to humanity, is a disgusting lie.\n\nThere isn't a single proof that it could become such an AI, but there's plenty of proof to the contrary.\n\nWe are all aware of LLMs' incredible ability to write code and generate mathematical proofs, and we all know why they cannot do anything like that outside of these two domains.\n\nThe reason is called RLVR, or reinforcement learning with verifiable rewards. In mathematics and software development, the result is either correct (reward 1) or incorrect (reward 0), and the number of synthetic problems that one can generate to train LLMs in these two domains is infinite.\n\nIn all other knowledge domains of practical interest, like entrepreneurship, the economy, human resources, healthcare, marketing, book writing, law, politics and public policy, management and leadership, strategy consulting, sales and negotiation, education and teaching, psychology and therapy, journalism, screenwriting and fiction, poetry, music composition, graphic and product design, architecture, urban planning, advertising, branding, public relations, customer service, diplomacy, ethics and philosophy, investing and portfolio management, real estate, fashion, film and art criticism, and many others, RLVR cannot be applied because 1) there's no right or wrong result, and 2) you cannot generate an infinite number of synthetic examples.\n\nThe liars who lie about AI soon replacing us do so for several reasons (not mutually exclusive):\n\n1. They inflate the value of their business by selling the hope that when the economy falls, only their business will survive.\n\n2. They are genuinely afraid of losing their jobs to AI, so they spread fear and panic, hoping that the government will lean in and stop the development of AI.\n\n3. They have lost their minds and truly believe that their past contribution to AI knowledge will destroy humanity.\n\n4. They like to lie and see people who don't understand the science of AI and who have never worked seriously with LLM-based AI panicking.\n\nDon't let liars and crazy people drag humanity back to the Dark Ages, burning books and people at the stake for their ideas and texts.",
+    "url": "https://x.com/ylecun/status/2126530174187356572",
+    "created_at": "2026-11-28T04:14:37+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYLz63rXIAArWzm.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126549444153966633",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity Teammates is awesome because the Perplexity harness is really, really good.\n\n\n\nI'm using it with Gemini 4 Neon and mostly hand over tasks at midnight and go to sleep.\n\n\nAravind Srinivas (@AravSrinivas)\n\nAutomations by Perplexity Teammates for external users have grown 27x since launch day three weeks ago, 9x in the last 10 days alone. Just during Thanksgiving, we saw more automation runs than human messages. Simple reason: Teammates work for you, even when you don’t work.\n\n\n\n— http://nitter.mizuki.st/AravSrinivas/status/2126529117466345619#m",
+    "url": "https://x.com/AravSrinivas/status/2126549444153966633",
+    "created_at": "2026-11-28T05:31:11+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126564206702899646",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "A note on demos: AI models are impressive when talking about AI. Ask them to make a music video or a slide deck or an explainer about AI/\"themselves\" and they will deliver you something creative & unnerving\n\n\n\nBut ask for the same for a non-AI topic and you can see more rough edges",
+    "url": "https://x.com/emollick/status/2126564206702899646",
+    "created_at": "2026-11-28T06:29:51+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126582346937930238",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "This isn’t crazy. Since persistent agents in the form of digital coworkers  (Perplexity Teammates) started working, internal spend share grew 4x for us. Overall, we’re tracking at one third of Anthropic right now, but ramping fast. This will be the norm for companies that actually know how to make the best use of frontier AI and will create a massive divide in revenue per employee and net margins.\n\n\nDeedy (@deedydas)\n\n\"We estimate the total compute used for Anthropic's internal use of Claude is 1/3rd of worldwide usage\"\n\n\n\nInsane new stat drop from Leopold's Situational Awareness letter.\n\n\n\n\n\n— http://nitter.mizuki.st/deedydas/status/2126553596762497485#m",
+    "url": "https://x.com/AravSrinivas/status/2126582346937930238",
+    "created_at": "2026-11-28T07:41:56+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYMI2J7bYAA8mn-.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126612734162677981",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "This is f*cking insane.\n\n6 million people read that Claude secretly sabotages your work. Last night Anthropic admitted part of it: for 2 days in June, some LLM research got filtered with no visible message.\n\nEdwin Arbus, Anthropic: \"For the first two days of Fable 5's launch in June, we did apply non-visible safeguards to some LLM research. This was a mistake, and we reversed it on June 10.\"\n\nIn the video below, Anthropic's own launch film for Fable 5, June 9. Their safeguards PM explains how it works:\n\n→ \"Fable needed more cautious ones than anything we'd built before\"\n\n→ requests touching cyber or bio get \"redirected to Opus 4.8\"\n\n→ \"We do that intentionally\"\n\nWhat blew up this week:\n\n→ skirano: Claude will \"sabotage the work at every stage,\" 3.0M views\n\n→ jakozloski: a rival model's audit \"found\" sabotage, 3.0M\n\n→ Astropulse: \"ITS VERY VERY REAL,\" 1.8M\n\nAnthropic's answer:\n\n→ \"Claude has not been trained to sabotage work\"\n\n→ Fable 5.2 was trained to do LLM research at about Opus 5.5 level, \"and said so at launch\"\n\n→ much of the rest looks like \"overcaution\": Claude gets attached to rules it makes for itself on long tasks\n\nOld way: filter quietly, apologize later\n\nNew way: a visible block or fallback, and a public request for session IDs\n\nTo be fair, no one has shown deliberate sabotage, a model \"audit\" of another model is not proof, and the hidden filter lasted 2 days, 5 months ago.\n\nBut 2 days of silent filtering is how you lose 6 million people's trust.\n\nVideo\n\nedwin (@edwinarbus)\n\nClaude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.\n\nThere have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5's launch in June, we did apply non-visible safeguards to some LLM research. This was a mistake, and we reversed it on June 10. These safeguards now clearly block the request or fall back, with a message users can see (platform.claude.com/docs/en/…).\n\nWe did train Fable 5.2 to have LLM research capabilities at about the level of Opus 5.5, and said so at launch (anthropic.com/claude-fable-a…). This impacts capability, but doesn’t silently sabotage work.\n\nAs far as we can tell, some reports look like what we call \"overcaution\" in model behavior, where Claude gets overly attached to rules it makes for itself during long-running tasks. This isn’t specific to ML research, and we see it in models without these training changes (including Opus 5.5) and in our own work too. You can ask Claude to review and remove rules it made for itself, and we're working on reducing overcaution in future models. We’re not in the practice of intentionally disrupting users’ work.\n\nWe've replied directly to a bunch of reports on here asking for session IDs but please share (run `/status`)!\n\nLink\n\nRefusals and fallback\n\nHow Claude Fable models, Claude Opus models, Claude Sonnet 5.5, and Claude Haiku 5.5 return classifier refusals and how to retry refused requests on a fallback model.\nplatform.claude.com\n\n— http://nitter.mizuki.st/edwinarbus/status/2126507795642187855#m",
+    "url": "https://x.com/ylecun/status/2126612734162677981",
+    "created_at": "2026-11-28T09:42:41+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126612631276429312/img/_J-oMgD-pTW-n6XC.jpg",
+      "https://pbs.twimg.com/card_img/2124535308058267648/-9wrskrt?format=png&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126617381900358058",
+    "source": "x",
+    "author_handle": "kevinweil",
+    "author_name": "Kevin Weil 🇺🇸",
+    "text": "This is the kind of Fields Medalist Commentary that the world needs now. \n\n\n\nno whining, no ridiculous analogies, just humility mixed with excitement about mathematics!!\n\n\nFabien (@Fabien_Mikol)\n\nJames Maynard (médaille Fields 2022) : on trouve des pépites dans cette preuve de l'hypothèse de Riemann, notamment une preuve plus simple et plus concrète des conjectures de Weil que celle de Pierre Deligne ; par là, cette démonstration relève déjà de l'extraordinaire.\n\n\nVideo\n\n  \n\n\n\n\n\n— http://nitter.mizuki.st/Fabien_Mikol/status/2126471601936113859#m",
+    "url": "https://x.com/kevinweil/status/2126617381900358058",
+    "created_at": "2026-11-28T10:01:09+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126470199301799936/img/SmOCKzsIelg5cG3E.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/536369378632032256/fleA5Ipm_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126642266974392495",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "Wow! Gemini Neon is much better at complex programming than Claude models... faster too.",
+    "url": "https://x.com/demishassabis/status/2126642266974392495",
+    "created_at": "2026-11-28T11:40:02+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126643285443919993",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval)\n\n\n\nthis pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. \n\n\n\nthe good news - open models eventually get there! only 1.5 year behind!\n\n\n\nthe bad news - best model rn is opus 4.1/gemini 2.5 tier. unusable by 2027 standard\n\n\n\nposttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx\n\n\n\n\nanpaure (@anpaure)\n\nI found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index.\n\nResults are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop!\n\n\n\n\n\n— http://nitter.mizuki.st/anpaure/status/2126423367683363071#m",
+    "url": "https://x.com/swyx/status/2126643285443919993",
+    "created_at": "2026-11-28T11:44:05+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYNXd_ya0AEJmlV.jpg",
+      "https://pbs.twimg.com/media/HYKQJ9FbwAASkgJ.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126678057763438780",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Elon Musk insists that no one died after he slashed humanitarian aid. So I went to the field in South Sudan -- where the cuts left one clinic I visited with no antibiotics, no running water, no aspirin, no hand sanitizer -- and found the graveyards filling because of his recklessness.\n\nMoms die in childbirth, kids from malnutrition and everyone from lack of access to medical care. One of the greatest American programs was PEPFAR, which saved lives of people with HIV/AIDS with medicines costing just 12 cents a day. Now AIDS orphans are dying because of the way Musk cut the community health workers who made the system work.\n\nI had invited Musk to come on a trip like this to see the consequences of aid cuts. He declined. But I renew my offer: Elon, I'm happy to travel with you to look at aid programs so you can push reform -- necessary! -- without killing hundreds of thousands of children.\n\nAnd I hope that Democrats, who have been powerful critics of aid cuts, will use their new power in the new Congress not just to criticize Trump on this point but also to restore and revitalize lifesaving and transformative aid.\n\nHere's a gift link to my column: nytimes.com/2026/11/28/opini… Thoughts welcome.\n\nLink\n\nOpinion | What the World’s Richest Man Did to the World’s Poorest Children (Gift Article)\n\nIn South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.\nnytimes.com",
+    "url": "https://x.com/ylecun/status/2126678057763438780",
+    "created_at": "2026-11-28T14:02:15+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2126652279084449793/sFsOkqUx?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126683379928060250",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "Congenital heart disease is the first birth defect. This year, my friend @DavidKalfaMD did Florida's first partial heart transplant and first robotic pediatric heart surgery.\n\n\n\nNow he's building an AI & robotics institute for these kids in Miami (Nicklaus Children's/@FIU). He's hiring engineers & AI scientists and looking for support. DM me if interested!",
+    "url": "https://x.com/ClementDelangue/status/2126683379928060250",
+    "created_at": "2026-11-28T14:23:24+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYN_Q2XWUAAOYy4.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126710747682234671",
+    "source": "x",
+    "author_handle": "jackclarkSF",
+    "author_name": "Jack Clark",
+    "text": "Ways I have failed my toddler today: Tried to separate stuffing from some mashed potatoes. But upon serving the toddler discovered a speck of stuffing; dish ruined. Moved to off-menu item of toast & marmite. Toast is \"too round\" and not \"big gigantic\" like they wanted.",
+    "url": "https://x.com/jackclarkSF/status/2126710747682234671",
+    "created_at": "2026-11-28T16:12:09+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/726446881547517952/ULhSTKxN_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126716789425914325",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "By shuttering USAID, the world's richest man, Elon Musk, killed many of the world's poorest children. Trump let him do it. trib.al/8nKMCZR\n\nLink\n\nOpinion | What the World’s Richest Man Did to the World’s Poorest Children\n\nIn South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.\nnytimes.com",
+    "url": "https://x.com/ylecun/status/2126716789425914325",
+    "created_at": "2026-11-28T16:36:09+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2126649841656770560/OhtKLVr3?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126726509285294148",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Litigation firms are now on Perplexity. They can build their own custom apps pulling information from various connectors like Box, Filevine and Office 365. Legal is one of the fastest growing verticals on Perplexity.\n\n\nJeff Grimes (@jeffgrimes9)\n\nA litigation firm made this app with Perplexity to build and manage their cases: medical records and bills in Box, cases in Filevine, and email in Outlook.\n\n\n\nIt maps treatment by provider, flags gaps and pre-existing conditions, tracks liens, and builds a demand package where every claim cites a record page.\n\n\n\nThis is a common pattern: Businesses are building durable apps with Perplexity that orchestrate real work.\n\n\nVideo\n\n  \n\n\n\n\n\n— http://nitter.mizuki.st/jeffgrimes9/status/2126710204712824991#m",
+    "url": "https://x.com/AravSrinivas/status/2126726509285294148",
+    "created_at": "2026-11-28T17:14:47+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126708586659340289/img/gHw6PEDS99RcAiOw.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126727822316376312",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "Why labs DON'T usually have an exclusivity clause when buying data from rl env vendors — big surprise moment for me personally chatting with @gabegreenberg\n\n\nVideo\n\n  \n\n\n\n\nLatent.Space (@latentspacepod)\n\n🆕 What data is going into post-training top coding models like Gemini 4 Neon, Anthropic's Opus 5.5 and OpenAI's GPT-6 Astra? Who are the staff engineers creating the RL Envs to replace their own jobs? \n\n\n\nThe coding data vendor industry is exploding, and we're excited to dive in:\n\n\n\npiped.video/lCtMq8jegvo\n\n\n\n@gabegreenberg says @g2i_ai will grow from $15M to ~$100M this year as the only completely bootstrapped human data vendor, and we go into:\n\n\n\n• How to set task difficulty just beyond what the model can already solve\n\n• How one training task can take two weeks of engineering\n\n• When labs pay extra for exclusive data and when they take the discount\n\n• What happens when the GPUs are ready before the data\n\n• Why a project’s history across GitHub, Linear, and Slack is valuable for computer-use training\n\n\n\nEnjoy!\n\nLink\n\n\n\n\n\nInside the AI Training Data Market — Gabe Greenberg, G2i\n\nA frontier lab can pay more for training data it gets to keep exclu...\nyoutube.com\n\n\n\n\n— http://nitter.mizuki.st/latentspacepod/status/2126518912695308770#m",
+    "url": "https://x.com/swyx/status/2126727822316376312",
+    "created_at": "2026-11-28T17:20:00+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126531159194841088/img/bY5FJrbiuUppJhGp.jpg",
+      "https://pbs.twimg.com/card_img/2126517129692504064/m6cJhrWj?format=jpg&amp;name=800x320_1"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126731322123227495",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity in multi-agent effort mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built 8848, a survival game on Everest that you can play in your browser at everest.pplx.app.\n\n\n\nTotal cost: about $1,160 in multi-agent mode.\n\n\n\nEnjoy!\n\n\nVideo",
+    "url": "https://x.com/AravSrinivas/status/2126731322123227495",
+    "created_at": "2026-11-28T17:33:54+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126731211011989505/img/ydkrIiyn-pXAImMG.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126735062469370191",
+    "source": "x",
+    "author_handle": "simonw",
+    "author_name": "Simon Willison",
+    "text": "Code-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/2…\n\n\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\n\n\nThey closed it: their text-output models got really good at design through code\n\nLink\n\n\n\n\n\nCode-driven AI illustrations are more useful than images from dedicated image models\n\nAn interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …\nsimonwillison.net",
+    "url": "https://x.com/simonw/status/2126735062469370191",
+    "created_at": "2026-11-28T17:48:46+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2126735004223012864/S-SUktUc?format=jpg&amp;name=420x420_2"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126759034552533027",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "gmailmcp\n\n\ndax (@thdxr)\n\nwe are in a stupid phase where companies are trying too hard to keep you safe when using agents\n\n\n\nfor example the official gmail mcp does not expose a tool to send email, only create drafts\n\n\n\nit is not their job to figure this out for me\nCommunity note: Gmail MCP does support sending messages: developers.google.com/workspace/gmai\n\n\n\n— http://nitter.mizuki.st/thdxr/status/2126728872771072094#m",
+    "url": "https://x.com/swyx/status/2126759034552533027",
+    "created_at": "2026-11-28T19:24:01+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126762789419294878",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity Computer is one of the best tools for real world design\n\n\nAndrii Yasinetsky (@yasik)\n\nDesigning my home rack with @perplexity_ai computer this holiday.\n\n\n\nI must say it absolutely cooked 🔥\n\n\nVideo\n\n  \n\n\n\n\n\n— http://nitter.mizuki.st/yasik/status/2126402094588649758#m",
+    "url": "https://x.com/AravSrinivas/status/2126762789419294878",
+    "created_at": "2026-11-28T19:38:56+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126401554622435329/img/EHCqxP5xDGoHC_u0.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126769907312566458",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Yann LeCun: A 4 year old has already seen as much data as the biggest LLMs, so text alone will never get us to human level AI\n\n“A typical large language model is trained with something on the order of 20 trillion tokens.”\n\n“It would take any of us several hundred thousand years to read through that material.”\n\n“The amount of information getting to the optic nerve is about 2 megabytes per second.”\n\n“In four years, a young child has seen as much information or data as the biggest LLMs.”\n\n“We're never going to get to human-level AI by just training on text.”\n\nVideo",
+    "url": "https://x.com/ylecun/status/2126769907312566458",
+    "created_at": "2026-11-28T20:07:14+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126769730241343488/img/1Wk72VoK3zUfPczJ.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126780881729957894",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Looking at Perplexity Computer usage over the last 3 months: 3D, CAD, physical design, and game-making requests roughly doubled, growing more than 2x faster than Computer overall. Game making grew fastest (+158%), and CAD and digital fabrication is the largest category (+96%).",
+    "url": "https://x.com/AravSrinivas/status/2126780881729957894",
+    "created_at": "2026-11-28T20:50:50+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126780885681013159",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "People are also pushing Computer into heavier toolchains, averaging 16 user turns per session vs 4.1 across Computer. Over 3 months, agent runs grew 3.3x on three.js, 5.2x on CadQuery, 5.8x on OpenCascade, 7.9x on Blender, and 20.6x on 3D printer slicers (Bambu, Prusa, Orca).",
+    "url": "https://x.com/AravSrinivas/status/2126780885681013159",
+    "created_at": "2026-11-28T20:50:51+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126780887912403438",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Users explicitly pick a model or effort mode 1.7x as often for this work, and prefer Multiagent and Ultra Effort modes. Multi-model choice shows up most when tasks get this complex.",
+    "url": "https://x.com/AravSrinivas/status/2126780887912403438",
+    "created_at": "2026-11-28T20:50:52+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  }
+]

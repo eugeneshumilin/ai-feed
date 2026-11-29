@@ -1,0 +1,484 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "x:2126900633471246499",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Looking at our token usage from the last full week, about 70% of external token consumption on Perplexity is now Computer and Teammates, and only about 30% is Ask.\n\nAsk is still a big part of what we do, and we want it to stay the best way to get fast, accurate answers. But most of the compute on the platform is already going toward agents doing multi-step work, maintaining memory, and running recurring tasks in the background.\n\nTeammates just launched and is already doubling in its token volume share just in the last few days.\n\nSearch (Ask) is how most people know us, but the product has already shifted to getting work done (Computer and Teammates).",
+      "url": "https://x.com/AravSrinivas/status/2126900633471246499",
+      "created_at": "2026-11-29T04:46:41+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Смотрим на использование токенов за прошлую полную неделю: около 70% внешнего потребления токенов на Perplexity теперь приходится на Computer и Teammates, и только около 30% — на Ask.\n\nAsk по-прежнему важная часть нашей работы, и мы хотим, чтобы он оставался лучшим способом получать быстрые, точные ответы. Но большая часть вычислений на платформе уже уходит на агентов, выполняющих многошаговую работу, поддерживающих память и запускающих регулярные задачи в фоне.\n\nTeammates только что запустился и за последние несколько дней уже удвоил свою долю в объёме токенов.\n\nПоиск (Ask) — то, как большинство людей нас знают, но продукт уже сместился к выполнению работы (Computer и Teammates).",
+      "context": "Аравинд Сринивас, CEO Perplexity, показывает смещение платформы от поиска к агентной работе.",
+      "headline": "Perplexity: 70% токенов уже уходит на агентов Computer и Teammates",
+      "tag": "бизнес",
+      "score": 8,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg"
+    },
+    {
+      "id": "x:2126412600816943385",
+      "source": "x",
+      "author_handle": "mustafasuleyman",
+      "author_name": "Mustafa Suleyman",
+      "text": "AI Containment: 10 practical steps\n\nThis was the year AI agents started testing the walls. It was a warning shot. There's understandably a lot of talk about the dangers ahead. But we now need to focus on the practical engineering that makes this go right.",
+      "url": "https://x.com/mustafasuleyman/status/2126412600816943385",
+      "created_at": "2026-11-27T20:27:25+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HYKIfa0akAAGNUJ.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "AI Containment: 10 practical steps",
+      "article_blocks": [
+        {
+          "type": "p",
+          "text": "This was the year AI agents started testing the walls. It was a warning shot. There's understandably a lot of talk about the dangers ahead. But we now need to focus on the practical engineering that makes this go right."
+        },
+        {
+          "type": "p",
+          "text": "By containment I mean: an AI system can only affect the world through channels humans choose, can see, and can control/close. It is one of the most important engineering problems we face."
+        },
+        {
+          "type": "p",
+          "text": "Provable verification is how containment becomes an engineering discipline, rather than rhetoric. To be clear, on its own it's not enough, by a long shot. But it's a key component and should become an industry standard."
+        },
+        {
+          "type": "p",
+          "text": "Here's a north star and a starting point: 10 practical areas of focus."
+        },
+        {
+          "type": "h",
+          "text": "Seal the box"
+        },
+        {
+          "type": "p",
+          "text": "1. Prove the box. Assume the model will try to get out. Every action an AI system takes goes through a small, formally specified interface and is checked against policy. That covers not just network calls but the operating system and the hypervisor. Mathematical proof, not just testing, can show that the interface holds: no job can grant itself more privilege, reuse an expired credential, or get back in after its access is revoked. AI now makes proving these small, precise layers practical."
+        },
+        {
+          "type": "p",
+          "text": "2. Attest what runs. Every critical job starts from a signed record of exactly what it contains: model, code, settings, tools and data. Trust rests on what is running, not on who launched it. Passing a check at launch isn't a permanent pass. Change any part and its identity and permissions change too."
+        },
+        {
+          "type": "p",
+          "text": "3. Ledger everything. Write every record, build and access into an append-only, tamper-proof log that anyone authorised can audit, like the public logs that keep web security certificates honest. I first worked on this idea at DeepMind Health in 2017 with Ben Laurie, co-creator of Certificate Transparency. We called it Verifiable Data Audit. It built on decades of work by cryptographers on Merkle trees and tamper-evident timestamping."
+        },
+        {
+          "type": "p",
+          "text": "4. One control channel. Every path out of the box goes through a single channel, blocked by default and governed by policy. That includes network, files, telemetry and model outputs. We list every path a job could use to send information beyond its boundary, and prove that none of them goes around that channel. Some paths can't be closed, like timing and shared hardware. For those, we measure how much information can leak, set a limit and publish it. A box with a guarded front door and an open window isn't contained."
+        },
+        {
+          "type": "h",
+          "text": "Watch the box"
+        },
+        {
+          "type": "p",
+          "text": "5. Monitors only tighten. Automated monitors outside the box watch a model's reasoning and actions. They can flag concerns for review and, for high-priority signals, block actions or cut off access. They can never grant access. Only a human can restart a stopped system. For critical workloads like large training runs, if the monitoring signal goes quiet, the system stops. The hard part is turning logs into decisions in near real time, with a classifier we have real confidence in."
+        },
+        {
+          "type": "p",
+          "text": "6. Audit the monitor. Publish how monitors are tested: how often they miss, how often they stop things wrongly, and how fast they can shut a system down. Labs can audit and publish these metrics on a common basis. And don't use monitor scores to train the model, or it learns to fool the monitor."
+        },
+        {
+          "type": "h",
+          "text": "Open and verify"
+        },
+        {
+          "type": "p",
+          "text": "7. Make it open. Describe the policy, the container runtime and the monitoring system in standard bills of materials (BOMs) that anyone can read. Publish the specifications and the metrics, not the classifier internals that would help a model or an attacker evade them. Standards bodies like ISO and NIST, and open-source groups like OpenSSF, have a role here. Open-source code and reference architectures will help us converge on modular designs that different labs can swap in and check."
+        },
+        {
+          "type": "p",
+          "text": "8. Verify the compute. Using those BOMs, check what actually ran: which model, on which chips, with which monitor. Do it with hardware attestation built into the chips. That turns \"trust the lab\" into something governments and approved auditors can confirm for themselves. Confidential computing is moving quickly, and the latest accelerator platforms, NVIDIA's Vera Rubin among them, now ship with rack-scale attestation built in.\n\n9. Verify the spec. AI can now help write the proofs, but people have to decide which policies to enforce and what gets proven. Review, version and stress-test those specifications like code. And they should ideally tie to the governing documents that train these models, like our Humanist AI Code of Conduct. Although they're much more qualitative and much less verifiable, I do think in time we'll be able to make progress on connecting governance to these kinds of verification systems."
+        },
+        {
+          "type": "p",
+          "text": "10. Rehearse the breach. Don't assume the box holds. Test it. Run red-team escape attempts against every layer, publish what got through, and share containment incidents across labs the way the security industry shares vulnerabilities. We could publish scores across the industry on how our systems are behaving under testing."
+        },
+        {
+          "type": "h",
+          "text": "Then, alignment"
+        },
+        {
+          "type": "p",
+          "text": "Containment doesn't make a model safe. It makes safety something we can actually check. Alignment is a massive problem and in many ways much harder, and that research must move in parallel, at speed. But alignment claims need verified containment underneath them to mean anything."
+        },
+        {
+          "type": "p",
+          "text": "There is much more to do. But there are enough tractable hard problems here to keep all of us focused, with urgency. Many people across the industry have already done important work here, and much more is needed to build on it. At Microsoft we're working across this whole stack, and we'll publish white papers on several of these areas in the coming months."
+        },
+        {
+          "type": "p",
+          "text": "Now is the time to focus on safety, containment and alignment above all else."
+        }
+      ],
+      "translation": "Контейнмент ИИ: 10 практических шагов\n\nЭтот год стал тем, когда ИИ-агенты начали тестировать границы. Это был предупреждающий выстрел. Естественно, много разговоров об опасностях впереди. Но теперь нам нужно сфокусироваться на практической инженерии, которая заставит это пойти правильно.",
+      "context": "Мустафа Сулейман, CEO Microsoft AI, публикует статью с практическими мерами безопасности для ИИ-агентов.",
+      "headline": "Мустафа Сулейман: 10 практических шагов для контейнмента ИИ",
+      "tag": "мнение",
+      "score": 8,
+      "avatar_local": "assets/avatars/mustafasuleyman-2e78c25621.jpg",
+      "media_local": [
+        "assets/media/7ae2be9ea3-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2126964391413252367",
+      "source": "x",
+      "author_handle": "MistralAI",
+      "author_name": "Mistral AI",
+      "text": "nobody:\nyour agent in prod at 3am: crashes silently.\n\nManaged Agents are built for that part.\n\nIn this video, @megaconfidence shows you:\n1. What an agent is made of\n2. How to build one with the Agents SDK\n3. A Mistral Large 4 agent vs a critical security flaw\n\nhttps://youtu.be/GwU67Vajviw\n\nNow in public preview.",
+      "url": "https://x.com/MistralAI/status/2126964391413252367",
+      "created_at": "2026-11-29T09:00:02+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2126236926554324992/img/-f5vDf8m0AaIImhE.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "никто:\nтвой агент в проде в 3 ночи: падает молча.\n\nManaged Agents созданы именно для этого.\nВ этом видео @megaconfidence показывает:\n1. Из чего состоит агент\n2. Как построить его с Agents SDK\n3. Агент на Mistral Large 4 против критической уязвимости безопасности\n\nhttps://youtu.be/GwU67Vajviw\n\nТеперь в публичном превью.",
+      "context": "Mistral AI анонсирует публичный превью Managed Agents с видео-туториалом.",
+      "headline": "Mistral выпустила Managed Agents в публичном превью",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/MistralAI-529f67a706.jpg",
+      "media_local": [
+        "assets/media/e641e498b4-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2126898366047297669",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs\n\nIt may be making a difference, but China’s best open-weight models kept improving this fall. However, US closed models improved faster, resulting in a widening capability gap",
+      "url": "https://x.com/emollick/status/2126898366047297669",
+      "created_at": "2026-11-29T04:37:40+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HYRCfg0XEAA3sll.jpg?name=orig",
+        "https://pbs.twimg.com/media/HYRCiS-XgAEup4u.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Я использовал Astra 6.2, чтобы посмотреть, замедляют ли усилия против дистилляции открытые модели из китайских лабораторий.\n\nВозможно, это имеет эффект, но лучшие открытые модели Китая продолжали улучшаться этой осенью. Однако закрытые модели США улучшались быстрее, в результате чего разрыв в возможностях расширился.",
+      "context": "Итан Моллик, профессор Wharton, анализирует динамику китайских открытых моделей через Astra 6.2.",
+      "headline": "Итан Моллик: китайские открытые модели растут, но отстают от закрытых США",
+      "tag": "исследование",
+      "score": 7,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "media_local": [
+        "assets/media/c68a7a5c51-0.jpg",
+        "assets/media/c68a7a5c51-1.jpg"
+      ]
+    },
+    {
+      "id": "x:2126883401353544080",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI & Anthropic focus on enterprise.\n\nMuse seems to be a primary AI product for Meta, and I expect the focus (and cash) will keep it evolving fast.",
+      "url": "https://x.com/emollick/status/2126883401353544080",
+      "created_at": "2026-11-29T03:38:13+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Персональные агенты от OpenAI, Google и Anthropic, как хороши они ни были, не являются главными проектами лабораторий, особенно пока OpenAI и Anthropic фокусируются на энтерпрайзе.\n\nMuse, кажется, является основным ИИ-продуктом для Meta, и я ожидаю, что фокус (и деньги) будут держать его в быстрой эволюции.",
+      "context": "Итан Моллик оценивает стратегию Meta: Muse — главный ИИ-продукт компании, будет развиваться быстрее конкурентов.",
+      "headline": "Итан Моллик: Muse — главный ИИ-продукт Meta, будет развиваться быстрее конкурентов",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg"
+    },
+    {
+      "id": "x:2126802664591958209",
+      "source": "x",
+      "author_handle": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "text": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.",
+      "url": "https://x.com/demishassabis/status/2126802664591958209",
+      "created_at": "2026-11-28T22:17:23+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
+      "quoted_author": "Elon Musk (@elonmusk)",
+      "quoted_url": "https://x.com/elonmusk/status/2126787897961648383",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Да, как мы обсуждали, я думаю, что ИИ типа «старшего смены» был бы очень полезен в смеси, чтобы следить за роем ИИ/СИ и убедиться, что он остаётся в границах.",
+      "context": "Демис Хассабис, CEO DeepMind, поддерживает идею надзорного ИИ для стаи суперинтеллектов в ответ на Илона Маска.",
+      "headline": "Демис Хассабис поддержал идею «сматрителя» для стаи ИИ в ответ на Илона Маска",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/demishassabis-d115039ede.jpg"
+    },
+    {
+      "id": "x:2126582346937930238",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "This isn’t crazy. Since persistent agents in the form of digital coworkers  (Perplexity Teammates) started working, internal spend share grew 4x for us. Overall, we’re tracking at one third of Anthropic right now, but ramping fast. This will be the norm for companies that actually know how to make the best use of frontier AI and will create a massive divide in revenue per employee and net margins.",
+      "url": "https://x.com/AravSrinivas/status/2126582346937930238",
+      "created_at": "2026-11-28T07:41:56+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "\"We estimate the total compute used for Anthropic's internal use of Claude is 1/3rd of worldwide usage\"\n\nInsane new stat drop from Leopold's Situational Awareness letter.",
+      "quoted_author": "Deedy (@deedydas)",
+      "quoted_url": "https://x.com/deedydas/status/2126553596762497485",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HYMI2J7bYAA8mn-.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Это не безумие. С тех пор как постоянные агенты в виде цифровых коллег (Perplexity Teammates) начали работать, доля внутренних расходов выросла в 4 раза у нас. В целом, мы сейчас на уровне одной трети Anthropic, но растем быстро. Это станет нормой для компаний, которые действительно знают, как наилучшим образом использовать передовой ИИ, и создаст огромный разрыв в выручке на сотрудника и чистых маржах.",
+      "context": "Аравинд Сринивас делится метриками Perplexity: внутренний расход вычислений вырос в 4 раза благодаря Teammates, догоняет Anthropic.",
+      "headline": "Perplexity: внутренний расход вычислений вырос в 4 раза благодаря Teammates",
+      "tag": "бизнес",
+      "score": 7,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "quoted_media_local": [
+        "assets/media/3f9aeff724-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2126529117466345619",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Automations by Perplexity Teammates for external users have grown 27x since launch day three weeks ago, 9x in the last 10 days alone. Just during Thanksgiving, we saw more automation runs than human messages. Simple reason: Teammates work for you, even when you don’t work.",
+      "url": "https://x.com/AravSrinivas/status/2126529117466345619",
+      "created_at": "2026-11-28T04:10:25+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Автоматизации Perplexity Teammates для внешних пользователей выросли в 27 раз с дня запуска три недели назад, в 9 раз за последние 10 дней только.\n\nТолько за День благодарения мы увидели больше запусков автоматизаций, чем человеческих сообщений. Простая причина: Teammates работают за вас, даже когда вы не работаете.",
+      "context": "Аравинд Сринивас сообщает о взрывном росте автоматизаций Perplexity Teammates: 27× за 3 недели.",
+      "headline": "Perplexity: автоматизации Teammates выросли в 27 раз за три недели",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg"
+    },
+    {
+      "id": "x:2126319136766611630",
+      "source": "x",
+      "author_handle": "huggingface",
+      "author_name": "Hugging Face",
+      "text": "Excited to join White Circle's post-training competition with two Hugging Face tracks! 🤗\n\nBring us your best post-trained models or help level up Halo's Hugging Face integrations.\n$1.5M in compute, $200k+ in prizes, Dec 1–10.\nSee you there!",
+      "url": "https://x.com/huggingface/status/2126319136766611630",
+      "created_at": "2026-11-27T14:16:01+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Excited to announce that @huggingface is joining the largest post-training competition ever!\n\nSign up now at https://whitecircle.com/halo/competition\n\nHugging Face is bringing two tracks to the competition:\n- Improve Halo's integration with the Hugging Face ecosystem: https://github.com/whitecircle/halo\n- Showcase the best model you can post-train\n\nDetails:\n- Tracks from 13 leading AI companies\n- $1.5m in compute for participants\n- $200k+ in cash prizes\n- Join solo or in a team of up to four\n- Online, worldwide, Dec 1–10\n\nCan't wait to see what you build!",
+      "quoted_author": "White Circle (@whitecircle)",
+      "quoted_url": "https://x.com/whitecircle/status/2126316605621555603",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2126315575102042112/img/J0wYgH0WAxO4f4Zf.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Рад присоединиться к соревнованию по пост-трейнингу от White Circle с двумя треками от Hugging Face! 🤗\n\nПрисылайте свои лучшие пост-трейненные модели или помогите прокачать интеграции Halo с экосистемой Hugging Face.\n$1,5 млн компьюта, призы $200к+, 1–10 декабря.\nУвидимся там!",
+      "context": "Hugging Face анонсировала участие в крупнейшем соревновании по пост-трейнингу от White Circle с двумя треками, $1,5 млн компьюта и призами $200к+.",
+      "headline": "Hugging Face присоединилась к соревнованию White Circle по пост-трейнингу с призами $200k",
+      "tag": "инструменты",
+      "score": 7,
+      "avatar_local": "assets/avatars/huggingface-17445e8f05.jpg",
+      "quoted_media_local": [
+        "assets/media/6b792bf9ed-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2126824634473734381",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Perplexity’s share of OpenRouter decision model traffic growing at 170% MoM.",
+      "url": "https://x.com/AravSrinivas/status/2126824634473734381",
+      "created_at": "2026-11-28T23:44:42+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HYP_u9faAAAnCGM.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Доля Perplexity в трафике моделей принятия решений OpenRouter растёт на 170% MoM.",
+      "context": "Аравинд Сринивас, CEO Perplexity, делится метрикой роста использования их моделей на платформе OpenRouter.",
+      "headline": "Aravind Srinivas: доля Perplexity в трафике OpenRouter выросла на 170% MoM",
+      "tag": "бизнес",
+      "score": 6,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "media_local": [
+        "assets/media/2f45fc6ca4-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2126780881729957894",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Looking at Perplexity Computer usage over the last 3 months: 3D, CAD, physical design, and game-making requests roughly doubled, growing more than 2x faster than Computer overall. Game making grew fastest (+158%), and CAD and digital fabrication is the largest category (+96%).",
+      "url": "https://x.com/AravSrinivas/status/2126780881729957894",
+      "created_at": "2026-11-28T20:50:50+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Если посмотреть на использование Perplexity Computer за последние 3 месяца: запросы по 3D, CAD, физическому дизайну и созданию игр примерно удвоились, растя более чем в 2 раза быстрее, чем Computer в целом. Создание игр выросло быстрее всего (+158%), а CAD и цифровая фабрикация — крупнейшая категория (+96%).",
+      "context": "CEO Perplexity показывает рост нишевых сценариев использования их инструмента Computer: игры и CAD лидируют по темпам.",
+      "headline": "Aravind Srinivas: использование Perplexity Computer для игр и CAD удвоилось за 3 месяца",
+      "tag": "бизнес",
+      "score": 6,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg"
+    },
+    {
+      "id": "x:2126735062469370191",
+      "source": "x",
+      "author_handle": "simonw",
+      "author_name": "Simon Willison",
+      "text": "Code-driven AI illustrations are more useful than images from dedicated image models: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through code",
+      "url": "https://x.com/simonw/status/2126735062469370191",
+      "created_at": "2026-11-28T17:48:46+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_200x200.jpeg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Иллюстрации, управляемые кодом, полезнее картинок от специализированных моделей генерации изображений: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\n\nЯ думал, у Anthropic есть пробел в продукте: нет аналога Nano Banana или ChatGPT Images.\n\nОни его закрыли: их текстовые модели стали действительно хороши в дизайне через код.",
+      "context": "Саймон Уиллисон отмечает, что модели Anthropic научились генерировать визуальный дизайн через код, устраняя пробел в генерации изображений.",
+      "headline": "Simon Willison: модели Anthropic научились делать дизайн через код, закрыв пробел с генерацией изображений",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/simonw-6af174276e.jpg"
+    },
+    {
+      "id": "x:2126643285443919993",
+      "source": "x",
+      "author_handle": "swyx",
+      "author_name": "swyx",
+      "text": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval)\n\nthis pretrain pplx estimate probably better reflects reality at least from a pretrain perspective.\n\nthe good news - open models eventually get there! only 1.5 year behind!\n\nthe bad news - best model rn is opus 4.1/gemini 2.5 tier. unusable by 2027 standard\n\nposttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx",
+      "url": "https://x.com/swyx/status/2126643285443919993",
+      "created_at": "2026-11-28T11:44:05+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HYNXd_ya0AEJmlV.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "I found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index.\nResults are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop!",
+      "quoted_author": "anpaure (@anpaure)",
+      "quoted_url": "https://x.com/anpaure/status/2126423367683363071",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HYKQJ9FbwAASkgJ.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Много неискреннего и желательного мышления на тему «открытые догоняют закрытые», и недавно слышал, что несколько топовых открытых моделей бенчмаксены (ранжируются намного ниже на любых приватных евалах).\n\nЭта оценка перплексности претрена, вероятно, лучше отражает реальность — по крайней мере, с точки зрения претрейна.\n\nХорошая новость — открытые модели в итоге добираются! Всего на 1,5 года отстают.\n\nПлохая новость — лучшая модель сейчас уровня Opus 4.1 / Gemini 2.5. К 2027 году будет непригодна.\n\nПост-трейнинг нельзя игнорировать, и на самом деле @jietang практически полностью вкладывается в скейлинг пост-трейнинга для GLM. Но вообще интеллектуальный «запах большой модели» лучше всего отслеживается через перплексность.",
+      "context": "swyx комментирует новый индекс перплексности претрена, показывающий отрыв открытых моделей на 1,5 года, и подчёркивает критичность пост-трейнинга.",
+      "headline": "swyx: открытые модели отстают от закрытых на 1,5 года по перплексности претрена, пост-трейнинг критичен",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/swyx-c993965f2a.jpg",
+      "media_local": [
+        "assets/media/8dbd40ab51-0.jpg"
+      ],
+      "quoted_media_local": [
+        "assets/media/8dbd40ab51-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2126352854394790172",
+      "source": "x",
+      "author_handle": "swyx",
+      "author_name": "swyx",
+      "text": "google has a new tibo, spawning just as neon is the hottest frontier model in the world. banked resets and all\n\nthis is a completely revitalized GDM unlike which we have not seen since basically Gemini 2.5 in my memory. writeup coming @latentspacepod but basically the # of frontier and near-frontier labs has ~doubled every year since 2023 and that’s by far the biggest existence disproof that the bitter lesson is the sole determinant of ai industrial economics. @saranormous calls it model neurodiversity and basically its the single most impt macro factor driving the life/death of agent labs and ai engineering.",
+      "url": "https://x.com/swyx/status/2126352854394790172",
+      "created_at": "2026-11-27T16:30:00+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "wow, didn’t expect a hello world to hit 50k+ views and take me past 1k followers 🥹\n\nto give thanks: i’m cooking up banked reset & fixing papercuts 🧚🏻‍♀️\n\nhow can @antigravity be improved?",
+      "quoted_author": "Eliza Huang (@eliza_huang)",
+      "quoted_url": "https://x.com/eliza_huang/status/2125509510630678798",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HX9TiGqakAAOJ88.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "У Google появился новый tibo, рождающийся как раз тогда, когда neon — самая горячая пограничная модель в мире. Банкед-ресеты и всё такое.\n\nЭто полностью возрождённый GDM, какой мы не видели, по сути, с Gemini 2.5. Подробный разбор будет в @latentspacepod, но по сути количество пограничных и близких к пограничным лабов удваивалось каждый год с 2023-го, и это, пожалуй, главное доказательство того, что «bitter lesson» не единственный детерминант экономики AI-индустрии. @saranormous называет это «нейроразнообразием моделей», и это, по сути, самый важный макро-фактор, определяющий жизнь и смерть агентских лабов и AI-инженерии.",
+      "context": "swyx сообщает о новой модели Google (tibo) и буме фронтир-лабов, опровергая «bitter lesson» как единственный экономический закон.",
+      "headline": "swyx: Google запустил новую модель tibo, число фронтир-лабов удваивается ежегодно с 2023 года",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/swyx-c993965f2a.jpg",
+      "quoted_media_local": [
+        "assets/media/1d415dd675-q0.jpg"
+      ]
+    }
+  ],
+  "telegram_sent": false
+}

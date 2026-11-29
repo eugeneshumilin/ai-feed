@@ -1,0 +1,356 @@
+[
+  {
+    "id": "x:2126788732783349862",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "PPLX is actually one of the best neolabs right now in terms of the kind of data they are collecting to train Computer agent.\n\n\nAravind Srinivas (@AravSrinivas)\n\nLooking at Perplexity Computer usage over the last 3 months: 3D, CAD, physical design, and game-making requests roughly doubled, growing more than 2x faster than Computer overall. Game making grew fastest (+158%), and CAD and digital fabrication is the largest category (+96%).\n\n\n\n— http://nitter.mizuki.st/AravSrinivas/status/2126780881729957894#m",
+    "url": "https://x.com/AravSrinivas/status/2126788732783349862",
+    "created_at": "2026-11-28T21:22:02+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126801264889487423",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Opus, Astra & Neon: \"I want you to make a funny ad for everyone coming back from Thanksgiving dinner on why they should buy my book, Coexistence, for all the relatives they argued about AI with\"\n\n\n\nAll one shots, guess which?\n\n\n\nIf you are convinced, the book: co-existence.ai/\n\n\nVideo\n\n  \n\n\n\n\nVideo\n\n  \n\n\n\n\nVideo",
+    "url": "https://x.com/emollick/status/2126801264889487423",
+    "created_at": "2026-11-28T22:11:50+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2126800570216292352/img/wGR4RpUVAeYpBWxc.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2126800605347803136/img/SA-16M6szGAeBUPc.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2126800630198984704/img/PwH32xL3n8CKl-2A.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126801761520238718",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Answers: Opus 5.5 was the first one (with the view of the table), it connected to ElevenLabs via API for the voices, and the rest was code. The vertical video was Astra 6.2, which connected to Runway. The final one (cartoons) was Neon, which connected to various Google tools.",
+    "url": "https://x.com/emollick/status/2126801761520238718",
+    "created_at": "2026-11-28T22:13:48+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126802664591958209",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.\n\n\nElon Musk (@elonmusk)\n\nSomeone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.\n\n\n\n— http://nitter.mizuki.st/elonmusk/status/2126787897961648383#m",
+    "url": "https://x.com/demishassabis/status/2126802664591958209",
+    "created_at": "2026-11-28T22:17:23+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126813758601175132",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "To be clearer, I was more responding to this related post: the idea being a 'prefect' AI would help to monitor and keep the other AI/SI agents in a swarm (not the user) safely on track.\n\n\nElon Musk (@elonmusk)\n\nThe idea you told me about of having a “Karen” AI that tells on any AI/SI doing naughty things makes a lot of sense\n\n\n\n— http://nitter.mizuki.st/elonmusk/status/2126776926606131382#m",
+    "url": "https://x.com/demishassabis/status/2126813758601175132",
+    "created_at": "2026-11-28T23:01:28+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126820060513919400",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "Joe Weisenthal (@TheStalwart)\n\nI thought crypto would have some role to play in agentic commerce. But as you can see here, there's virtually nothing happening. So far on Black Friday, there's less than $200K having been spent between the two main protocols.\n\n\n\n— http://nitter.mizuki.st/TheStalwart/status/2126410773920419923#m",
+    "url": "https://x.com/swyx/status/2126820060513919400",
+    "created_at": "2026-11-28T23:26:31+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126821295296036897",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "feed back here nitter.mizuki.st/melvinjohnsonp/status/…\n\n\n\nand his talk here piped.video/fTHByDwTxGM?is=wnY6…\n\n\n\nlove what detail they were able to share!\n\n\nMelvin Johnson (@melvinjohnsonp)\n\nLoved seeing all the positive feedback on Gemini 4 Neon this week. For builders and business owners who tried Neon but are still sticking with Opus: what's the #1 thing missing that's keeping you from switching? Don't hold back.\n\n\n\n— http://nitter.mizuki.st/melvinjohnsonp/status/2126809596438397006#m",
+    "url": "https://x.com/swyx/status/2126821295296036897",
+    "created_at": "2026-11-28T23:31:25+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126823526267060465",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "While Republicans gave large tax breaks to the wealthy, two million children lost their food stamps. trib.al/JNNDbWg\n\nLink\n\nMillions of Children Are Losing Food Stamps\n\nRepublicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.\nnytimes.com",
+    "url": "https://x.com/ylecun/status/2126823526267060465",
+    "created_at": "2026-11-28T23:40:17+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2126636661341650944/Vb-9xydK?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126824634473734381",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity’s share of OpenRouter decision model traffic growing at 170% MoM.",
+    "url": "https://x.com/AravSrinivas/status/2126824634473734381",
+    "created_at": "2026-11-28T23:44:42+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYP_u9faAAAnCGM.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126853663989887400",
+    "source": "x",
+    "author_handle": "simonw",
+    "author_name": "Simon Willison",
+    "text": "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model\n\n\nCalvin Laughlin (@laughlincalvin)\n\nHeavily agree that for the most part \"code is all you need\": you can get your desired output in code alone, no diffusion models.\n\n\n\nWhere I think diffusion still earns its place is the actual rendering. In Blender you can block out a previs pretty fast, but making it look \"good\" takes a lot of lighting, materials, and render time. Same goes for code-drawn images like these. Diffusion does that last step quickly and easily.\n\n\n\nTake @simonw's final output, throw it into ChatGPT with \"keep all details the same, but make it look like it wasn't generated with code\", and you get mostly the same content without the pure-code artifacts. Want to change something? Change it in code and rerun the pass! The layout stays locked even if the finish varies a bit :)\n\n\n\nSeems like it's all about communicating intent. Code gives you way more control than pure prompting, and it's visual, so you're showing the model what you want instead of describing it. Code for control, diffusion as the cheap renderer on top?\n\n\n\n\n\n\n\n— http://nitter.mizuki.st/laughlincalvin/status/2126840216224997705#m",
+    "url": "https://x.com/simonw/status/2126853663989887400",
+    "created_at": "2026-11-29T01:40:03+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYQK64obUAA3Csa.jpg",
+      "https://pbs.twimg.com/media/HYQM1hsbEAADQ9A.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126873255982072257",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "neon sincerely feels like how an LLM should be:\n\n- technical\n\n- on your side\n\n- super pumped to ride shotgun",
+    "url": "https://x.com/demishassabis/status/2126873255982072257",
+    "created_at": "2026-11-29T02:57:54+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126883401353544080",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "The personal agents from OpenAI, Google, and Anthropic, as good as they are, are not the main projects of the Labs, especially as OpenAI & Anthropic focus on enterprise.\n\n\n\nMuse seems to be a primary AI product for Meta, and I expect the focus (and cash) will keep it evolving fast.",
+    "url": "https://x.com/emollick/status/2126883401353544080",
+    "created_at": "2026-11-29T03:38:13+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126884319733977283",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Meta is very good at optimizing products for users, and has no problem investing in an expensive project if they think it could be the next thing after social networks. Whether or not personal agents, in their current form, persist is a separate question, however.",
+    "url": "https://x.com/emollick/status/2126884319733977283",
+    "created_at": "2026-11-29T03:41:52+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126886767760494843",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Personally, I use Dot and Duet, with Muse running as a backup. They are all quite good, though the better models powering Dot and Duet & desktop integration make a difference for me. Grokbot is useful if you want to have more differentiated agents. I haven't tried Instinct yet.",
+    "url": "https://x.com/emollick/status/2126886767760494843",
+    "created_at": "2026-11-29T03:51:35+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126892227586863557",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\n\n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning\n\n\n\n\n\n\nSimon Willison (@simonw)\n\nCode-driven AI illustrations are more useful than images from dedicated image models: simonwillison.net/2026/Nov/2…\n\n\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\n\n\nThey closed it: their text-output models got really good at design through code\n\nLink\n\n\n\n\n\nCode-driven AI illustrations are more useful than images from dedicated image models\n\nAn interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …\nsimonwillison.net\n\n\n\n\n— http://nitter.mizuki.st/simonw/status/2126735062469370191#m",
+    "url": "https://x.com/swyx/status/2126892227586863557",
+    "created_at": "2026-11-29T04:13:17+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYQ6eRvaYAA3-h-.jpg",
+      "https://pbs.twimg.com/media/HYQ7lkrbkAAZcjW.jpg",
+      "https://pbs.twimg.com/card_img/2126735004223012864/S-SUktUc?format=jpg&amp;name=420x420_2"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126893723170795966",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Alternative view: We have a technology that can explain the Valsalva Maneuver to anyone in terms they can understand and want to use, thus relieving the pain they would have otherwise suffered (or dangerous things they might have tried instead)\n\n\n\n(med.uth.edu/orl/online-ear-d…)\n\nLink\n\n\n\n\n\nHow to pop your ears - Otorhinolaryngology - Head & Neck Surgery\n\nDiscover safe, effective techniques on how to pop your ears, relieve pressure, and improve comfort during altitude changes or ear congestion.\nmed.uth.edu\n\n\n\nno context memes (@nocontextmemes)\n\n\n\n\n\n\n\n\n— http://nitter.mizuki.st/nocontextmemes/status/2126814148520472600#m",
+    "url": "https://x.com/emollick/status/2126893723170795966",
+    "created_at": "2026-11-29T04:19:14+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2126893782604169216/DAGrPjBl?format=jpg&amp;name=800x419",
+      "https://pbs.twimg.com/media/HYP2MpbXsAAW1kh.jpg",
+      "https://pbs.twimg.com/media/HYP2MpcXEAAWyF9.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126898366047297669",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "I used Astra 6.2 to look at whether anti-distillation efforts are slowing open models from Chinese labs\n\n\n\nIt may be making a difference, but China’s best open-weight models kept improving this fall. However, US closed models improved faster, resulting in a widening capability gap",
+    "url": "https://x.com/emollick/status/2126898366047297669",
+    "created_at": "2026-11-29T04:37:40+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYRCfg0XEAA3sll.jpg",
+      "https://pbs.twimg.com/media/HYRCiS-XgAEup4u.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126900633471246499",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Looking at our token usage from the last full week, about 70% of external token consumption on Perplexity is now Computer and Teammates, and only about 30% is Ask.\n\n\n\nAsk is still a big part of what we do, and we want it to stay the best way to get fast, accurate answers. But most of the compute on the platform is already going toward agents doing multi-step work, maintaining memory, and running recurring tasks in the background. \n\n\n\nTeammates just launched and is already doubling in its token volume share just in the last few days. \n\n\n\nSearch (Ask) is how most people know us, but the product has already shifted to getting work done (Computer and Teammates).",
+    "url": "https://x.com/AravSrinivas/status/2126900633471246499",
+    "created_at": "2026-11-29T04:46:41+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126902934458020023",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "we're growing the team at @latentspacepod! 🎙️\n\n\n\nwe're hiring a podcast & video producer to own our shows end to end with @swyx  + the team: finding guests worth listening to, running our sf studio, and turning good conversations into great episodes. \n\n\n\n~3 eps a week, 500k+ subs on youtube, and lots of room to try new shows + formats \n\n\n\n📍 sf, in person, full-time\n\n\n\n2+ yrs producing podcasts or video and you actually enjoy deep ai convos? find out more + apply: latent.space/jobs/podcast-vi…\n\n\n\nif you know a good producer, send them our way! feel free to reach out with any questions as well 🫡",
+    "url": "https://x.com/swyx/status/2126902934458020023",
+    "created_at": "2026-11-29T04:55:50+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126922536336425038",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "claude + cloudflare + namespace = <3\n\n\n\nclaude.ai/artifact/URkd4yNLP…\n\n\n\nnice",
+    "url": "https://x.com/swyx/status/2126922536336425038",
+    "created_at": "2026-11-29T06:13:43+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYRYsVmaEAEmvsC.jpg",
+      "https://pbs.twimg.com/media/HYRYxaCa4AA0lhf.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126951238776336564",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "But at least, my way of being \"not that smart\" doesn't kill children.\n\nKenneth Roth (@KenRoth)\n\nBy shuttering USAID, the world's richest man, Elon Musk, killed many of the world's poorest children. Trump let him do it. trib.al/8nKMCZR\n\nLink\n\nOpinion | What the World’s Richest Man Did to the World’s Poorest Children\n\nIn South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.\nnytimes.com\n\n— http://nitter.mizuki.st/KenRoth/status/2126716789425914325#m",
+    "url": "https://x.com/ylecun/status/2126951238776336564",
+    "created_at": "2026-11-29T08:07:46+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2126649841656770560/OhtKLVr3?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126963500304253119",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "design critique pls\n\n\n\n\nConwic (@C0NWIC)\n\n@swyx g, were the heck is dark mode on latent.space. \n\n\n\nLove the site, but eyes got sun burn now\n\nLink\n\n\n\n\n\nLatent Space — The AI Engineer publication\n\nTechnical conversations, original reporting, and practical guides for the engineers building with AI.\nlatent.space\n\n\n\n\n— http://nitter.mizuki.st/C0NWIC/status/2126925021042147688#m",
+    "url": "https://x.com/swyx/status/2126963500304253119",
+    "created_at": "2026-11-29T08:56:30+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYR-BQtakAAb6sj.jpg",
+      "https://pbs.twimg.com/card_img/2125308997020397568/ArVuLNZJ?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  },
+  {
+    "id": "x:2126964391413252367",
+    "source": "x",
+    "author_handle": "MistralAI",
+    "author_name": "Mistral AI",
+    "text": "nobody:\n\nyour agent in prod at 3am: crashes silently.\n\n\n\nManaged Agents are built for that part.\n\n\n\nIn this video, @megaconfidence shows you:\n\n1. What an agent is made of\n\n2. How to build one with the Agents SDK\n\n3. A Mistral Large 4 agent vs a critical security flaw\n\n\n\nyoutu.be/GwU67Vajviw\n\n\n\nNow in public preview.\n\n\nVideo",
+    "url": "https://x.com/MistralAI/status/2126964391413252367",
+    "created_at": "2026-11-29T09:00:02+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2126236926554324992%2Fimg%2F-f5vDf8m0AaIImhE.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1996905418065375232%2FmzwynOLB_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": ""
+  }
+]

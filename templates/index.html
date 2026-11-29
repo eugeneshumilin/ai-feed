@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+  {% if not days %}
+    <p class="empty">Пока здесь пусто — первые новости появятся после ближайшего запуска.</p>
+  {% endif %}
+  {% for day in days %}
+    <section class="day">
+      <h2><a href="{{ root }}/days/{{ day.date }}.html">{{ day.human }}</a></h2>
+      {% for it in day['items'] %}{% include "_card.html" %}{% endfor %}
+    </section>
+  {% endfor %}
+  {% if has_more %}<p class="more"><a href="{{ root }}/archive.html">Все дни в архиве →</a></p>{% endif %}
+{% endblock %}

@@ -1,0 +1,73 @@
+{% macro media_grid(items, link) %}
+  {% if items %}
+    <div class="media media-{{ [items | length, 4] | min }}">
+      {% for m in items[:4] %}
+        {% if m.video_src %}
+          <video controls preload="none" playsinline poster="{{ root }}/{{ m.src }}">
+            <source src="{{ root }}/{{ m.video_src }}" type="video/mp4">
+          </video>
+        {% elif m.video %}
+          <a class="vthumb" href="{{ link }}" target="_blank" rel="noopener" title="Смотреть видео в оригинале">
+            <img src="{{ root }}/{{ m.src }}" alt="" loading="lazy"><span class="play">▶</span>
+          </a>
+        {% else %}
+          <a href="{{ root }}/{{ m.src }}" target="_blank"><img src="{{ root }}/{{ m.src }}" alt="" loading="lazy"></a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  {% endif %}
+{% endmacro %}
+
+<article class="card" data-src="{{ it.source }}:{{ it.author_handle | lower }}">
+  <div class="card-head">
+    {% if it.avatar_local %}
+      <img class="avatar" src="{{ root }}/{{ it.avatar_local }}" alt="" loading="lazy">
+    {% else %}
+      <span class="avatar" style="background: {{ it.author_handle | avatar_color }}">{{ it.author_name[:1] | upper }}</span>
+    {% endif %}
+    <div class="who">
+      <span class="name">{{ it.author_name }}</span>
+      <span class="handle">{% if it.source == 'x' %}@{% endif %}{{ it.author_handle }} · {{ it.created_at | time_msk }}</span>
+    </div>
+    <span class="tag">{{ tag_emoji.get(it.tag, '📌') }} {{ it.tag }}</span>
+  </div>
+
+  {% if it.article_title %}
+    {# Статья X (лонгрид): обложка, заголовок, первый абзац, остальное — по кнопке #}
+    <div class="article">
+      {{ media_grid(it.media_items, it.url) }}
+      <p class="article-label">Статья</p>
+      <h3 class="article-title" lang="en">{{ it.article_title }}</h3>
+      {% set blocks = it.article_blocks or [] %}
+      {% if blocks %}<p class="text" lang="en">{{ blocks[0].text }}</p>{% endif %}
+      {% if blocks | length > 1 %}
+        <details class="article-more">
+          <summary>Читать статью целиком</summary>
+          {% for b in blocks[1:] %}
+            {% if b.type == 'h' %}<h4 lang="en">{{ b.text }}</h4>{% else %}<p lang="en">{{ b.text }}</p>{% endif %}
+          {% endfor %}
+        </details>
+      {% endif %}
+    </div>
+  {% else %}
+    <p class="text" lang="en">{{ it.text }}</p>
+    {{ media_grid(it.media_items, it.url) }}
+  {% endif %}
+
+  {% if it.quoted_text or it.quoted_media_items %}
+    <blockquote class="quoted" lang="en">
+      {% if it.quoted_author %}
+        <a class="quoted-author" href="{{ it.quoted_url or it.url }}" target="_blank" rel="noopener">{{ it.quoted_author }}</a>
+      {% endif %}
+      {% if it.quoted_text %}<span class="quoted-text">{{ it.quoted_text }}</span>{% endif %}
+      {{ media_grid(it.quoted_media_items, it.quoted_url or it.url) }}
+    </blockquote>
+  {% endif %}
+
+  <details class="tr">
+    <summary>Перевод на русский</summary>
+    <p class="translation">{{ it.translation }}</p>
+    {% if it.context %}<p class="context">{{ it.context }}</p>{% endif %}
+  </details>
+  <a class="source" href="{{ it.url }}" target="_blank" rel="noopener">Открыть в {% if it.source == 'x' %}X{% elif it.source == 'bluesky' %}Bluesky{% else %}источнике{% endif %} ↗</a>
+</article>
