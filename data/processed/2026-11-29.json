@@ -478,7 +478,37 @@
       "quoted_media_local": [
         "assets/media/1d415dd675-q0.jpg"
       ]
+    },
+    {
+      "id": "x:2126731322123227495",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Perplexity in multi-agent effort mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built 8848, a survival game on Everest that you can play in your browser at https://everest.pplx.app.\n\nTotal cost: about $1,160 in multi-agent mode.\n\nEnjoy!",
+      "url": "https://x.com/AravSrinivas/status/2126731322123227495",
+      "created_at": "2026-11-28T17:33:54+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2126731211011989505/img/ydkrIiyn-pXAImMG.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Perplexity в режиме мультиагентной работы, с Fable 5.2 в роли оркестратора и подагентами Gemini Neon, создала 8848 — сервивальную игру на Эвересте, в которую можно поиграть прямо в браузере по адресу https://everest.pplx.app.\n\nОбщая стоимость: около $1160 в мультиагентном режиме.\n\nПриятной игры!",
+      "context": "Аравинд Шринивас — CEO Perplexity. Пост демонстрирует возможности их мультиагентной системы на практическом примере: ИИ-агенты самостоятельно написали полноценную браузерную игру.",
+      "headline": "Perplexity выпустила браузерную игру 8848, созданную мультиагентной системой",
+      "tag": "релиз",
+      "score": 6,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "media_local": [
+        "assets/media/c38f1b31ea-0.jpg"
+      ]
     }
   ],
-  "telegram_sent": false
+  "telegram_sent": true
 }
