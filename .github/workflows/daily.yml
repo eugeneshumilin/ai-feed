@@ -2,7 +2,7 @@ name: Ежедневная публикация
 
 on:
   schedule:
-    - cron: "52 16 * * *"  # 19:52 по Москве
+    - cron: "37 5 * * *"  # 08:37 по Москве
   workflow_dispatch: {}
 
 permissions:

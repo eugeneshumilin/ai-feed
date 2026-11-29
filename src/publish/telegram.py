@@ -62,7 +62,7 @@ def build_digest(day_iso: str, items: list[dict], day_url: str) -> list[str]:
     """Дайджест-заголовки: одна строка на новость со ссылкой на оригинал.
     Подробности и переводы — на сайте. Если не влезает в одно сообщение, режем на несколько."""
     y, m, d = (int(x) for x in day_iso.split("-"))
-    header = f"<b>🤖 AI-новости за {d} {MONTHS[m - 1]}</b>\n"
+    header = f"<b>🤖 AI-новости · {d} {MONTHS[m - 1]}</b>\n"
     footer = f'\n<a href="{day_url}">Все новости дня с переводами →</a>'
 
     lines = []
