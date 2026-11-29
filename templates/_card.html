@@ -27,7 +27,7 @@
     {% endif %}
     <div class="who">
       <span class="name">{{ it.author_name }}</span>
-      <span class="handle">{% if it.source == 'x' %}@{% endif %}{{ it.author_handle }} · {{ it.created_at | time_msk }}</span>
+      <span class="handle">{% if it.source == 'x' %}@{% endif %}{{ it.author_handle }} · <time datetime="{{ it.created_at }}" title="{{ it.created_at | when_full }}">{{ it.created_at | when }}</time></span>
     </div>
     <span class="tag">{{ tag_emoji.get(it.tag, '📌') }} {{ it.tag }}</span>
   </div>

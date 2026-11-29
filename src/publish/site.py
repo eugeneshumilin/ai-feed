@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import logging
 import shutil
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from email.utils import format_datetime
 from urllib.parse import urlparse
 from xml.sax.saxutils import escape
@@ -36,8 +36,21 @@ def _avatar_color(handle: str) -> str:
     return COLORS[sum(map(ord, handle)) % len(COLORS)]
 
 
-def _time_msk(iso: str) -> str:
-    return datetime.fromisoformat(iso).astimezone(TZ).strftime("%H:%M")
+MONTHS_SHORT = ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"]
+
+
+def _when(iso: str) -> str:
+    """«27 ноя, 23:27 МСК» — дата и время поста по Москве."""
+    t = datetime.fromisoformat(iso).astimezone(TZ)
+    return f"{t.day} {MONTHS_SHORT[t.month - 1]}, {t:%H:%M} МСК"
+
+
+def _when_full(iso: str) -> str:
+    """Подсказка при наведении: полная дата по Москве и по UTC."""
+    t = datetime.fromisoformat(iso)
+    m = t.astimezone(TZ)
+    u = t.astimezone(timezone.utc)
+    return f"{m.day} {MONTHS[m.month - 1]} {m.year}, {m:%H:%M} по Москве ({u:%H:%M} UTC)"
 
 
 # ---------- Данные ----------
@@ -148,7 +161,8 @@ def build_site() -> None:
     title = env("SITE_TITLE", "AI-лента")
     jenv = Environment(loader=FileSystemLoader(TEMPLATES_DIR), autoescape=select_autoescape())
     jenv.filters["avatar_color"] = _avatar_color
-    jenv.filters["time_msk"] = _time_msk
+    jenv.filters["when"] = _when
+    jenv.filters["when_full"] = _when_full
 
     days = _load_days()
     sources = _sources()
