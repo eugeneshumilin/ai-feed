@@ -8,8 +8,8 @@
   "huggingface": {
     "handle": "huggingface",
     "name": "Hugging Face",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1991559933473497089%2FmbrRS49P_400x400.jpg",
-    "avatar_local": "assets/avatars/huggingface-6b08679ebb.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_400x400.jpg",
+    "avatar_local": "assets/avatars/huggingface-11eb0609f8.jpg"
   },
   "demishassabis": {
     "handle": "demishassabis",
@@ -158,8 +158,8 @@
   "andrewyng": {
     "handle": "AndrewYNg",
     "name": "Andrew Ng",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F733174243714682880%2FoyG30NEH_400x400.jpg",
-    "avatar_local": "assets/avatars/AndrewYNg-9fc014264e.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_400x400.jpg",
+    "avatar_local": "assets/avatars/AndrewYNg-7a40924bef.jpg"
   },
   "jeffdean": {
     "handle": "JeffDean",
