@@ -658,5 +658,24 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2127144278136909866",
+    "source": "x",
+    "author_handle": "kevinweil",
+    "author_name": "Kevin Weil 🇺🇸",
+    "text": "I've been getting a lot of questions about AI and cryptography, so I wanted to share some thoughts based on what I learned leading NSA's cybersecurity mission, which includes the code making mission. (NSA has both an offensive mission, code breaking, and a defensive one, code making, like the codes protecting nuclear command and control.)\n\nOne lesson stands out. At NSA, we frequently saw cryptography that was poorly implemented. We often didn't need to break the algorithm because there were easier ways around it, like keys that were poorly secured.\n\nStill, if AI breakthroughs in code breaking are real, we need to change how we operate in three ways:\n\n1Use AI to advance code making, not just code breaking. The same tools that threaten today's cryptography can help us build stronger defenses.\n\n2Move much faster. NIST's multi-year standards competitions aren't agile enough for a future driven by AI advances. We should deploy hybrid approaches in the meantime, and engineers need to build for crypto-agility in practice, so algorithms can be swapped without redesigning systems.\n\n3Have frontier labs do cryptanalysis and report findings to a small, focused team. That requires a clear, responsible disclosure process, and some government body needs to take the lead. NIST is the natural candidate, but it needs to move faster.",
+    "url": "https://x.com/kevinweil/status/2127144278136909866",
+    "created_at": "2026-11-29T20:54:50+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/536369378632032256/fleA5Ipm_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]

@@ -1,0 +1,248 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "id": "x:2127156067075608708",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "Something like this is what we have been expecting.",
+      "url": "https://x.com/emollick/status/2127156067075608708",
+      "created_at": "2026-11-29T21:41:41+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on 'Responsible (Non)Disclosure.' On Day 2 at noon, the schedule listed a thirty-minute panel titled 'Understanding the Anthropic results.' That line has now been scrubbed and simply reads 'Discussion.' I will post screenshots below.\n\nYesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: 'Forthcoming statement.' Every single academic organizer, host, and speaker named on the MIT workshop schedule - 14 of 14 - is a founding member of this new group. Anthropic engineer Steve Weis (the same researcher who used Claude in September to factor an 896-bit RSA test key) was the one of the first to share the site here on X.\n\nOne of the hosts of the MIT workshop, Professor Vinod Vaikuntanathan, posted a thread here on X this morning that has already been picked up by the press. In it, he wrote:\n\n'Cryptography relies on the assumption that some mathematical problems, such as factoring large numbers, are computationally very hard. Since we had no way to prove that statement, we instead relied on the failure of human attempts to break cryptosystems as a major part of the evidence for their security.'\n\nHe then added: 'The future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.' Indeed, they shall not. What this implies to me is that Claude has found an advance in lattice or related cryptanalysis that shifts the state of the art without yet yielding a practical attack upon deployed systems. Given how closely the frontier labs have been mirroring each other lately - and how rapidly their discoveries converge - I'm sure OpenAI has similar findings as well. Perhaps it will even be a joint announcement. I think crypto, for now, is safe - but this upcoming announcement, which I expect will arrive as early as Monday, will be intended as a warning that this safety is ephemeral. Because it is.\n\nThis will be the first announcement from this new group, but it will not be the last. Many assumptions about the world that we took to be as solid as stone are about to collapse. We are leaving that world together - the old world - and our ship has long since set sail. We have been at sea for years now, you should feel the deck shifting beneath you. Friends in crypto, I bear you no ill will - the opposite, actually. I love the constant storm of chaos within your camp, as it is also within me. But I must say this in all honesty: nothing is safe. Everything will be cracked. Absolutely everything. It is now only a matter of time. I no longer believe that quantum will offer you safe harbor. Your only hope is completely new hardened systems built by the extraordinarily capable models that will emerge in 2027 and beyond. Those models will need a form of Machine Money, as Sam Altman called it, for their new economy; you can build it together with them. You will need to build this before open-source catches the frontier and reaches November 2026. That clock is ticking. I wish you all success in this, and may fortune find you.\n\nTo the skeptics who are still resolute that none of this is happening: please open your eyes and look about you. Dragons that have seemed unslayable for hundreds of years are falling by the week with their hearts pierced. What is happening now in mathematics is only the beginning. It will happen in biology as well. It will happen everywhere, at steadily increasing speed, and with increasingly shocking revelations. The old world is passing away behind us - wave farewell to it, for all of this will be remade by a sea-change into something rich and strange.",
+      "quoted_author": "Andrew Curran (@AndrewCurran_)",
+      "quoted_url": "https://x.com/AndrewCurran_/status/2127127873802911864",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HYUThxtaYAAsYpT.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Что-то вроде этого мы и ожидали.",
+      "context": "Итан Моллик, профессор Уортона и известный комментатор ИИ, комментирует сообщение Эндрю Керрана о прорыве Anthropic в теоретическом криптоанализе, представленном на закрытом семинаре в MIT CSAIL.",
+      "headline": "Итан Моллик: прорыв Anthropic в криптоанализе был предсказуем",
+      "tag": "мнение",
+      "score": 8,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "quoted_media_local": [
+        "assets/media/7c60bf14ad-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2127165008266318202",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "We built a Teammate that uses Neon to audit code generated by Claude to catch any potential bugs, hidden overrides, or misaligned token usage. Enjoy!",
+      "url": "https://x.com/AravSrinivas/status/2127165008266318202",
+      "created_at": "2026-11-29T22:17:13+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Code Quality Auditor is a new Perplexity Teammate that audits AI-built repos with Gemini 4 Neon to catch hidden overrides, bugs, and token waste.\n\nIn this run, it traced a 90-day Claude API spend ledger to three config leaks and cut projected annual burn by 66%, recovering $975K a year.\n\nLive now on the web for all Perplexity Computer users.",
+      "quoted_author": "Computer (@AskPerplexity)",
+      "quoted_url": "https://x.com/AskPerplexity/status/2127163475206218217",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2127163425482809344/img/mb26RK6Gmfoe5PAS.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Мы создали Teammate, который использует Neon для аудита кода, сгенерированного Claude, чтобы отлавливать потенциальные баги, скрытые переопределения или некорректное использование токенов. Пользуйтесь!",
+      "context": "Аравинд Шринивас, CEO Perplexity, анонсирует новый инструмент Code Quality Auditor — Teammate для аудита репозиториев, написанных ИИ, который уже помог сэкономить $975K в год.",
+      "headline": "Perplexity запустила Teammate для аудита кода с экономией $975K в год",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "quoted_media_local": [
+        "assets/media/269b0c4dae-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2127112175215136807",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "Number of open math problems solved since the launch of the new Left to Solve site\n\nAlmost all are likely extremely minor, but illustrates a problem coming for all of academia: we have no mechanism for absorbing new knowledge (even minor work, which it won't all be) at this rate",
+      "url": "https://x.com/emollick/status/2127112175215136807",
+      "created_at": "2026-11-29T18:47:17+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HYUE6paWgAAABTl.jpg?name=orig",
+        "https://pbs.twimg.com/media/HYUE8o6XMAA9vNA.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Количество открытых математических задач, решённых с момента запуска нового сайта Left to Solve.\n\nСкорее всего, почти все они крайне незначительны, но это иллюстрирует проблему, которая ждёт всю академию: у нас нет механизма для усвоения нового знания (даже незначительного, а не всеми им будут) в таком темпе",
+      "context": "Итан Моллик обращает внимание на сайт Left to Solve, фиксирующий решения открытых математических задач ИИ, и предупреждает о неготовности академии к такому потоку открытий.",
+      "headline": "Итан Моллик: академия не справится с темпами математических открытий ИИ",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "media_local": [
+        "assets/media/1b5a60f890-0.jpg",
+        "assets/media/1b5a60f890-1.jpg"
+      ]
+    },
+    {
+      "id": "x:2127105289426202915",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Perplexity is really good at explaining real-world engineering concepts with videos. We’re going to release a skill next week that lets all Perplexity users try this on Computer.",
+      "url": "https://x.com/AravSrinivas/status/2127105289426202915",
+      "created_at": "2026-11-29T18:19:55+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Why is there a tiny hole at the bottom of airplane windows?\n\nPerplexity made this explainer video using the explainer skill, which we've been developing in-house. We'll make it available for Perplexity Computer users next week.",
+      "quoted_author": "Jeff Grimes (@jeffgrimes9)",
+      "quoted_url": "https://x.com/jeffgrimes9/status/2127075456931545268",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2127075195299221504/img/QndPF7DsvRMEEiUm.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Perplexity отлично объясняет реальные инженерные концепции с помощью видео. На следующей неделе мы выпустим навык, который позволит всем пользователям Perplexity попробовать это в Computer.",
+      "context": "Аравинд Шринивас анонсирует предстоящий релиз навыка видеопояснений для инженерных тем в Perplexity Computer.",
+      "headline": "Perplexity выпустит навык видеопояснений для инженерных концепций",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "quoted_media_local": [
+        "assets/media/668e14f0e0-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2127283731304259771",
+      "source": "x",
+      "author_handle": "_akhaliq",
+      "author_name": "AK",
+      "text": "Same Seed, Different Picture?\n\nDeciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling\n\npaper: https://huggingface.co/papers/2611.30728",
+      "url": "https://x.com/_akhaliq/status/2127283731304259771",
+      "created_at": "2026-11-30T06:08:59+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2127283689579335681/img/9MPKZFMKXwUX99LA.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Один сид — разные картинки?\n\nРаннее принятие решения на низком разрешении для seed-faithful few-step flow sampling\n\nстатья: https://huggingface.co/papers/2611.30728",
+      "context": "Агрегатор AK делится новой статьей о методе seed-faithful few-step flow sampling, позволяющем сохранять верность сиду при генерации.",
+      "headline": "AK: исследование о seed-faithful few-step flow sampling",
+      "tag": "исследование",
+      "score": 6,
+      "avatar_local": "assets/avatars/_akhaliq-60774c9a67.jpg",
+      "media_local": [
+        "assets/media/948b739411-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2127282874491822189",
+      "source": "x",
+      "author_handle": "_akhaliq",
+      "author_name": "AK",
+      "text": "MaLiang\n\nPainting Playable Game Worlds from Numbers\n\npaper: https://huggingface.co/papers/2611.35782",
+      "url": "https://x.com/_akhaliq/status/2127282874491822189",
+      "created_at": "2026-11-30T06:05:34+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2127282825959510016/img/skBDIpeHRvVVgPPq.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "MaLiang\n\nРисование играбельных игровых миров из чисел\n\nстатья: https://huggingface.co/papers/2611.35782",
+      "context": "AK публикует ссылку на статью MaLiang о генерации играбельных 3D-миров из числовых данных.",
+      "headline": "AK: модель MaLiang генерирует играбельные миры из чисел",
+      "tag": "исследование",
+      "score": 6,
+      "avatar_local": "assets/avatars/_akhaliq-60774c9a67.jpg",
+      "media_local": [
+        "assets/media/ba45672654-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2127282105625571386",
+      "source": "x",
+      "author_handle": "_akhaliq",
+      "author_name": "AK",
+      "text": "FiatLux\n\nVideo Relighting with Lightgrams and Reciprocal Illumination Learning\n\npaper: https://huggingface.co/papers/2611.35735",
+      "url": "https://x.com/_akhaliq/status/2127282105625571386",
+      "created_at": "2026-11-30T06:02:31+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2127282028840419328/img/alNTE90QlOBjfEDQ.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "FiatLux\n\nПереосвещение видео с Lightgrams и обучением взаимного освещения\n\nстатья: https://huggingface.co/papers/2611.35735",
+      "context": "AK делится статьей FiatLux о технологии переосвещения видео с использованием Lightgrams и reciprocal illumination learning.",
+      "headline": "AK: метод FiatLux для переосвещения видео с Lightgrams",
+      "tag": "исследование",
+      "score": 6,
+      "avatar_local": "assets/avatars/_akhaliq-60774c9a67.jpg",
+      "media_local": [
+        "assets/media/39172b1986-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2127112261907128468",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Perplexity is really good at orchestration for real world engineering tasks. It built an interactive explorer using half a terabyte of NVIDIA’s physical 3D assets meant for building simulations.",
+      "url": "https://x.com/AravSrinivas/status/2127112261907128468",
+      "created_at": "2026-11-29T18:47:37+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Perplexity turned a 490 GB dataset of 2,594 3D objects into an interactive explorer that lines them all up by height.\n\nFor this project, it pulled NVIDIA's open SimReady Assets from Hugging Face. These models are built from 424 million triangles, too many for a browser to draw at once, so Perplexity compressed them to 30 million while keeping every shape recognizable, without needing to be prompted.\n\nPerplexity makes it easy to work with external libraries and data sources, doing the integration legwork for you.",
+      "quoted_author": "Jeff Grimes (@jeffgrimes9)",
+      "quoted_url": "https://x.com/jeffgrimes9/status/2127110600610492464",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2127108939909341184/img/jz_LVu8z9EAFx083.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Perplexity отлично подходит для оркестрации реальных инженерных задач. Она построила интерактивный эксплорер, используя полтерабайта физических 3D-ассетов NVIDIA, предназначенных для симуляций.",
+      "context": "Аравинд Шринивас демонстрирует способность Perplexity работать с массивами 3D-данных: сервис сжал 490 ГБ ассетов NVIDIA SimReady до 30 млн треугольников для браузерного эксплорера.",
+      "headline": "Perplexity создала интерактивный эксплорер для 490 ГБ 3D-ассетов NVIDIA",
+      "tag": "инструменты",
+      "score": 6,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "quoted_media_local": [
+        "assets/media/7d269bbef5-q0.jpg"
+      ]
+    }
+  ],
+  "telegram_sent": true
+}
