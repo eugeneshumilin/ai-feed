@@ -200,8 +200,8 @@
   "spacexsi": {
     "handle": "SpaceXSI",
     "name": "SpaceX Super Intelligence",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2108973816865067008%2FeES3dbLy_400x400.jpg",
-    "avatar_local": "assets/avatars/SpaceXSI-bafcbab6e9.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_400x400.jpg",
+    "avatar_local": "assets/avatars/SpaceXSI-feb56c7928.jpg"
   },
   "polynoamial": {
     "handle": "polynoamial",

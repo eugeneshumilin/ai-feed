@@ -1,0 +1,105 @@
+[
+  {
+    "id": "x:2127156067075608708",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Something like this is what we have been expecting.\n\nAndrew Curran (@AndrewCurran_)\n\nAnthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on 'Responsible (Non)Disclosure.' On Day 2 at noon, the schedule listed a thirty-minute panel titled 'Understanding the Anthropic results.' That line has now been scrubbed and simply reads 'Discussion.' I will post screenshots below.\n\nYesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: 'Forthcoming statement.' Every single academic organizer, host, and speaker named on the MIT workshop schedule - 14 of 14 - is a founding member of this new group. Anthropic engineer Steve Weis (the same researcher who used Claude in September to factor an 896-bit RSA test key) was the one of the first to share the site here on X.\n\nOne of the hosts of the MIT workshop, Professor Vinod Vaikuntanathan, posted a thread here on X this morning that has already been picked up by the press. In it, he wrote:\n\n'Cryptography relies on the assumption that some mathematical problems, such as factoring large numbers, are computationally very hard. Since we had no way to prove that statement, we instead relied on the failure of human attempts to break cryptosystems as a major part of the evidence for their security.'\n\nHe then added: 'The future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.' Indeed, they shall not. What this implies to me is that Claude has found an advance in lattice or related cryptanalysis that shifts the state of the art without yet yielding a practical attack upon deployed systems. Given how closely the frontier labs have been mirroring each other lately - and how rapidly their discoveries converge - I'm sure OpenAI has similar findings as well. Perhaps it will even be a joint announcement. I think crypto, for now, is safe - but this upcoming announcement, which I expect will arrive as early as Monday, will be intended as a warning that this safety is ephemeral. Because it is.\n\nThis will be the first announcement from this new group, but it will not be the last. Many assumptions about the world that we took to be as solid as stone are about to collapse. We are leaving that world together - the old world - and our ship has long since set sail. We have been at sea for years now, you should feel the deck shifting beneath you. Friends in crypto, I bear you no ill will - the opposite, actually. I love the constant storm of chaos within your camp, as it is also within me. But I must say this in all honesty: nothing is safe. Everything will be cracked. Absolutely everything. It is now only a matter of time. I no longer believe that quantum will offer you safe harbor. Your only hope is completely new hardened systems built by the extraordinarily capable models that will emerge in 2027 and beyond. Those models will need a form of Machine Money, as Sam Altman called it, for their new economy; you can build it together with them. You will need to build this before open-source catches the frontier and reaches November 2026. That clock is ticking. I wish you all success in this, and may fortune find you.\n\nTo the skeptics who are still resolute that none of this is happening: please open your eyes and look about you. Dragons that have seemed unslayable for hundreds of years are falling by the week with their hearts pierced. What is happening now in mathematics is only the beginning. It will happen in biology as well. It will happen everywhere, at steadily increasing speed, and with increasingly shocking revelations. The old world is passing away behind us - wave farewell to it, for all of this will be remade by a sea-change into something rich and strange.\n\n— http://nitter.mizuki.st/AndrewCurran_/status/2127127873802911864#m",
+    "url": "https://x.com/emollick/status/2127156067075608708",
+    "created_at": "2026-11-29T21:41:41+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYUThxtaYAAsYpT.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2127160325669621890",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Two years ago.",
+    "url": "https://x.com/emollick/status/2127160325669621890",
+    "created_at": "2026-11-29T21:58:37+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYUw6uSWAAAvQrj.png"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2127160858908217393",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "To be clear, no one knows whether this will have a practical implication for current security practices, but it likely raises the odds that findings with practical implications may be forthcoming.",
+    "url": "https://x.com/emollick/status/2127160858908217393",
+    "created_at": "2026-11-29T22:00:44+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2127165008266318202",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "We built a Teammate that uses Neon to audit code generated by Claude to catch any potential bugs, hidden overrides, or misaligned token usage. Enjoy!\n\nComputer (@AskPerplexity)\n\nCode Quality Auditor is a new Perplexity Teammate that audits AI-built repos with Gemini 4 Neon to catch hidden overrides, bugs, and token waste.\n\nIn this run, it traced a 90-day Claude API spend ledger to three config leaks and cut projected annual burn by 66%, recovering $975K a year.\n\nLive now on the web for all Perplexity Computer users.\n\nVideo\n\n— http://nitter.mizuki.st/AskPerplexity/status/2127163475206218217#m",
+    "url": "https://x.com/AravSrinivas/status/2127165008266318202",
+    "created_at": "2026-11-29T22:17:13+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2127163425482809344/img/mb26RK6Gmfoe5PAS.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2127165184905273754",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Add the teammate from here - perplexity.ai/teammates/t/3f…\n\nLink\n\nPerplexity teammates\n\nTeammates are workplace agents that work for you. Give them recurring work like sales, finance, and operations. Teammates embed in your company and need less direction.\nperplexity.ai",
+    "url": "https://x.com/AravSrinivas/status/2127165184905273754",
+    "created_at": "2026-11-29T22:17:55+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2127163488569294848/C1xHQu15?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  }
+]
