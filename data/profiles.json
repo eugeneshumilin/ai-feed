@@ -50,8 +50,8 @@
   "emollick": {
     "handle": "emollick",
     "name": "Ethan Mollick",
-    "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
-    "avatar_local": "assets/avatars/emollick-ceb0d0c94a.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1601382188712398850%2F3AAOlqrX_400x400.jpg",
+    "avatar_local": "assets/avatars/emollick-9268ebf121.jpg"
   },
   "simonw": {
     "handle": "simonw",
@@ -182,8 +182,8 @@
   "soumithchintala": {
     "handle": "soumithchintala",
     "name": "Soumith Chintala",
-    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_400x400.jpg",
-    "avatar_local": "assets/avatars/soumithchintala-8a0b5c72c0.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F959995586689691648%2FDAFep10r_400x400.jpg",
+    "avatar_local": "assets/avatars/soumithchintala-5d485f522d.jpg"
   },
   "alexalbert__": {
     "handle": "alexalbert__",
