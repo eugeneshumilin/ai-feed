@@ -713,6 +713,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2127742129300795488",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "it's happening\n\nnvidia going full throttle on open models\n\nnvidianews.nvidia.com/news/n…\n\nLink\n\nNVIDIA Open Models Advance Frontier for Enterprises and Industries\n\nNVIDIA today announced new open models and tools to advance U.S. technology leadership across virtually every domain, including enterprise platforms, financial services, robotics, autonomous vehicles...\nnvidianews.nvidia.com",
+    "url": "https://x.com/ylecun/status/2127742129300795488",
+    "created_at": "2026-12-01T12:30:29+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2127712340799893504/L-JiWMa0?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2127749329909911850",
     "source": "x",
     "author_handle": "SpaceXSI",
@@ -1515,6 +1536,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2127826656031027439",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "Our team @GoogleDeepMind has been incredibly happy with how scientists across the world are using our new Gemini models and Antigravity for Science harness.\n\nTo make these tools even more effective, we are launching skills in Antigravity to help scientists curate data and perform verification of scientific citations.\n\nRead more at : deepmind.google/blog/scienti…\n\nLink\n\nGoogle Antigravity: Agentic Scientific Literature Workflows\n\nLearn how Google Antigravity’s new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations\ndeepmind.google",
+    "url": "https://x.com/demishassabis/status/2127826656031027439",
+    "created_at": "2026-12-01T18:06:22+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2127811499519549442/4-wkL7vd?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2127827093786407362",
     "source": "x",
     "author_handle": "huggingface",
@@ -1756,6 +1798,27 @@
     "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1601382188712398850%2F3AAOlqrX_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2127866374819332408",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "🆕 Post-Training for Gemini 4: Neon, Hydrogen, Carbon, Decisions!\n\n@melvinjohnsonp (VP Post-Training for Gemini) and @osanseviero (DX Lead) from @GoogleDeepMind join us to explain how they locked in to make Gemini 4 the best frontier model GDM has ever produced:\n\n• Why turning up model effort can lower the score\n\n• How DeepMind grades multi-day tasks like a code reviewer\n\n• What feedback from 100,000+ internal Antigravity users changes\n\n• Where Carbon and Hydrogen fit, plus a look at Neon in Blender\n\nFull episode ↓\n\npiped.video/RxhG9QCs7bI\n\nwith @vibhusapra!\n\nVideo",
+    "url": "https://x.com/swyx/status/2127866374819332408",
+    "created_at": "2026-12-01T20:44:12+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2127866311401508864/img/frvY-pq5LkS-PGFM.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",
