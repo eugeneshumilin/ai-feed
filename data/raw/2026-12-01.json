@@ -610,6 +610,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2127707125434781847",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "Impressive but I'll believe it when I see the traces. HF traces should be standard for demos like this, and it's one prompt:\n\n\"Scrub all secrets and personal data from this session's JSONL trace (keep it valid JSONL), then upload it to a public Hugging Face dataset\"\n\nlatent moss (@latentmoss)\n\nby Sonnet Next (using Blender)\n\nVideo\n\n— http://nitter.mie.foundation/latentmoss/status/2127391042638876950#m",
+    "url": "https://x.com/_akhaliq/status/2127707125434781847",
+    "created_at": "2026-12-01T10:11:24+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2127390756096626688%2Fimg%2Fhd40CnmJXmAKhG6B.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2127707811362828575",
     "source": "x",
     "author_handle": "ClementDelangue",

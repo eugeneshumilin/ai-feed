@@ -475,6 +475,46 @@
     "article_blocks": []
   },
   {
+    "id": "x:2127977232203469110",
+    "source": "x",
+    "author_handle": "soumithchintala",
+    "author_name": "Soumith Chintala",
+    "text": "One of the most valuable skills in the age of superintelligence will be understanding which problems are actually intelligence-bounded. A surprising number of problems in the world (most) aren’t!\n\nMy dad taught me something early in life that I think about often: most ambitions have a threshold intelligence required to achieve them, beyond which the marginal returns to intelligence fall off pretty dramatically. I was distraught upon discovering I was not, perhaps, the smartest person in the room of *really* hardcore engineers I was hanging out in. But this realization was a great gift, one I try to give my really cool but intelligence-bounded kids today.\n\nWork ethic, choice of objective, relationships, charisma, shamelessness, conviction, pain tolerance — all of these explain a great deal of the variance in human achievement.\n\nI see a lot of AGI-pilled economic analysis (see most recent SALP letter) that makes essentially the same mistake as the very smart young person who discovers the world is run by people stupider than him, those who don’t understand capability advancement, and concludes it should be easy to conquer.\n\nThe ability to design a building cheaply doesn’t get you another Manhattan. The ability to write better software than Amazon doesn’t get you Amazon. Perfect scientific judgment doesn’t get you ten years of clinical data tomorrow, or a drug through the FDA.\n\nBeing smarter than everyone in a market is not the same as having access to that market. Distribution is an accumulated asset, not an intelligence problem.\n\nThere are enormous returns to being creative about how to apply abundant intelligence to the world’s other constraints. That’s much of the entrepreneurial opportunity of our era. But you have to understand the constraints first. If you remove the limiting factor, the other factors suddenly matter so much more.",
+    "url": "https://x.com/soumithchintala/status/2127977232203469110",
+    "created_at": "2026-12-02T04:04:42+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128035894607368282",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "Video Models as Generative Renderers\n\nFoundations, Interfaces, Systems, and Beyond\n\npaper: huggingface.co/papers/2612.0…\n\nVideo",
+    "url": "https://x.com/_akhaliq/status/2128035894607368282",
+    "created_at": "2026-12-02T07:57:48+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2128035859534589952%2Fimg%2F-pxV8l4y3TUAMOJb.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "rss:https://openai.com/index/joint-statement-post-quantum-cryptography",
     "source": "rss",
     "author_handle": "OpenAI",
@@ -484,6 +524,48 @@
     "created_at": "2026-12-02T08:00:00+00:00",
     "media": [],
     "author_avatar": "",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128038475824087484",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "DominoPlanner\n\nMaking Physical Dynamics Programmable in Video Generation\n\npaper: huggingface.co/papers/2612.0…\n\nVideo",
+    "url": "https://x.com/_akhaliq/status/2128038475824087484",
+    "created_at": "2026-12-02T08:08:04+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2128038442097602560%2Fimg%2FfqcLT8p-RZnMMYgB.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128039595715825672",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "LeanWAM\n\nLean Imagination for Efficient World Action Model Training\n\npaper: huggingface.co/papers/2612.0…\n\nVideo",
+    "url": "https://x.com/_akhaliq/status/2128039595715825672",
+    "created_at": "2026-12-02T08:12:31+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2128039578141642753%2Fimg%2FFEzsAKz9yN4F09IA.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
     "quoted_text": "",
@@ -576,6 +658,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2128099866014548389",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "Microsoft Research released Freehand on Hugging Face\n\nAn agent harness that decides the least: a ~200-word prompt, one bash tool, self-managed context, and a meter. It scored highest and cost least in all 11 settings vs Codex, Claude Code and Gemini CLI.\n\nVideo",
+    "url": "https://x.com/_akhaliq/status/2128099866014548389",
+    "created_at": "2026-12-02T12:12:00+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/ext_tw_video_thumb%2F2128099827380809728%2Fpu%2Fimg%2FPIQjU3tOtlwauflV.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2128106812302086236",
     "source": "x",
     "author_handle": "huggingface",
@@ -633,6 +736,27 @@
     "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128127044416344112",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "AI made it easy to start a business. Let's make it easier to grow one, together.\n\nIntroducing Converge AI: one AI platform to grow your business.\n\nFrom everyday office work to websites, branding, marketing and sales, your team and AI agents work from one shared business context. All in one subscription.\n\nGrow with Converge AI → convergeai.com/l/meetconverg…\n\nVideo",
+    "url": "https://x.com/_akhaliq/status/2128127044416344112",
+    "created_at": "2026-12-02T14:00:00+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2128119525736697856%2Fimg%2FXP5N1l4ArRlGKqMg.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",
@@ -828,6 +952,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2128151338806857733",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "you’re being lied to!\n\n@RepThomasMassie says the jensen huang hearing is a “waste of time” and ai is no big deal.\n\nVideo",
+    "url": "https://x.com/ClementDelangue/status/2128151338806857733",
+    "created_at": "2026-12-02T15:36:32+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/media%2FHYi1EGAWYAAHB_o.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1100512198139498497%2FutHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2128152914317422843",
     "source": "x",
     "author_handle": "MistralAI",
@@ -938,6 +1083,48 @@
       "https://pbs.twimg.com/card_img/2128144900386631680/gNsWk6_L?format=jpg&amp;name=800x419"
     ],
     "author_avatar": "https://pbs.twimg.com/profile_images/935325968280907776/AcBo6zJc_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128158992551587996",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "Introducing SubQ Savant, a big leap toward replacing Transformer-based LLMs.\n\nIt's 20x cheaper than Sonnet and has a 4M-token context window.\n\nIt sets a new Pareto frontier across cost, intelligence, latency, context, and reasoning length.\n\n- $.10 in / $.50 out, no long context premium\n\n- 386 tokens per second (output)\n\n- Time to first token: <45s at 4M tokens\n\n- 92.6% on RULER at 4M tokens\n\n- 66.4% on DeepSWE\n\nThis is the new workhorse model for developers and enterprise AI teams.\n\nStart contextmaxxing and tokenmaxxing today: subq.ai\n\nFirst 10K people to sign up get $15 in free tokens (150M tokens in / 30M tokens out)\n\nVideo",
+    "url": "https://x.com/_akhaliq/status/2128158992551587996",
+    "created_at": "2026-12-02T16:06:57+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2128153082211033088%2Fimg%2FFHt8oZyv0TSXM34X.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128159675199926519",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "Microsoft Research released EnvOpt\n\nA closed-loop framework that builds training environments for tool-using agents, turning behavior into executable tasks and verifiers so each RL round feeds the next.\n\nVideo",
+    "url": "https://x.com/_akhaliq/status/2128159675199926519",
+    "created_at": "2026-12-02T16:09:40+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/ext_tw_video_thumb%2F2128159596112162816%2Fpu%2Fimg%2F-uhtaxoLx9jbZDkn.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
     "is_reply": false,
     "is_retweet": true,
     "quoted_text": "",
@@ -1815,6 +2002,27 @@
     "created_at": "2026-12-02T20:00:00+00:00",
     "media": [],
     "author_avatar": "",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128218717779902605",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "WeGen2\n\nNative Pixel-Space Modeling for Unified Multimodal Creation\n\npaper: huggingface.co/papers/2612.0…\n\nmodel: huggingface.co/GrayShine/WeG…\n\nVideo",
+    "url": "https://x.com/_akhaliq/status/2128218717779902605",
+    "created_at": "2026-12-02T20:04:17+00:00",
+    "media": [
+      "http://nitter.mie.foundation/pic/amplify_video_thumb%2F2128218632488615936%2Fimg%2FUjZ_qXy1dm9M2BLV.jpg"
+    ],
+    "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
     "quoted_text": "",
