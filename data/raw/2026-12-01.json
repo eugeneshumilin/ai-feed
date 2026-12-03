@@ -882,6 +882,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2127787052158623770",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "on-policy distillation for agents is now in TRL!\n\na small agent practices in the same environments you use for RL, and a bigger open model you run yourself scores every step it takes\n\ngithub.com/huggingface/trl/t…\n\nVideo",
+    "url": "https://x.com/huggingface/status/2127787052158623770",
+    "created_at": "2026-12-01T15:29:00+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2125942989604179968/img/ZgPyREh8t0bcfNdS.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2127787319482630542",
     "source": "x",
     "author_handle": "huggingface",
@@ -1536,6 +1557,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2127825084417212705",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "We are open sourcing the largest set of RL environments and data for computer use in graphic design, with 3,000+ hours of computer use.\n\nIntroducing DesignWorld 🎨\n\nA model gets a design and an empty canvas and has to recreate it layer by layer, with mouse and keyboard, across 14+ design apps.\n\nWe post-trained Qwen3.6-35B-A3B with SFT + RL and got SOTA results for its weight class.\n\nBuilt in collaboration with @perpetual_si, sandboxes by @daytonaio\n\nVideo",
+    "url": "https://x.com/huggingface/status/2127825084417212705",
+    "created_at": "2026-12-01T18:00:07+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2127818905469247488/img/npbPmBnh_4jcCQQN.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2127826656031027439",
     "source": "x",
     "author_handle": "demishassabis",
@@ -1902,6 +1944,27 @@
     "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1601382188712398850%2F3AAOlqrX_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2127869573592498442",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Effective Altruism Is Just a Mistake\n\nA moral and intellectual one. It is a wrong and contradictory system of Ethics. The error isn't in the details. It's in one number the whole system sets to zero: the discount rate.\n\nAnyone who has worked in finance knows that a dollar in ten years is worth less than a dollar today. That isn't greed. It's the price of distance: uncertainty, risk, and the chance to use the dollar now. Set the discount rate to zero and the mathematics breaks. A perpetual stream of payments becomes worth infinity, every far-off promise outweighs everything in front of you, and any fool with a big enough story can claim your money.\n\nEffective Altruism sets the moral discount rate to zero, across space and across time. Everything else follows from that.\n\nZero discount across space. A child in front of you and a child ten thousand kilometers away count exactly the same. So every pair of shoes you buy your own son becomes a murder. Nobody lives by this, including its preachers, and a system of ethics nobody can live by isn't rigorous. It's a machine for producing guilt.\n\nZero discount across time. This is longtermism. Billions of people who might live in some distant future outweigh everyone alive today. The present becomes raw material for an imagined future, and that's the utopian error every revolution has made. With zero discount, almost anything can be justified, because the far end of the ledger is always bigger.\n\nThe contradiction. Effective Altruists do discount, by probability: they weight every outcome by its chance. But distance is uncertainty. The further away, the less you know who needs what, who is lying, and whether your money reaches the child or the warlord. The further away, the weaker your action and the more hands it passes through. Applied honestly, their own method gives a discount by distance. They refuse to apply it, and that refusal is the whole system.\n\nThe fruit. Effective Altruism's most famous believer and donor was Sam Bankman-Fried. He made money \"to give it away\", and ran one of the biggest frauds of our time on the reasoning that the far good would outweigh the near harm. That's exactly the error the field predicts: breaking the duty not to harm in the name of a duty that can't be universal.\n\nWhat Ethics needs: a discount factor dependent on distance. Distance has three dimensions: space, time and relation. Moral weight falls with each of them, for three reasons, just as in finance:\n\n1. Knowledge falls with distance. That's the risk premium.\n\n2. Capacity falls with distance. Your action weakens and gets diluted on the way.\n\n3. Responsibility falls with distance. The near depend on you, and you alone stand where you stand. The far have their own near ones, who are the center of their own fields.\n\nSo the weight of a moral claim is its worth divided by the distance (squared), the way gravity is divided by distance. The person's worth doesn't fall. Your obligation does.\n\nTwo rules keep the discount honest.\n\n•The rate can't be too high. Set it high and you get the decadent: only me, only now, the future billed for everything. A civilization lives between a zero rate and high one.\n\n•Harm is never discounted. The duty not to kill, steal or lie isn't a cash flow you can price down. It's a covenant you can't break. Distance discounts what you owe in care, never what you're allowed to do in harm.\n\nEffective Altruism wanted to make Ethics as rigorous as mathematics. It forgot the first thing every banker learns: a model without a discount rate doesn't price the future. It gives a blank cheque to whoever tells the biggest story about it, and the bill always comes back to those who are near.\n\nKrzysztof Szczawinski 🇵🇱 (@Kristof_Poland)\n\nArticle\n\nEthics as a Field\n\nFor a new ethical framework\nNov 28, 2026  @Krzysztof Szczawinski\nEthics is still in the Middle Ages\nWe live in a world of incredible scientific and technological progress, and yet Ethics, which\n\n— http://nitter.mizuki.st/Kristof_Poland/status/2126693940841603264#m",
+    "url": "https://x.com/ylecun/status/2127869573592498442",
+    "created_at": "2026-12-01T20:56:54+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYOIO9SWgAAUDJC.png"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",

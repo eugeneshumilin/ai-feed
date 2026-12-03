@@ -122,8 +122,8 @@
   "darioamodei": {
     "handle": "DarioAmodei",
     "name": "Dario Amodei",
-    "avatar": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_400x400.jpg",
-    "avatar_local": "assets/avatars/DarioAmodei-03e9d791e1.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2015835742577012736%2FuOwdzrEz_400x400.jpg",
+    "avatar_local": "assets/avatars/DarioAmodei-0a8bfa6694.jpg"
   },
   "mustafasuleyman": {
     "handle": "mustafasuleyman",
@@ -146,8 +146,8 @@
   "kevinweil": {
     "handle": "kevinweil",
     "name": "Kevin Weil 🇺🇸",
-    "avatar": "https://pbs.twimg.com/profile_images/536369378632032256/fleA5Ipm_400x400.jpeg",
-    "avatar_local": "assets/avatars/kevinweil-6c4e86a652.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F536369378632032256%2FfleA5Ipm_400x400.jpeg",
+    "avatar_local": "assets/avatars/kevinweil-70c899c59e.jpg"
   },
   "karpathy": {
     "handle": "karpathy",
