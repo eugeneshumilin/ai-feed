@@ -616,6 +616,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2128077999094337874",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Yann LeCun: Scaling LLMs won't produce human-level intelligence, because they have no world model and can't plan\n\n“We're not going to get to human-level intelligence or superintelligence by scaling up, or by even refining the paradigm.”\n\n“We're starting to see the limits of the LLM paradigm.”\n\n“That's the concept of world models. You don't have that in LLMs.”\n\n“We had millions of hours of training data to train autonomous cars, and we still don't have level five autonomous driving.”\n\n“Basing agentic systems on LLMs is a recipe for disaster.”\n\nVideo",
+    "url": "https://x.com/ylecun/status/2128077999094337874",
+    "created_at": "2026-12-02T10:45:07+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2128077773033926656/img/tal5vlNg9GtC8qSV.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2128082800288923739",
     "source": "x",
     "author_handle": "huggingface",
@@ -1276,6 +1297,27 @@
     "author_avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128173745315492053",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Confuse.\n\nJe crois que le mot juste est : \"nous vivons une époque confuse\" - dans laquelle chacun joue un rôle qui n'est pas le sien; et fait le contraire de ce qu'il devrait.\n\nAu hasard :\n\n- La gauche, qui a imposé la laïcité, se bat aujourd'hui pour les signes religieux comme le voile.\n\n- La droite, qui défendait la religion, fait l'inverse.\n\n- Les \"patriotes\", qui devraient se battre pour notre pays, sont en fait les plus fidèles soutiens de la Russie, qui mène une guerre hybride contre notre pays.\n\n- L'extrême gauche soutient aussi la Russie, qui est pourtant le pays le plus socialement inégalitaire du monde - et dont le régime professe de surcroît des valeurs d'extrême droite.\n\n- Alors que les Etats Unis, avec Trump, soutiennent également la Russie, qui fut leur ennemie ultime pendant 75 ans.\n\n- Les \"féministes\" et les \"queers\" soutiennent de fait le Hamas - mouvement islamiste totalement machiste et homophobe - et  ne critiquent jamais les mollahs iraniens ou les talibans.\n\n- David Lisnard, qui, à 95%, n'a jamais vécu que de l'argent public, fait aujourd'hui figure de \"libéral\".\n\n- Les ouvriers, qui constituaient la base de la gauche, votent aujourd'hui pour l'extrême droite.\n\n- Alors que les \"intellectuels\" diplômés, principalement bourgeois, votent pour l'extrême gauche.\n\n- Les écologistes, qui se battent contre le changement climatique, sont totalement opposés à l'énergie nucléaire - qui est l'une des moins carbonées qui soient (et contre le fret ferroviaire - Lyon-Turin qui réduirait le nombre de camions polluant les Alpes).\n\n- Marine Tondelier, qui affirmait il y a 3 ans que J.L. Mélenchon était \"un de ses pseudo leaders qui passe son temps à provoquer tout le monde par des tweets intempestifs\", a juré récemment de se battre pour le faire élire.\n\n- LFI, qui se bat contre la droite \"identitaire\", s'appuie toujours plus sur les mouvements \"décoloniaux\" - bien plus identitaires encore.\n\n- Des lycéens dégradent leurs lycées pour protester contre le fait qu'ils soient trop dégradés.\n\nEtc.\n\nLes historiens auront du mal à expliquer cette époque; et pourquoi chacun a mis un masque pour jouer son personnage contraire.\n\nMais le fait est que cela donne  à notre époque un air de carnaval grotesque.🙂\n\n...",
+    "url": "https://x.com/ylecun/status/2128173745315492053",
+    "created_at": "2026-12-02T17:05:35+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYi_xckW8AE3JAV.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",

@@ -1,7 +1,7 @@
 {
   "mistralai": {
     "handle": "MistralAI",
-    "name": "Mistral AI",
+    "name": "Mistral",
     "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_400x400.jpg",
     "avatar_local": "assets/avatars/MistralAI-300b0c0402.jpg"
   },
@@ -14,8 +14,8 @@
   "demishassabis": {
     "handle": "demishassabis",
     "name": "Demis Hassabis",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1990472620614053888%2FxrAu0wQL_400x400.jpg",
-    "avatar_local": "assets/avatars/demishassabis-114d874e89.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "avatar_local": "assets/avatars/demishassabis-cf169ffb19.jpg"
   },
   "aravsrinivas": {
     "handle": "AravSrinivas",
@@ -26,20 +26,20 @@
   "clementdelangue": {
     "handle": "ClementDelangue",
     "name": "clem 🤗",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1100512198139498497%2FutHSJ4st_400x400.png",
-    "avatar_local": "assets/avatars/ClementDelangue-1f79cc0d70.png"
+    "avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "avatar_local": "assets/avatars/ClementDelangue-dc4bd57f0a.png"
   },
   "ylecun": {
     "handle": "ylecun",
     "name": "Yann LeCun",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1483577865056702469%2FrWA-3_T7_400x400.jpg",
-    "avatar_local": "assets/avatars/ylecun-6e155a9fd0.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "avatar_local": "assets/avatars/ylecun-06016c8b8f.jpg"
   },
   "jackclarksf": {
     "handle": "jackclarkSF",
     "name": "Jack Clark",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F726446881547517952%2FULhSTKxN_400x400.jpg",
-    "avatar_local": "assets/avatars/jackclarkSF-9643880dfd.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/726446881547517952/ULhSTKxN_400x400.jpg",
+    "avatar_local": "assets/avatars/jackclarkSF-a5dccb4346.jpg"
   },
   "officiallogank": {
     "handle": "OfficialLoganK",
@@ -122,8 +122,8 @@
   "darioamodei": {
     "handle": "DarioAmodei",
     "name": "Dario Amodei",
-    "avatar": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_400x400.jpg",
-    "avatar_local": "assets/avatars/DarioAmodei-03e9d791e1.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2015835742577012736%2FuOwdzrEz_400x400.jpg",
+    "avatar_local": "assets/avatars/DarioAmodei-0a8bfa6694.jpg"
   },
   "mustafasuleyman": {
     "handle": "mustafasuleyman",
@@ -164,8 +164,8 @@
   "jeffdean": {
     "handle": "JeffDean",
     "name": "Jeff Dean",
-    "avatar": "https://pbs.twimg.com/profile_images/935325968280907776/AcBo6zJc_400x400.jpg",
-    "avatar_local": "assets/avatars/JeffDean-527feaa83e.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F935325968280907776%2FAcBo6zJc_400x400.jpg",
+    "avatar_local": "assets/avatars/JeffDean-ac85f219d6.jpg"
   },
   "ilyasut": {
     "handle": "ilyasut",
@@ -194,8 +194,8 @@
   "_akhaliq": {
     "handle": "_akhaliq",
     "name": "AK",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1451191636810092553%2FkpM5Fe12_400x400.jpg",
-    "avatar_local": "assets/avatars/_akhaliq-854b0dde19.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_400x400.jpg",
+    "avatar_local": "assets/avatars/_akhaliq-c278af3657.jpg"
   },
   "spacexsi": {
     "handle": "SpaceXSI",
