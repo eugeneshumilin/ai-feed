@@ -529,6 +529,25 @@
     "article_blocks": []
   },
   {
+    "id": "x:2128352067354075465",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "I am excited to be in Tokyo next week with @ariG23498 and many others 🕺\n\nWe will be talking about Kernels at OSS Japan and PyTorch Day Japan 🔥\n\nMany @huggingface team members will be around that time, including @LysandreJik @SergioPaniego @alvarobartt @_DhruvNair_ and more.",
+    "url": "https://x.com/huggingface/status/2128352067354075465",
+    "created_at": "2026-12-03T04:54:10+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "rss:https://huggingface.co/blog/qvac/visionpsy2-blog",
     "source": "rss",
     "author_handle": "Hugging Face",
@@ -960,6 +979,27 @@
     "author_avatar": "",
     "is_reply": false,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128489434308129274",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "The reward for faster inference is finding out how slow your tools are.\n\n@nserrino of @gimletlabs models a 10x speedup on one agent trace. Tool calls go from 18% of the wait to 67%.\n\nFull Code Summit talk:\n\npiped.video/5cLSqc4i3WY",
+    "url": "https://x.com/swyx/status/2128489434308129274",
+    "created_at": "2026-12-03T14:00:01+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYnlzVUWEAAlLnV.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",
@@ -1650,6 +1690,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2128561205245886839",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "We post-trained Qwen3.8-27B from 35.7% -> 92.4% accuracy on multi-year, clinical EHR tasks.\n\nThat’s level with Opus 5.5 (90.8%) and 12 to 24 points ahead of five other frontier models, at under 2 cents a task.\n\nHow we built it 🧵\n\nVideo",
+    "url": "https://x.com/ClementDelangue/status/2128561205245886839",
+    "created_at": "2026-12-03T18:45:12+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2128551791486783490/img/MKI0-WloCMXqPr0g.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2128562410038399436",
     "source": "x",
     "author_handle": "GoogleDeepMind",
@@ -1720,6 +1781,27 @@
     "created_at": "2026-12-03T19:12:15+00:00",
     "media": [],
     "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128570484937879746",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "Dear Washington, a quick refresher.\n\n(made this video 2 years ago, didnt expect it to age this well)\n\npiped.video/watch?v=sfriJCVS…",
+    "url": "https://x.com/ClementDelangue/status/2128570484937879746",
+    "created_at": "2026-12-03T19:22:05+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYoyjYkbUAALNKy.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
     "is_reply": false,
     "is_retweet": true,
     "quoted_text": "",

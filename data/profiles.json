@@ -32,20 +32,20 @@
   "ylecun": {
     "handle": "ylecun",
     "name": "Yann LeCun",
-    "avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
-    "avatar_local": "assets/avatars/ylecun-06016c8b8f.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1483577865056702469%2FrWA-3_T7_400x400.jpg",
+    "avatar_local": "assets/avatars/ylecun-6e155a9fd0.jpg"
   },
   "jackclarksf": {
     "handle": "jackclarkSF",
     "name": "Jack Clark",
-    "avatar": "https://pbs.twimg.com/profile_images/726446881547517952/ULhSTKxN_400x400.jpg",
-    "avatar_local": "assets/avatars/jackclarkSF-a5dccb4346.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F726446881547517952%2FULhSTKxN_400x400.jpg",
+    "avatar_local": "assets/avatars/jackclarkSF-9643880dfd.jpg"
   },
   "officiallogank": {
     "handle": "OfficialLoganK",
     "name": "Logan Kilpatrick",
-    "avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
-    "avatar_local": "assets/avatars/OfficialLoganK-ff4b7aaec6.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1943787288955084800%2FQOl7OJMc_400x400.jpg",
+    "avatar_local": "assets/avatars/OfficialLoganK-52d2998d22.jpg"
   },
   "emollick": {
     "handle": "emollick",
@@ -182,8 +182,8 @@
   "soumithchintala": {
     "handle": "soumithchintala",
     "name": "Soumith Chintala",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F959995586689691648%2FDAFep10r_400x400.jpg",
-    "avatar_local": "assets/avatars/soumithchintala-5d485f522d.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_400x400.jpg",
+    "avatar_local": "assets/avatars/soumithchintala-8a0b5c72c0.jpg"
   },
   "alexalbert__": {
     "handle": "alexalbert__",
