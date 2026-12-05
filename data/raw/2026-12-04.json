@@ -1079,6 +1079,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2128870740577669271",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Today we’re releasing OpenGigaflow: the first open-source simulator and trained agents that are zero-shot near-SOTA on standard driving benchmarks despite seeing 0 human driving data.\n\nopengigaflow.github.io/blog/…\n\nVideo",
+    "url": "https://x.com/ylecun/status/2128870740577669271",
+    "created_at": "2026-12-04T15:15:11+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2128870364264398848/img/FHZxsC4iY2UQd4gu.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "rss:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
     "source": "rss",
     "author_handle": "Hugging Face",

@@ -384,6 +384,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2129061565135818895",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "🆕 Deep Dive: @ArtificialAnlys’s Intelligence Index!\n\nFull episode + show notes: l.sc/aav5\n\nCofounders @_micah_h and @grmcameron are back on the pod to break down AAIIv5 and what it takes to benchmark an agent that works for hours.\n\n• Why v5 now gives coding, science, knowledge work, and general capability equal weight\n\n• Private tests and held-out answers now account for 60% of the index\n\n• Why cheaper tokens can still mean a bigger bill once you count reasoning, caching, and every turn\n\n• How AA-Briefcase grades an investment-committee deck after an agent takes hundreds of steps through a data room\n\n• What a model can do with a real robot arm and a marker\n\n• How to shortlist models with public scores, then test them on your own workload\n\nSince we recorded, AA shipped Tokedex, its open-source router. You can use it to pick the cheapest model that clears a minimum Intelligence Index score!\n\nLink\n\nInside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt — Latent Space\n\nWhen we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model...\nlatent.space",
+    "url": "https://x.com/swyx/status/2129061565135818895",
+    "created_at": "2026-12-05T03:53:27+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2128928161568370688/n7WR3Dhc?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2129065495093522934",
     "source": "x",
     "author_handle": "emollick",
@@ -437,6 +458,27 @@
     "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2129144335526502520",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Yann LeCun: We mistake fluent language for intelligence, and this LLM generation is wrong just like the ones before it\n\n“It's not because machines are good at a certain number of tasks that they have all the underlying intelligence.”\n\n“They're great tools, like computers have been for the last five decades.”\n\n“There's been generation after generation of AI scientists since the 1950s claiming that the technique that they just discovered was going to be the ticket for human-level intelligence.”\n\n“This generation with LLM is also wrong. I've seen three of those generations in my lifetime.”\n\nVideo",
+    "url": "https://x.com/ylecun/status/2129144335526502520",
+    "created_at": "2026-12-05T09:22:21+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2129144140097052672/img/5xN0a1mmtxaJFwua.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",

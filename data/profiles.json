@@ -38,8 +38,8 @@
   "jackclarksf": {
     "handle": "jackclarkSF",
     "name": "Jack Clark",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F726446881547517952%2FULhSTKxN_400x400.jpg",
-    "avatar_local": "assets/avatars/jackclarkSF-9643880dfd.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/726446881547517952/ULhSTKxN_400x400.jpg",
+    "avatar_local": "assets/avatars/jackclarkSF-a5dccb4346.jpg"
   },
   "officiallogank": {
     "handle": "OfficialLoganK",
@@ -50,8 +50,8 @@
   "emollick": {
     "handle": "emollick",
     "name": "Ethan Mollick",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1601382188712398850%2F3AAOlqrX_400x400.jpg",
-    "avatar_local": "assets/avatars/emollick-9268ebf121.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "avatar_local": "assets/avatars/emollick-ceb0d0c94a.jpg"
   },
   "simonw": {
     "handle": "simonw",
@@ -206,7 +206,7 @@
   "polynoamial": {
     "handle": "polynoamial",
     "name": "Noam Brown",
-    "avatar": "https://pbs.twimg.com/profile_images/1872883170292457472/8ywVGO5M_400x400.jpg",
-    "avatar_local": "assets/avatars/polynoamial-2515df55bb.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1872883170292457472%2F8ywVGO5M_400x400.jpg",
+    "avatar_local": "assets/avatars/polynoamial-778eb34799.jpg"
   }
 }
