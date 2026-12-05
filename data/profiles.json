@@ -110,8 +110,8 @@
   "sama": {
     "handle": "sama",
     "name": "Sam Altman",
-    "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
-    "avatar_local": "assets/avatars/sama-e04eed45ad.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2046764873200394240%2Fr7BxVezs_400x400.jpg",
+    "avatar_local": "assets/avatars/sama-dc64a7f723.jpg"
   },
   "gdb": {
     "handle": "gdb",
@@ -206,7 +206,7 @@
   "polynoamial": {
     "handle": "polynoamial",
     "name": "Noam Brown",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1872883170292457472%2F8ywVGO5M_400x400.jpg",
-    "avatar_local": "assets/avatars/polynoamial-778eb34799.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/1872883170292457472/8ywVGO5M_400x400.jpg",
+    "avatar_local": "assets/avatars/polynoamial-2515df55bb.jpg"
   }
 }

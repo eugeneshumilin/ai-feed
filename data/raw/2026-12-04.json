@@ -1079,6 +1079,25 @@
     "article_blocks": []
   },
   {
+    "id": "x:2128866437393797216",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "forget all benchmarks. the biggest Claude fan I know (my wife) just canceled her subscription and moved all her coding & personal writing to Neon.\n\nhardest eval passed ✅",
+    "url": "https://x.com/demishassabis/status/2128866437393797216",
+    "created_at": "2026-12-04T14:58:05+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2128870740577669271",
     "source": "x",
     "author_handle": "ylecun",
