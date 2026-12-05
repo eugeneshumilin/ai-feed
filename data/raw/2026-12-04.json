@@ -139,6 +139,25 @@
     "article_blocks": []
   },
   {
+    "id": "rss:https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "rss",
+    "author_handle": "OpenAI",
+    "author_name": "OpenAI",
+    "text": "Sierra completes 3 months of work in 2 days with Codex\n\nSierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "created_at": "2026-12-04T00:00:00+00:00",
+    "media": [],
+    "author_avatar": "",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2128647420531851513",
     "source": "x",
     "author_handle": "OfficialLoganK",
@@ -1472,6 +1491,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2128942369407992204",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "🟡 Had an in-depth chat with Hugging Face's @ClementDelangue at GTC DC -- we covered:\n\n- what the Jensen drama means for the Nvidia-HF deal\n\n- how a sense of normalcy is returning to the open-source AI discourse\n\n- what China's AI advances mean for researchers worldwide\n\n- how HF has still not received the full agent traces from the OpenAI hack...\n\nRead the full thing here:\n\nsemafor.com/article/12/04/20…",
+    "url": "https://x.com/ClementDelangue/status/2128942369407992204",
+    "created_at": "2026-12-04T19:59:49+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYuEnDfWwAA9aWL.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2128949248779833491",
     "source": "x",
     "author_handle": "GoogleDeepMind",
@@ -1504,6 +1544,27 @@
     "author_avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2128956641773297962",
+    "source": "x",
+    "author_handle": "polynoamial",
+    "author_name": "Noam Brown",
+    "text": "we knew\n\nNew Scientist (@newscientist)\n\nAn AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved newscientist.com/article/260…\n\nLink\n\nOpenAI solved a huge problem in computer science and didn’t even notice | New Scientist\n\nAn AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what...\nnewscientist.com\n\n— http://nitter.mizuki.st/newscientist/status/2128869784489963696#m",
+    "url": "https://x.com/polynoamial/status/2128956641773297962",
+    "created_at": "2026-12-04T20:56:32+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2128869787178512384/GWPgtbp5?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1872883170292457472/8ywVGO5M_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",

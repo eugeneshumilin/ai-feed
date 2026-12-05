@@ -32,8 +32,8 @@
   "ylecun": {
     "handle": "ylecun",
     "name": "Yann LeCun",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1483577865056702469%2FrWA-3_T7_400x400.jpg",
-    "avatar_local": "assets/avatars/ylecun-6e155a9fd0.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "avatar_local": "assets/avatars/ylecun-06016c8b8f.jpg"
   },
   "jackclarksf": {
     "handle": "jackclarkSF",
@@ -44,14 +44,14 @@
   "officiallogank": {
     "handle": "OfficialLoganK",
     "name": "Logan Kilpatrick",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1943787288955084800%2FQOl7OJMc_400x400.jpg",
-    "avatar_local": "assets/avatars/OfficialLoganK-52d2998d22.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
+    "avatar_local": "assets/avatars/OfficialLoganK-ff4b7aaec6.jpg"
   },
   "emollick": {
     "handle": "emollick",
     "name": "Ethan Mollick",
-    "avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
-    "avatar_local": "assets/avatars/emollick-ceb0d0c94a.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1601382188712398850%2F3AAOlqrX_400x400.jpg",
+    "avatar_local": "assets/avatars/emollick-9268ebf121.jpg"
   },
   "simonw": {
     "handle": "simonw",
