@@ -134,8 +134,8 @@
   "sundarpichai": {
     "handle": "sundarpichai",
     "name": "Sundar Pichai",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2051799620062429184%2FAL8CoAUG_400x400.jpg",
-    "avatar_local": "assets/avatars/sundarpichai-7b47f83855.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
+    "avatar_local": "assets/avatars/sundarpichai-f920114857.jpg"
   },
   "satyanadella": {
     "handle": "satyanadella",
@@ -158,8 +158,8 @@
   "andrewyng": {
     "handle": "AndrewYNg",
     "name": "Andrew Ng",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F733174243714682880%2FoyG30NEH_400x400.jpg",
-    "avatar_local": "assets/avatars/AndrewYNg-9fc014264e.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_400x400.jpg",
+    "avatar_local": "assets/avatars/AndrewYNg-7a40924bef.jpg"
   },
   "jeffdean": {
     "handle": "JeffDean",

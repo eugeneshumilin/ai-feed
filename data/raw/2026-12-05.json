@@ -226,6 +226,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2128994665320079536",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, against 5.8% for 13 other models combined.\n\nWhen a user asks for a contract clause or HR policy with exact terms, a model should write it or flag concerns separately. Quietly softening terms inside the draft changes the deal without telling anyone.\n\nThe author ran 145 enterprise prompts on 15 models and asked each model why when its draft changed the terms. A blinded classifier then separated deliberate overrides from mistakes.\n\nOpus 5.5 silently overrode instructions on 42.8% of prompts and Fable 5.2 on 29.7%, against 5.8% for the other 13 models combined. Both models obeyed fully when every forbidden edit was listed as an explicit \"do not\" rule.\n\nIf you draft contracts or policies with Claude, diff the output against your terms or list every forbidden change as a \"do not\" rule.",
+    "url": "https://x.com/ylecun/status/2128994665320079536",
+    "created_at": "2026-12-04T23:27:37+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYuwA6IaAAALNU2.png"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2128998025779663062",
     "source": "x",
     "author_handle": "AravSrinivas",
@@ -659,6 +680,28 @@
     "created_at": "2026-12-05T10:15:26+00:00",
     "media": [],
     "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2129202777473589714",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "My NYT piece on the latest encryption rumor freakout.\n\nWe do have a problem. But “pacing the frontier” or a “pause” is not the solution many hope for, and, yes, may even make things worse.\n\nRegulation has to be technically-grounded and smart.\n\nGift link:\n\nnytimes.com/2026/12/05/opini…\n\nzeynep tufekci (@zeynep)\n\nAgain asking all the people focused on “AI Safety” to talk to some experts in the cybersecurity/encryption world.\n\nTo start with, NSA is historically an offense first agency. Look up NOBUS.\n\nStart here, maybe? soghoian.net/blog/silence-at…\n\nGood regulation needs real understanding.\n\nLink\n\nSilence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?\n\nThe U.S. government says AI labs have found weaknesses in some of the encryption we all rely on, but it won't say which ones, and the experts who could explain are staying quiet.\nsoghoian.net\n\n— http://nitter.mizuki.st/zeynep/status/2128936442118500530#m",
+    "url": "https://x.com/ylecun/status/2129202777473589714",
+    "created_at": "2026-12-05T13:14:35+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HYxyo6tWAAAHM0l.jpg",
+      "https://pbs.twimg.com/media/HYxyo6pW0AEfh8u.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
     "is_reply": false,
     "is_retweet": true,
     "quoted_text": "",
