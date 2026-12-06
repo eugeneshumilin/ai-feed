@@ -40,6 +40,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2129335096302092795",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "Hugging Face CEO Clem Delangue says Google, Anthropic and OpenAI each have as much compute as all of China\n\n\"Google, Anthropic, OpenAI, each, not the three of them, each have as much compute as the whole of China\"\n\n\"A company going from zero six years ago to now like a 1.1 trillion dollar company in a situation of power where they can basically negotiate with the American Department of War\"\n\n\"It's crazy how concentrated it is\"\n\nHugging Face is in a deal to join Nvidia, and Delangue argues open source is the only real check on a handful of labs that control the compute ($NVDA $GOOGL $AMZN)\n\nWashington keeps framing AI as a race with China. Delangue says the bigger story is how few companies own the race\n\nvia @YahooFinance, featuring @ClementDelangue\n\nVideo",
+    "url": "https://x.com/ClementDelangue/status/2129335096302092795",
+    "created_at": "2026-12-05T22:00:22+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2129335075305320448/img/8G2VoBkvPlAfaVwF.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2129336314948681895",
     "source": "x",
     "author_handle": "demishassabis",
@@ -70,6 +91,27 @@
     "author_avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2129350299685138537",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "In 2023, Biden's Commerce Secretary Gina Raimondo told NBC the U.S. would block only its top chips from China: \"We will also still continue to sell, you know, billions of dollars of chips a year to China\"\n\nGavin Baker says the A800s in the satellite report \"were legally sold into China under the Biden admins export control rules.\"\n\nOn the latest All-In, David Sacks called that policy \"no leading edge chips, but deprecated chips can be sold.\"\n\nRaimondo's own words from the time back both of them up. She says the line was only the \"most sophisticated American chips to China that they want for their military capacity,\" and no company would sell those \"on my watch.\"\n\nEverything below that line kept shipping, she says, because \"the vast majority of chips that are made are not, you know, the leading edge, cutting edge.\" That included Nvidia's A800, a cut-down A100 built to fit under the 2022 limit, though Commerce later pulled it in October 2023.\n\nHer bottom line on the lower-grade chips: \"which by the way, Chuck, is good for America. Creates revenue for American companies, which they can plow back into research and development, which allows us to lead the world in innovation.\"\n\nVideo\n\nGavin Baker (@GavinSBaker)\n\nYes. These A800s were legally sold into China under the Biden admins export control rules.\n\nSixteen A800s is an irrelevant amount of compute at 0.001% of an American frontier cluster. Sixteen A800s are only capable of training a tiny little AI model that is effectively lobotomized relative to the American frontier.\n\nActually think this is prima facie evidence that our export controls were working: keeping China behind America in AI, keeping their military AI primitive relative to ours, slowing Huawei and maximizing our leverage vs. China.\n\nAnd now, by adapting much stricter export control rules,  we are going to throw all this away and increase the odds that China catches or surpasses America in AI.\n\nSo self-destructive. Difficult to believe that our elected representatives can be so ignorant, so powerful and so dangerous to America on such an important issue.\n\n— http://nitter.mizuki.st/GavinSBaker/status/2129332485943423098#m",
+    "url": "https://x.com/ClementDelangue/status/2129350299685138537",
+    "created_at": "2026-12-05T23:00:47+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2129349393983905792/img/hBFJ-M9lEllnXiiT.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",
@@ -190,6 +232,28 @@
     "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
     "is_reply": true,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2129403975464280288",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "Hugging Face's Clem Delangue says Google, Anthropic and OpenAI each have as much compute as all of China\n\n\"Google, Anthropic, OpenAI, each, not the three of them, each have as much compute as the whole of China.\"\n\nVideo\n\nCEOInterviews.AI (@CEOinterview)\n\nHugging Face's Clem Delangue says when OpenAI's agent swarm hit them, the frontier models' safeguards blocked them from fighting back\n\n[ Deirdre: Would you advocate for open sourcing the frontier or just below that? ]\n\n\"So for us, for example, the funny thing is that when we got cyber attacked, we couldn't defend ourselves with the frontier APIs because we were blocked by the safeguards.\"\n\n\"That's a very good example of what I call like AI virtue signaling... in many cases they do more harm than actually kind of like make the world safer because it blocks more the defenders than the attackers.\"\n\n[ Deirdre: And in that case it wasn't a bad actor, it was OpenAI, right? ]\n\n\"Yeah, I mean I think what we might see in the next few months is that actually the vast majority of the risks are concentrated in frontier closed-source labs that are acting behind closed doors.\"\n\nVideo\n\n— http://nitter.mizuki.st/CEOinterview/status/2129055260618715434#m",
+    "url": "https://x.com/ClementDelangue/status/2129403975464280288",
+    "created_at": "2026-12-06T02:34:04+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2129403949669351426/img/GtDGiEaJqKRItBXo.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2129055236149198848/img/k6NC8RGxoOB39XjV.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",
@@ -387,6 +451,27 @@
     "media": [],
     "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
     "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2129546502762860847",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx @NeurIPS & AIEi Sydney 🇦🇺🦘",
+    "text": "￼\n\naussie mcdonalds wifi does not disappoint",
+    "url": "https://x.com/swyx/status/2129546502762860847",
+    "created_at": "2026-12-06T12:00:25+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HY2rQOibAAAm5Zh.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
     "is_retweet": false,
     "quoted_text": "",
     "quoted_author": "",
