@@ -110,8 +110,8 @@
   "sama": {
     "handle": "sama",
     "name": "Sam Altman",
-    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2046764873200394240%2Fr7BxVezs_400x400.jpg",
-    "avatar_local": "assets/avatars/sama-dc64a7f723.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
+    "avatar_local": "assets/avatars/sama-e04eed45ad.jpg"
   },
   "gdb": {
     "handle": "gdb",
