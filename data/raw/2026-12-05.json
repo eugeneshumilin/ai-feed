@@ -901,6 +901,25 @@
     "article_blocks": []
   },
   {
+    "id": "x:2129268406989832446",
+    "source": "x",
+    "author_handle": "simonw",
+    "author_name": "Simon Willison",
+    "text": "The average person's experience of AI is so wildly different from the tech enthusiast's that it's difficult to put into words.\n\nMy partner uses Gemini for work. She asked it to do some online research which involves gathering videos and putting them in a spreadsheet. (She's an artist, so she needs references for a bunch of specific locations).\n\nEverything I've heard about the latest Gemini models is fantastic, and my understanding is that they have native YouTube analysis capabilities so I would expect it to do a good job on exactly this kind of task.\n\nLet me tell you--it gave her one of the worst AI responses I've ever seen. It ignored instructions, didn't review any videos before including them in the spreadsheet, and admitted to hallucinating data.\n\nShe doesn't use these tools much, so she simply tried again a few times in new chats with more specific instructions. She had probably five separate chats with the same results.\n\nI was baffled so I asked her if I could talk to it and figure out why it did so poorly. It turns out her company is paying for unlimited tokens on a version of Gemini that is entirely sandboxed and castrated.\n\nIt can't look at the videos at all. It was skimming meta data and making guesses based on that. The worst part is that it failed to flag its own limitations.\n\nI spent the next hour going back and forth trying to find some way to get it to do what she needed. Okay--it can't take control of her chrome and take screenshots, it can't access files on her computer--can it create a virtual machine, write python code to take a YouTube link, turn it into a video file, split that video into screenshots, and review that? No! It can't write and execute its own code! What??? Its code use is limited to outputting code to chat ONLY. She's basically in the GPT-3.5 era. I spent an hour chatting with it and trying to come up with a solution and the best one I found was asking her company for access to a better version.\n\nAt the end, I asked it for an HTML summarizing the conversation, the task it was given, its limitations, and the solutions we explored. My idea was to leave my partner with something she could show to her manager to explain why the AI isn't helpful for her job in the current state.\n\nFirst thing in its chain of thought summary is checking its document output skills, only seeing docx/xlxs/pdf/etc (not including HTML) and then switching plan to give me a PDF.\n\nBrother, HTML is just text with rules. The ONE THING this conversation established is that you can do for sure is output text. Just give me the text and I will save it as .html! I had to explain that it definitely can give me HTML and that should just ignore whatever its reading.\n\nNow imagine you're my partner. You've never seen an LLM use chrome or YouTube or your computer. You've never seen it output an HTML file. You ask it to do something and it doesn't do it, so you just think the tool sucks. Then you check today's headlines and you see the Pentagon is using Claude. You check your email and see your company announced its plans to spend millions more on tokens, and leadership is pressuring employees to implement AI in their workflows. You think the world has gone crazy!",
+    "url": "https://x.com/simonw/status/2129268406989832446",
+    "created_at": "2026-12-05T17:35:22+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2129275970515263620",
     "source": "x",
     "author_handle": "emollick",
