@@ -1015,6 +1015,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2129638844811145702",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Yann LeCun: Real agents need a model of the world, and today's chatbots don't have one\n\n\"I do not understand how you can even think of building an agentic system without an agentic system having the ability of predicting the consequences of its actions.\"\n\n\"First of all to fulfill the task that they are being asked to fulfill, but also perhaps to guarantee some safety guardrails.\"\n\n\"The inference process now becomes a search, as opposed to just an autoregressive prediction.\"\n\n\"They just take the action and then après moi, le déluge, as some famous French kings said.\"\n\nVideo",
+    "url": "https://x.com/ylecun/status/2129638844811145702",
+    "created_at": "2026-12-06T18:07:22+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2129638607983923200/img/rMg_1-zn6SF7K_0I.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2129639749929652274",
     "source": "x",
     "author_handle": "AravSrinivas",
