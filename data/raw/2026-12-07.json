@@ -1421,6 +1421,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130031613199413455",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx @NeurIPS & AIEi Sydney 🇦🇺🦘",
+    "text": "Getting the answer right can hide a lot of wasted tokens.\n\n@_philschmid of @GoogleDeepMind compares four agent harnesses across roughly 350 tasks, then shows what changes when the model can do more in a single Bash call.\n\nFull talk:\n\npiped.video/watch?v=AnUH-wLTizU",
+    "url": "https://x.com/swyx/status/2130031613199413455",
+    "created_at": "2026-12-07T20:08:05+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HY9kJoHWsAAte4K.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130032095095406876",
     "source": "x",
     "author_handle": "swyx",
