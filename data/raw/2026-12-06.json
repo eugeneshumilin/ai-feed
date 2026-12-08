@@ -1137,6 +1137,28 @@
     "article_blocks": []
   },
   {
+    "id": "x:2129646481493856530",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "Yes!! xet-backed Container registry\n\nHugging Face (@huggingface)\n\nToday we launch containers 📦\n\nBring OCI & Docker images right next to your models, datasets, and Spaces, same org permissions, tokens, and storage, with no separate registry.\n\nWith Xet and hf containers, small tweaks in massive inference images deduplicate at the chunk level so you only push the change. ⚡️\n\nServed over the HF CDN with multi-connection pulls, automatic cleanup of untagged images, and full compatibility with Docker, Kubernetes, GitHub Actions OIDC, and standard OCI tools.\n\nRead more here huggingface.co/docs/hub/cont…\n\n— http://nitter.mizuki.st/huggingface/status/2128879369602867696#m",
+    "url": "https://x.com/huggingface/status/2129646481493856530",
+    "created_at": "2026-12-06T18:37:42+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HY4GLYoWEAEAMNc.jpg",
+      "https://pbs.twimg.com/media/HYtKKX0W8AE3TfH.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2129655829179904381",
     "source": "x",
     "author_handle": "gdb",

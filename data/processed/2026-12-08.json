@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "id": "x:2130308889682063790",
+      "source": "x",
+      "author_handle": "satyanadella",
+      "author_name": "Satya Nadella",
+      "text": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it:\n\n• Place legal limits on the development and use of the most dangerous AI capabilities\n• Adopt safety regulation, including government evaluations, for advanced frontier models\n• Mobilize the broader tech ecosystem to prevent AI misuse, including by requiring that cloud service providers know the customers who are accessing AI models\n• Build societal resilience and effective response capabilities for AI incidents\n• Strengthen international collaboration.\n\nRead more details from @BradSmi here: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "url": "https://x.com/satyanadella/status/2130308889682063790",
+      "created_at": "2026-12-08T14:29:53+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1221837516816306177/_Ld4un5A_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Безопасность ИИ не терпит откладывания. Поэтому сегодня мы призываем к действию по пяти направлениям, чтобы решить эту проблему:\n\n• Установить правовые ограничения на разработку и использование самых опасных возможностей ИИ\n• Принять регулирование безопасности, включая государственные оценки, для передовых пограничных моделей\n• Мобилизовать более широкую технологическую экосистему для предотвращения سوء использования ИИ, в том числе требуя от облачных провайдеров знание клиентов, получающих доступ к моделям ИИ\n• Построить общественную устойчивость и эффективные возможности реагирования на инциденты с ИИ\n• Укрепить международное сотрудничество.\n\nПодробнее от Брэда Смита здесь: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "context": "Сатья Наделла, CEO Microsoft, публикует манифест по безопасности ИИ с конкретными призывами к регуляторам и индустрии, ссылаясь на детальный пост президента Microsoft Брэда Смита.",
+      "headline": "Microsoft призывает к правовым ограничениям для опасных ИИ и государственным оценкам пограничных моделей",
+      "tag": "бизнес",
+      "score": 9,
+      "avatar_local": "assets/avatars/satyanadella-8540d4a490.jpg"
+    },
+    {
+      "id": "x:2130305683853906053",
+      "source": "x",
+      "author_handle": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "text": "Thank you to His Majesty the King for outlining a very thoughtful set of AI Principles, and for the opportunity to speak about the incredible opportunity we have with AI and why we need human oversight and control of this technology including RSI. Here’s what I shared:",
+      "url": "https://x.com/demishassabis/status/2130305683853906053",
+      "created_at": "2026-12-08T14:17:08+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HZBdjwBXEAEBmwH.jpg?name=orig",
+        "https://pbs.twimg.com/media/HZBdm2jWYAA8X-3.png?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Благодарю Его Величество Короля за изложение очень глубокого набора принципов ИИ и за возможность выступить о невероятных возможностях, которые дает ИИ, и о том, почему нам нужен человеческий надзор и контроль над этой технологией, включая RSI. Вот что я сказал:",
+      "context": "Демис Хассабис, глава Google DeepMind, выступал перед королем (вероятно, تشارلز III) и подчеркнул необходимость человеческого контроля над ИИ, включая рекурсивное самоулучшение (RSI).",
+      "headline": "Демис Хассабис: нужен человеческий контроль над ИИ и RSI, выступал перед королем",
+      "tag": "мнение",
+      "score": 8,
+      "avatar_local": "assets/avatars/demishassabis-d115039ede.jpg",
+      "media_local": [
+        "assets/media/042fa94ac8-0.jpg",
+        "assets/media/042fa94ac8-1.png"
+      ]
+    },
+    {
+      "id": "x:2130302120595181945",
+      "source": "x",
+      "author_handle": "mustafasuleyman",
+      "author_name": "Mustafa Suleyman",
+      "text": "Governments must now define the safe frontier of AI development\n\nIn 2027 governments will need to define the safe frontier for AI development in law. It’s pretty obvious that AI is developing faster than our governance systems. We can’t allow technological acceleration to outrun human control and the democratic process. Industry standards are a good first step, but they aren’t enough on their own.",
+      "url": "https://x.com/mustafasuleyman/status/2130302120595181945",
+      "created_at": "2026-12-08T14:02:59+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "Governments must now define the safe frontier of AI development",
+      "article_blocks": [
+        {
+          "type": "p",
+          "text": "In 2027 governments will need to define the safe frontier for AI development in law. It’s pretty obvious that AI is developing faster than our governance systems. We can’t allow technological acceleration to outrun human control and the democratic process. Industry standards are a good first step, but they aren’t enough on their own."
+        },
+        {
+          "type": "p",
+          "text": "As Brad Smith said today, we risk being “outrun by an intelligence no one fully understands. The time has come to wake up and recognize the obvious: we urgently need a bolder approach.”"
+        },
+        {
+          "type": "p",
+          "text": "Last week we announced our support for OpenAI’s proposal to share perplexity metrics (roughly a pretrained model’s current intelligence, or its power to compress and predict knowledge accurately). This is a key tool to enable governments to define and impose a perplexity cap, which we support as a practical way to start pacing the frontier."
+        },
+        {
+          "type": "p",
+          "text": "Today we’re publishing a detailed report with many concrete governance proposals to spark discussion."
+        },
+        {
+          "type": "p",
+          "text": "Governments must define a “safe frontier” with explicit industry-wide technical definitions for the rate  of progress of frontier models, (for example using mechanisms like perplexity caps in pretraining, or FLOPs measures for post training), sothey can be audited and used to pace frontier development."
+        },
+        {
+          "type": "p",
+          "text": "Autonomous AI development needs strong authorization, monitoring, security, and oversight across the training stack. There must be a pause to higher-risk autonomous development (e.g. autonomous Recursive Self Improvement) when safeguards or monitoring are insufficient."
+        },
+        {
+          "type": "p",
+          "text": "Monitoring and human oversight must remain understandable to people, with independently verifiable evidence rather than reliance on a model’s own account of its behavior. This includes active involvement from approved independent assessors and auditors. That's why our Humanist AI Code of Conduct – our training manual for MAI models – sets a clear expectation: if humans can't understand it, humans can't oversee it."
+        },
+        {
+          "type": "p",
+          "text": "Risk-based KYC should apply at durable control points to identify who controls frontier-scale compute, with verification of access to high-risk AI capabilities."
+        },
+        {
+          "type": "p",
+          "text": "Safety brakes are needed for high-impact systems so that authorized actors can pause, constrain, isolate, revoke credentials, or terminate unauthorized activity independently of the AI system."
+        },
+        {
+          "type": "p",
+          "text": "AI incident response needs defined thresholds for critical incident reporting to exchange vulnerabilities, near misses, emerging misalignment capabilities, misuse signals, and control failures with coordinated government intake and public-private response mechanisms."
+        },
+        {
+          "type": "p",
+          "text": "International coordination is needed to create standards for evaluation, assessor qualifications, dangerous capabilities, high-risk access, incident classification, information sharing, and cross-border response."
+        },
+        {
+          "type": "p",
+          "text": "Ultimately, the true test of this technology is in its ability to deliver real, tangible benefits for billions of people. Our social license to operate comes from people feeling that it’s really improving their livelihoods and having trust that we and governments around the world are continuing to protect that."
+        },
+        {
+          "type": "p",
+          "text": "We are calling for strong governance to prevent AI risks being externalized, to preserve meaningful human control, enable responsible acceleration and diffuse innovation, and to give society confidence that powerful AI can advance science and economic progress while remaining accountable to democratic institutions, and in service of humanity."
+        },
+        {
+          "type": "p",
+          "text": "Read more here\nhttps://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        }
+      ],
+      "translation": "Правительствам уже сейчас нужно определить безопасную границу разработки ИИ в законе.\n\nК 2027 годам правительствам придется законодательно зафиксировать безопасную границу для разработки ИИ. Очевидно, что ИИ развивается быстрее наших систем управления. Мы не можем позволить технологическому ускорению опережать человеческий контроль и демократические процессы. Отраслевые стандарты — хороший первый шаг, но их недостаточно.",
+      "context": "Мустафа Сулейман, глава Microsoft AI, в статье утверждает, что к 2027 году правительства должны законодательно закрепить «безопасную границу» развития ИИ, так как отраслевой саморегуляции уже недостаточно.",
+      "headline": "Мустафа Сулейман: к 2027 году правительства должны законом определить безопасную границу ИИ",
+      "tag": "мнение",
+      "score": 8,
+      "avatar_local": "assets/avatars/mustafasuleyman-2e78c25621.jpg"
+    },
+    {
+      "id": "x:2130021565748429019",
+      "source": "x",
+      "author_handle": "swyx",
+      "author_name": "swyx @NeurIPS & AIEi Sydney 🇦🇺🦘",
+      "text": "personal field notes from aie + neurips sydney 2026\n\n0. 42% more submissions than neurips 2025. insane. somehow they managed to scale reviewers\n1.  between 20-30% of papers flagged as P(AI)>90% by @pangram\n2. huge move from RL papers back to fundamentals : architectures (esp diffusion), pretraining/midtraining/SFT, interpretability\n3. other trending topics: continual learning, looped transformers and recursive LMs/agents, world models\n4. DeepSeek complete dominance: Dspark/Dflash/DeepInfer\n5. @NVIDIA research doing remarkably well: best paper for nemo cascade, gated deltanet\n6.  DOWN: GNNs/Tabular, benchmarks/datasets (renamed to evals, buuuuut subjectively this year was least exciting benchmark year in recent memory - as per our @ArtificialAnlys v5 pod benchmarks are moving from public to private now, so no papers)\n7.  paper awards/recognition system is as broken as ever\n8. new Sejnowski-Hinton Prize nice win for @RaiaHadsell EWC!\n9. cruise party meta is now overplayed since @jordanschneider @natolambert @dylan522p and @FanaHOVA crushed it at last year's goat boat\n\ntopics everyone is asking everyone else:\n- \"does {lab} have RSI\" - stupid question but it gets asked\n- \"is NVIDIA still cooked\" - workload portability/altsilicon real story\n- semis: w/ end of dennard, packaging is next frontier\n- security: how long until bitcoin falls? RSA?\n- llm infra: fixed point in time web search is finally productizing beyond the labs. @ricmac working on a cool piece here for @latentspacepod\n- \"whats next for agents\" - to me very clear: bots and engines. listen to our recent @mattyp @poteto pod\n- nextgen gemini, oai, and ant models. most excitement for gemini, neon was enormous cultural victory. meta/spacexsi/mistral/thinky still not really in the conversation here yet\n- AI systems thinking - see my keynote on AIE Sydney",
+      "url": "https://x.com/swyx/status/2130021565748429019",
+      "created_at": "2026-12-07T19:28:09+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HY9WxItakAAUkMU.jpg?name=orig",
+        "https://pbs.twimg.com/media/HY9W66na0AEduhP.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "🆕 NeurIPS 2026 Preview: @askalphaxiv’s Top 100 Papers of 2026!\n\nWe asked everyone on the pod to pick ONE paper of the year. Five people, four answers, and one paper that got picked twice.\n\nWatch the full episode → https://youtu.be/w-qJVSKI0zk\n\nOur picks for @NeurIPSConf week:\n\n• Rehaan Ahmad (@rehaanahmad171) — Finetuning with Sampling. How far can you push supervised finetuning just by changing how you sample?\n• Lino Le Van — LeJEPA. What should a good learned representation look like?\n• Daniel Kim (@sox8502) AND @swyx — Recursive Language Models. Give the model a REPL and let it write code to inspect its own context.\n• @vibhusapra — Xiaomi MiMo-V2.6. A rare look at the training curves from a large RL run.\n\nThe alphaXiv team started with what people actually read this year, then asked researchers which papers the rankings missed.\n\nAlso on the pod:\n\n• Hawkeye and the race to automate GPU kernel engineering\n• DFlash and DSpark: using diffusion to speed up autoregressive decoding\n• How many times should you loop a transformer?\n• Did DeepSeek-V4.1-Flash deserve to be called DeepSeek V5?\n• The dead salmon problem in AI interpretability\n• How Fast-WAM learns from video, then skips generating the video when it’s time to fold a towel\n\nWe built an interactive index so you can follow along and make your own reading list → https://lspapers.netlify.app/\n\nWhat’s YOUR paper of the year?",
+      "quoted_author": "Latent.Space (@latentspacepod)",
+      "quoted_url": "https://x.com/latentspacepod/status/2129458484567769581",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Личные заметки с AIE + NeurIPS Sydney 2026\n\n0. На 42% больше подач, чем на NeurIPS 2025. Безумно. Как-то они смогли масштабировать ревьюеров.\n1. 20-30% статей помечены как P(AI)>90% по @pangram (вероятность, что написано ИИ).\n2. Огромный сдвиг от статей по RL обратно к фундаментам: архитектуры (особенно диффузия), предобучение/мидтрейнинг/SFT, интерпретируемость.\n3. Другие трендовые темы: continual learning, looped transformers и рекурсивные LM/агенты, мировые модели.\n4. Полное доминирование DeepSeek: Dspark/Dflash/DeepInfer.\n5. Исследования @NVIDIA идут замечательно: лучшая статья для nemo cascade, gated deltanet.\n6. ВНИЗ: GNNs/Tabular, бенчмарки/датасеты (переименованы в evals, но субъективно этот год был наименее захватывающим для бенчмарков за последнее время — как наш @ArtificialAnlys v5 подкаст: бенчмарки уходят из публичных в приватные, поэтому статей нет).\n7. Система наград/признания статей сломана как всегда.\n8. Новый приз Sejnowski-Hinton — приятная победа для @RaiaHadsell за EWC!\n9. Круизная вечеринка мета теперь переиграна, так как @jordanschneider @natolambert @dylan522p и @FanaHOVA разорвали её на прошлогодней goat boat.\nТемы, которые все спрашивают у всех:\n- «есть ли у {лаба} RSI» — глупый вопрос, но его задают\n- «всё ли NVIDIA» — реальная история про переносимость нагрузок/альтернативный кремний\n- полупроводники: с концом закона Деннарда, упаковка — следующий рубеж\n- безопасность: когда упадет биткоин? RSA?\n- инфраструктура LLM: фиксированный во времени веб-поиск наконец продуктовый выходит за пределы лаб. @ricmac работает над крутым материалом для @latentspacepod",
+      "context": "swyx (Шон Ванг) делится полевыми заметками с NeurIPS 2026 в Сиднее: рост подач на 42%, массовое использование ИИ для написания статей, сдвиг к фундаментальным архитектурам, доминирование DeepSeek и успехи NVIDIA.",
+      "headline": "swyx: на NeurIPS 2026 42% больше работ, 30% написано ИИ, доминирует DeepSeek",
+      "tag": "исследование",
+      "score": 8,
+      "avatar_local": "assets/avatars/swyx-c993965f2a.jpg",
+      "media_local": [
+        "assets/media/47645709da-0.jpg",
+        "assets/media/47645709da-1.jpg"
+      ]
+    },
+    {
+      "id": "x:2130332900449001661",
+      "source": "x",
+      "author_handle": "AIatMeta",
+      "author_name": "AI at Meta",
+      "text": "Today we're releasing Muse Ember 1.1, an update to our smallest, most efficient model.\n\nMuse Ember 1.1 pushes the intelligence-efficiency frontier even further, delivering stronger performance across agents, coding, and multimodal evaluations at roughly half the cost per task compared to Muse Ember 1.0. It works especially well as a subagent, with a larger model like Muse Wonder handling planning while Muse Ember takes on repeated tasks.\n\nFree through December 15. Muse Ember 1.1 is available today on Muse Code and the Meta Model API as muse-ember-1.1. After a week, it’s priced at $0.07 per million input tokens and $0.35 per million output tokens, 30% below Muse Ember 1.0, with no premium for long prompts.\n\nLearn more on our research blog: https://go.meta.me/ember",
+      "url": "https://x.com/AIatMeta/status/2130332900449001661",
+      "created_at": "2026-12-08T16:05:17+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HZBzZBQXsAAERPT.jpg?name=orig",
+        "https://pbs.twimg.com/media/HZBza3_X0AAQCM9.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_200x200.png",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Сегодня мы выпускаем Muse Ember 1.1 — обновление нашей самой маленькой и эффективной модели.\n\nMuse Ember 1.1 сдвигает границу интеллекта и эффективности еще дальше, демонстрируя более сильную производительность по агентам, кодингу и мультимодальным оценкам примерно за половину стоимости задачи по сравнению с Muse Ember 1.0. Особенно хорошо работает как сабагент: большая модель вроде Muse Wonder занимается планированием, а Muse Ember берет на себя повторяющиеся задачи.\n\nБесплатно до 15 декабря. Muse Ember 1.1 доступен уже сегодня в Muse Code и Meta Model API как muse-ember-1.1. Через неделю цена составит $0.07 за миллион входных токенов и $0.35 за миллион выходных токенов — на 30% ниже, чем у Muse Ember 1.0, без надбавки за длинные промпты.\n\nПодробнее в нашем исследовательском блоге: https://go.meta.me/ember",
+      "context": "Meta выпускает обновленную компактную модель Muse Ember 1.1 с удвоенной эффективностью и сниженными ценами, позиционируя её как сабагента для задач кодинга и мультимодальных задач.",
+      "headline": "Meta выпустила Muse Ember 1.1 — в 2 раза дешевле и эффективнее, работает как сабагент",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/AIatMeta-fc56e7cd20.png",
+      "media_local": [
+        "assets/media/ca0733d86c-0.jpg",
+        "assets/media/ca0733d86c-1.jpg"
+      ]
+    },
+    {
+      "id": "x:2130238474905346080",
+      "source": "x",
+      "author_handle": "swyx",
+      "author_name": "swyx @NeurIPS & AIEi Sydney 🇦🇺🦘",
+      "text": "guys anthropic is ddosing math\n\nthe worst part is it is just two dudes and claude mogging the past century of mathematicians",
+      "url": "https://x.com/swyx/status/2130238474905346080",
+      "created_at": "2026-12-08T09:50:04+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HZAgmOXaUAAWXu2.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.\n1. abc (over number fields, uniform, optimal to first order, Szpiro, …)\n2. effective Roth (subspace, …)\n3. effective Mordell (Shafarevich, …)\n4. Vojta (Bombieri-Lang, …)\n5. effective Zilber-Pink for all mixed Shimura varieties\n6. a plausible candidate notion of absolute shtuki\n7. a new proof of erh, artin, dedekind (i’ve a line towards rh for motives which i believe has worked for E/\\Q, like with artin i expect automorphy via a particular converse theorem and continuing over the line)\n8. [lots of corollaries further afield, e.g. Skolem decidability etc.]\n\nthe key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time. certainly i think next year people will have fun revisiting all definitions and flying through the theory building! (I’ve been careful about contamination e.g. I don’t know the work but with things like 6. and perhaps a number of others I am certain Scholze and collaborators were there first!)\n\nthe first hard-fought proof of grh i expect to teach us lots, but i think this one will be the one of the two that lasts, and certainly when i give talks im hoping to use this one, if i can fit stuff. (it’s also via stepanov, yes i love it, more weil-like ideas aren’t quite there yet)\n\nwith respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got http://alpo.ge/statements_only.tar.gz (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).",
+      "quoted_author": "levent (@__alpoge__)",
+      "quoted_url": "https://x.com/__alpoge__/status/2130080183470411888",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Ребята, Anthropic ддосит математику\n\nХудшее в том, что это всего два парня и Claude обходит весь прошлый век математиков",
+      "context": "swyx комментирует историю о том, как два математика с помощью Claude добились прорывов в фундаментальных задачах теории чисел (включая abc-гипотезу и эффективные версии теорем Ротта и Морделла), называя это «ддосингом математики».",
+      "headline": "swyx: два математика с Claude сделали прорывы в теории чисел, «ддосят математику»",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/swyx-c993965f2a.jpg",
+      "media_local": [
+        "assets/media/1c574093a4-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2130105136706167114",
+      "source": "x",
+      "author_handle": "satyanadella",
+      "author_name": "Satya Nadella",
+      "text": "Same models, different harnesses, and the harness makes the difference. Great to see Copilot CLI tied for first on the @huggingface leaderboard.",
+      "url": "https://x.com/satyanadella/status/2130105136706167114",
+      "created_at": "2026-12-08T01:00:14+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1221837516816306177/_Ld4un5A_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Tbh I didn't expect this! Copilot CLI ties for first on the @huggingface Harness Leaderboard.\n\nThis release adds three coding agent harnesses: Copilot CLI by @GitHubCopilot, @cline and OpenHands SDK by @OpenHandsDev. The leaderboard runs every harness on the same models and tasks.\n\nOver all five models, Copilot CLI shares first place with OpenCode (52.3 and 52.0).\n\nTwo lines in its system prompt seem to help:\n\n\"Limit your response to 100 words or less.\" On Flint, Copilot CLI writes about a third fewer tokens per call than the median harness (579 vs 887).\n\nIt tells the model there is no user and to try other approaches until the task is done. On Flint, even its failed attempts keep going for a median of 81 tool calls, against 20 to 33 for Claude Code, OpenHands SDK, Codex and OpenCode. It never stops to ask a question.\n\nCline ties for third overall. OpenHands SDK ties for first on GLM-5.3-Flash and DeepSeek-V4.1-Flash.\n\nSame 198 tasks from Terminal-Bench 2.1 and DeepSWE, three attempts each. Only the harness changes.\n\nLeaderboard: https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "quoted_author": "Joël Niklaus (@joelniklaus)",
+      "quoted_url": "https://x.com/joelniklaus/status/2128885485246521438",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2128885453923467264/img/XEn5KjfGxb7UQYpU.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Те же модели, другие ремни (harnesses), и ремень решает всё. Классно видеть, что Copilot CLI разделил первое место на лидерборде @huggingface.",
+      "context": "Сатья Наделла отмечает победу GitHub Copilot CLI в бенчмарке кодинг-агентов Hugging Face, где он разделил первое место с OpenCode, подчеркивая важность системного промпта (harness) для качества агента.",
+      "headline": "Microsoft: Copilot CLI разделил первое место на лидерборде кодинг-агентов Hugging Face",
+      "tag": "бизнес",
+      "score": 7,
+      "avatar_local": "assets/avatars/satyanadella-8540d4a490.jpg",
+      "quoted_media_local": [
+        "assets/media/4504ebe748-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2130056958887780487",
+      "source": "x",
+      "author_handle": "simonw",
+      "author_name": "Simon Willison",
+      "text": "Two new open weight text-to-speech models - I ran both of them on my Mac and had Claude knock up a UI that includes a live transcription mode, details here: https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "url": "https://x.com/simonw/status/2130056958887780487",
+      "created_at": "2026-12-07T21:48:48+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_200x200.jpeg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Introducing Transcribe 2.0.\n\nThe world’s best open speech recognition model, giving a new meaning to state-of-the-art. Now also available in Nano size.\n\nReleased under Apache 2.0",
+      "quoted_author": "Cohere (@cohere)",
+      "quoted_url": "https://x.com/cohere/status/2129946885452615697",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HY882OBbkAAse-V.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Две новые открытые модели text-to-speech — запустил обе на своем Mac и попросил Claude накидать UI с режимом живой транскрипции, детали тут: https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "context": "Саймон Уиллисон протестировал новые открытые модели распознавания речи (Transcribe 2.0 от Cohere и, вероятно, другую) на Mac и быстро собрал интерфейс с живой транскрипцией через Claude.",
+      "headline": "Cohere выпустила Transcribe 2.0 — лучшую открытую модель распознавания речи под Apache 2.0",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/simonw-6af174276e.jpg",
+      "quoted_media_local": [
+        "assets/media/e4fdc8f3cc-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2130054234397896732",
+      "source": "x",
+      "author_handle": "perplexity_ai",
+      "author_name": "Perplexity",
+      "text": "We're publishing how we use agents to triage alerts, patch vulnerabilities, and contain threats.\n\nAgents now perform nearly all our security operations work, with human approval enforced for consequential actions like quarantining a laptop.\n\nhttps://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed",
+      "url": "https://x.com/perplexity_ai/status/2130054234397896732",
+      "created_at": "2026-12-07T21:37:58+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Мы публикуем описание того, как используем агентов для триажа алертов, патчинга уязвимостей и сдерживания угроз. Агенты теперь выполняют практически всю нашу работу по безопасности, при этом человеческое одобрение обязательно для критических действий, например, карантинирования ноутбука.",
+      "context": "Perplexity делится опытом внедрения агентов в собственные процессы безопасности — редкий кейс production-использования агентов для критичных задач.",
+      "headline": "Perplexity: агенты выполняют почти всю работу по безопасности с человеческим контролем",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/perplexity_ai-c8e086bd8c.jpg"
+    },
+    {
+      "id": "x:2130005290460541181",
+      "source": "x",
+      "author_handle": "AndrewYNg",
+      "author_name": "Andrew Ng",
+      "text": "We just launched “Agent Harness Engineering”, a short course on the basics of building an agent harness. New: This comes with a Practice Build environment (shown in the image) in which you can prompt a coding agent to build a harness; and as you build, a separate AI guide the green area) watches over your shoulder, gives suggestions, and cheers your progress. This is a new way to practice AI Engineering skills. Please check it out!\nhttps://www.deeplearning.ai/courses/agent-harness-engineering",
+      "url": "https://x.com/AndrewYNg/status/2130005290460541181",
+      "created_at": "2026-12-07T18:23:29+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HY9A3ELbAAEGU4D.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Мы только что запустили «Agent Harness Engineering» — короткий курс по основам построения агента-харнеса. Новинка: в курс входит среда Practice Build (на скриншоте), где можно просить кодового агента собрать харнес; пока вы строите, отдельный ИИ-гид (зелёная область) смотрит за плечом, даёт советы и хвалит за прогресс. Это новый способ практики навыков AI Engineering. Загляните!",
+      "context": "Эндрю Нг, основатель DeepLearning.AI, анонсировал новый практический курс по созданию инфраструктуры для агентов с интерактивной средой и ИИ-наставником.",
+      "headline": "DeepLearning.AI запустила курс Agent Harness Engineering с ИИ-наставником",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/AndrewYNg-e4960a6318.jpg",
+      "media_local": [
+        "assets/media/65cd0b6e5e-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2130335640760062113",
+      "source": "x",
+      "author_handle": "perplexity_ai",
+      "author_name": "Perplexity",
+      "text": "Jensen Huang is a longtime Perplexity user for his own research.\n\nNow @NVIDIA teams use Computer to build pricing dashboards, prep executive keynotes, and pull cited briefings.\n\n\"It makes no sense to me that there's a CEO in the world who's not using Perplexity,\" Jensen says.",
+      "url": "https://x.com/perplexity_ai/status/2130335640760062113",
+      "created_at": "2026-12-08T16:16:11+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2130335476888604672/img/PgapjHMs9dnlUvaC.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Дженсен Хуанг давно использует Perplexity для собственных исследований. Теперь команды NVIDIA используют Computer для построения дашбордов ценообразования, подготовки ключевых докладов руководства и получения обзорных справок с цитированием. «Мне непонятно, как может существовать CEO, который не использует Perplexity», — говорит Дженсен.",
+      "context": "Perplexity демонстрирует социальное доказательство: CEO NVIDIA и его команды активно используют их продукт Computer для рабочих задач.",
+      "headline": "Perplexity: Дженсен Хуанг и команды NVIDIA используют Computer для аналитики и докладов",
+      "tag": "бизнес",
+      "score": 6,
+      "avatar_local": "assets/avatars/perplexity_ai-c8e086bd8c.jpg",
+      "media_local": [
+        "assets/media/475d8ca04d-0.jpg"
+      ]
+    },
+    {
+      "id": "rss:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "rss",
+      "author_handle": "Google DeepMind",
+      "author_name": "Google DeepMind",
+      "text": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "created_at": "2026-12-08T14:20:38+00:00",
+      "media": [],
+      "author_avatar": "",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Nano Banana 3 приносит точный творческий контроль вашим изображениям.",
+      "context": "Google DeepMind анонсировала новую версию модели Nano Banana 3, дающей детальный контроль над генерацией изображений.",
+      "headline": "Google DeepMind представила Nano Banana 3 для точного контроля генерации изображений",
+      "tag": "релиз",
+      "score": 6
+    },
+    {
+      "id": "x:2130220256451084794",
+      "source": "x",
+      "author_handle": "_akhaliq",
+      "author_name": "AK",
+      "text": "BLIP-3D\n\nFully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation\n\npaper: https://huggingface.co/papers/2612.04855",
+      "url": "https://x.com/_akhaliq/status/2130220256451084794",
+      "created_at": "2026-12-08T08:37:41+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2130220216240254976/img/JBbESmtfYjyPHhuk.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "BLIP-3D — полностью открытый рецепт и данные для унифицированной генерации 3D из текста и изображений. Статья: https://huggingface.co/papers/2612.04855",
+      "context": "Исследователь AK (@_akhaliq) делится ссылкой на открытый репозиторий BLIP-3D с полным рецептом обучения и данными для text-to-3D и image-to-3D.",
+      "headline": "AK: BLIP-3D — открытый рецепт и данные для генерации 3D из текста и изображений",
+      "tag": "исследование",
+      "score": 6,
+      "avatar_local": "assets/avatars/_akhaliq-60774c9a67.jpg",
+      "media_local": [
+        "assets/media/099a299fb8-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2130107378624504318",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "I have been asking various AIs to make a shader (a procedurally generated program using math) of a drowned neogothic city as a benchmark for years.\n\nWith some help from Astra, here is a full gallery of 86 models, a useful way to see AI progress visually: https://the-drowned-city.netlify.app/",
+      "url": "https://x.com/emollick/status/2130107378624504318",
+      "created_at": "2026-12-08T01:09:09+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2130106224867942401/img/6k3kbho_71BrV8MX.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Had some early access to Muse Wonder, but did not get a chance to use it a ton, yet it seems like a good model from limited test\n\nPerhaps more impressive, compare the progress since April in my drowned neogothic city twigl shader test. Very fast progress from Meta in a short time",
+      "quoted_author": "Ethan Mollick (@emollick)",
+      "quoted_url": "https://x.com/emollick/status/2109714218014667039",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2109712973229080576/img/DJO8PYjT-1A-gtfc.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Я уже годами прошу разные ИИ сделать шейдер (процедурно генерируемую программу на математике) утопленного неоготического города как бенчмарк. С помощью Astra вот полная галерея из 86 моделей — наглядный способ увидеть прогресс ИИ визуально: https://the-drowned-city.netlify.app/",
+      "context": "Итан Моллик собрал визуальный бенчмарк из 86 моделей по старому тесту с шейдером города, показывая динамику качества генерации кода за месяцы.",
+      "headline": "Итан Моллик опубликовал галерею из 86 моделей для визуального бенчмарка шейдеров",
+      "tag": "исследование",
+      "score": 6,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "media_local": [
+        "assets/media/78d2d138e8-0.jpg"
+      ],
+      "quoted_media_local": [
+        "assets/media/78d2d138e8-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2130040018874085800",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "So what is the prevailing view about handling safety with open weights models as they grow better? I feel like asking this often runs into a religious war about open vs. closed, but there really are known risks associated with high-ability abliterated models that need mitigation.",
+      "url": "https://x.com/emollick/status/2130040018874085800",
+      "created_at": "2026-12-07T20:41:29+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Каково преобладающее мнение о работе с безопасностью открытых весов по мере их улучшения? Кажется, что этот вопрос часто перерастает в религиозную войну открытости против закрытости, но реально существуют известные риски высокоспособных аблятированных моделей, требующие смягчения.",
+      "context": "Итан Моллик поднимает вопрос безопасности открытых моделей, указывая на риски «аблятированных» (uncensored) версий и необходимость митигации, минуя полярные споры.",
+      "headline": "Итан Моллик: как обеспечивать безопасность открытых моделей по мере роста их способностей",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg"
+    }
+  ],
+  "telegram_sent": true
+}
