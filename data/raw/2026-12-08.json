@@ -473,6 +473,25 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130132536093290860",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "Alpöge is clearly a genius, but i don’t love that lab employees can dominate entire fields with exclusive internal models.\n\nonly a handful of people are now in the position to make the remaining big mathematical discoveries.\n\nwhile everyone else is sidelined because they don’t have access to frontier intelligence.\n\nit’s a preview of the exact future we should avoid…\n\none in which labs compete away entire industries with compute, and power consolidates.",
+    "url": "https://x.com/ClementDelangue/status/2130132536093290860",
+    "created_at": "2026-12-08T02:49:07+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130136492358201712",
     "source": "x",
     "author_handle": "emollick",
@@ -802,6 +821,46 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130283244189078012",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "We just made SSH on the Hub post-quantum (or post-AI, depending who you ask 👀)\n\n✅ mlkem768x25519 key exchange\n\n✅ ssh-mldsa44-ed25519 keys\n\n🔁 all host keys rotate Dec 9, 09:00 UTC\n\nGrab the new fingerprints before then:huggingface.co/blog/ssh-post…",
+    "url": "https://x.com/ClementDelangue/status/2130283244189078012",
+    "created_at": "2026-12-08T12:47:58+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZBIrapWoAAk_Re.png"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130283432194531330",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "trained a lora that takes qwen4-35b-a3b from 59.8% to 74.4% on swe-bench verified (all 500 tasks), running in stock omp. it also uses ~60% fewer output tokens and cut per-task wall clock in half\n\nsee below for weights, draft head, dataset, and pipeline",
+    "url": "https://x.com/ClementDelangue/status/2130283432194531330",
+    "created_at": "2026-12-08T12:48:43+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130286280332505465",
     "source": "x",
     "author_handle": "ClementDelangue",
@@ -925,6 +984,25 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130308815035789454",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "What they call \"test-time compute\" which I've called \"inference by search and optimization\" (a feature of \"energy-based models\" which I've been advocating for over 20 years) is one of the things I've been advocating for.\n\nI opposed it to auto-regressive prediction.\n\nThere are several main limitations of pure LLMs (ChatGPT style):\n\n1. Auto-regressive prediction. This can be fixed by search at inference time, which most modern LLM-based AI assistants do, thankfully. No good math and coding without it.\n\n2. Search/reasoning in discrete token space. This works well for math and coding, because the mere manipulation of symbol sequences constitutes a form a reasoning. But for most other domains, reasoning/planning most take place in abstract representation space (preferably continuous).\n\n3. Generative prediction: GPT-style generative production works well with sequences of discrete tokens. It simply does not work well for high-dimensional, continuous, noisy signals from the real world.\n\n4. No world models, no planning: to be reliable, and to handle new situations, an agentic system must be able to predict the consequences of its actions. That's a world model. With it, an agentic system can plan (by search/optimization) a sequence of actions that accomplish a task. LLM-based systems don't have world models.\n\nI'm glad to see that mainstream LLMs are using search nowadays. But the idea is old. The Genesis team at FAIR-Paris was using LLMs with tree search to do mathematics in 2022. That project became Llama, BTW.\n\nNaturally, tree search is the basis of most board game players, AlphaZero, AlphaGo, DeepBlue, Belle, all the way back to Samuel's 1964 checkers player.\n\nSearch/optimization is also the basis of inference in graphical models, and the basis of planning in \"classical\" AI, robotics, and optimal control.",
+    "url": "https://x.com/ylecun/status/2130308815035789454",
+    "created_at": "2026-12-08T14:29:35+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130308889682063790",
     "source": "x",
     "author_handle": "satyanadella",
@@ -1018,6 +1096,27 @@
       "https://pbs.twimg.com/card_img/2130329382988259328/EXYG8XdX?format=jpg&amp;name=800x419"
     ],
     "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130330279835206053",
+    "source": "x",
+    "author_handle": "huggingface",
+    "author_name": "Hugging Face",
+    "text": "Releasing voice-agent: Talk to your coding agents, control your computer, and build anything by voice!\n\nThink out loud while you make coffee, check on progress while staring out the window, or ask it to build new tools for itself.\n\nRun: uvx hf-voice-agent\n\ngithub.com/huggingface/voice…\n\nVideo",
+    "url": "https://x.com/huggingface/status/2130330279835206053",
+    "created_at": "2026-12-08T15:54:52+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2130328620442718208/img/Y95rYvp7GwfqeDnp.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_400x400.jpg",
     "is_reply": false,
     "is_retweet": true,
     "quoted_text": "",
@@ -1652,6 +1751,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130356205969182752",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "We post-trained Qwen 4 35B to run Pi agent 49% faster 🔥\n\nOn SWE-bench Pro and UltraTerminal tasks both models ran:\n\n• 28 minutes of agent time instead of 42\n\n• 85/96 runs solved instead of 79/96\n\nQwen 4 35B is a strong coding model but in agent loops it keeps re-checking its own work. So we trained it inside @pidotdev's agent with the reinforcement learning recipe @huggingface made for harness adapters. Qwen solved harder tasks more than 5,000 times and a script rewarded every run that passed. Now it checks its work faster, so one task that took the original model 20 minutes now takes 4 with 1.8x fewer tokens. Efficiency matters when you run agents on your own hardware!\n\nWe also baked the LoRA into 5 GGUFs starting at 21.2 GB 👇\n\nhuggingface.co/AtomicChat/Qw…\n\nRun it in atomic.chat with Pi agent built in or use Atomic as a local AI server!\n\nLink\n\nAtomicChat/Qwen4-35B-A3B-Pi-LoRA · Hugging Face\n\nReinforcement Learning model with 102k parameters. Download, explore files and run it on Hugging Face.\nhuggingface.co",
+    "url": "https://x.com/ClementDelangue/status/2130356205969182752",
+    "created_at": "2026-12-08T17:37:54+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2130345862962253824/ebPrCO-f?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "rss:https://openai.com/index/vulnerability-response-with-ai",
     "source": "rss",
     "author_handle": "OpenAI",
@@ -1891,6 +2011,27 @@
       "https://pbs.twimg.com/amplify_video_thumb/2130374015156117504/img/cwDDGtcpMLWpeP8s.jpg"
     ],
     "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130374365435060500",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx 🇦🇺🦘",
+    "text": "My typography article did way better than I expected, so here's part two: Colors\n\nArticle\n\nColor for Designers\n\nMy last article was about typography. This one is about color: the things I've learned about choosing it, using it, and getting the little details right.\n\n01. The basics\nTwo simple habits that can",
+    "url": "https://x.com/swyx/status/2130374365435060500",
+    "created_at": "2026-12-08T18:50:03+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZCUidZXgAAReee.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
     "is_reply": false,
     "is_retweet": true,
     "quoted_text": "",
