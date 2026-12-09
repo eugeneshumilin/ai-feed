@@ -2,26 +2,26 @@
   "mistralai": {
     "handle": "MistralAI",
     "name": "Mistral",
-    "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_400x400.jpg",
-    "avatar_local": "assets/avatars/MistralAI-300b0c0402.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1996905418065375232%2FmzwynOLB_400x400.jpg",
+    "avatar_local": "assets/avatars/MistralAI-3dfcc35aab.jpg"
   },
   "huggingface": {
     "handle": "huggingface",
     "name": "Hugging Face",
-    "avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_400x400.jpg",
-    "avatar_local": "assets/avatars/huggingface-11eb0609f8.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1991559933473497089%2FmbrRS49P_400x400.jpg",
+    "avatar_local": "assets/avatars/huggingface-6b08679ebb.jpg"
   },
   "demishassabis": {
     "handle": "demishassabis",
     "name": "Demis Hassabis",
-    "avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
-    "avatar_local": "assets/avatars/demishassabis-cf169ffb19.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1990472620614053888%2FxrAu0wQL_400x400.jpg",
+    "avatar_local": "assets/avatars/demishassabis-114d874e89.jpg"
   },
   "aravsrinivas": {
     "handle": "AravSrinivas",
     "name": "Aravind Srinivas",
-    "avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
-    "avatar_local": "assets/avatars/AravSrinivas-b1f964137b.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2099903483457703936%2FU-W6QQk__400x400.jpg",
+    "avatar_local": "assets/avatars/AravSrinivas-2b4436d9e9.jpg"
   },
   "clementdelangue": {
     "handle": "ClementDelangue",
@@ -68,74 +68,74 @@
   "openai": {
     "handle": "OpenAI",
     "name": "OpenAI",
-    "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
-    "avatar_local": "assets/avatars/OpenAI-66698e9881.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1885410181409820672%2FztsaR0JW_400x400.jpg",
+    "avatar_local": "assets/avatars/OpenAI-3225369665.jpg"
   },
   "anthropicai": {
     "handle": "AnthropicAI",
     "name": "Anthropic",
-    "avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_400x400.jpg",
-    "avatar_local": "assets/avatars/AnthropicAI-21a2c1d930.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1798110641414443008%2FXP8gyBaY_400x400.jpg",
+    "avatar_local": "assets/avatars/AnthropicAI-959297d595.jpg"
   },
   "googledeepmind": {
     "handle": "GoogleDeepMind",
     "name": "Google DeepMind",
-    "avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_400x400.jpg",
-    "avatar_local": "assets/avatars/GoogleDeepMind-8082a27e3b.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1695024885070737408%2F-M-HSH5P_400x400.jpg",
+    "avatar_local": "assets/avatars/GoogleDeepMind-7f189cbc3d.jpg"
   },
   "aiatmeta": {
     "handle": "AIatMeta",
     "name": "AI at Meta",
-    "avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_400x400.png",
-    "avatar_local": "assets/avatars/AIatMeta-6181b80638.png"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2102933421458665472%2Fo_KTIjw3_400x400.png",
+    "avatar_local": "assets/avatars/AIatMeta-5d22b11f74.png"
   },
   "deepseek_ai": {
     "handle": "deepseek_ai",
     "name": "DeepSeek",
-    "avatar": "https://pbs.twimg.com/profile_images/1717417613775757312/Uk1zNOj4_400x400.jpg",
-    "avatar_local": "assets/avatars/deepseek_ai-43daf57967.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1717417613775757312%2FUk1zNOj4_400x400.jpg",
+    "avatar_local": "assets/avatars/deepseek_ai-c9b91d7956.jpg"
   },
   "alibaba_qwen": {
     "handle": "Alibaba_Qwen",
     "name": "Qwen",
-    "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_400x400.jpg",
-    "avatar_local": "assets/avatars/Alibaba_Qwen-8f6e44bf55.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2064231947149377536%2FAb70PxT5_400x400.jpg",
+    "avatar_local": "assets/avatars/Alibaba_Qwen-3ab8a31e40.jpg"
   },
   "perplexity_ai": {
     "handle": "perplexity_ai",
     "name": "Perplexity",
-    "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_400x400.jpg",
-    "avatar_local": "assets/avatars/perplexity_ai-d980a35f83.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2009310641165660160%2FXArF3_Ib_400x400.jpg",
+    "avatar_local": "assets/avatars/perplexity_ai-a60e9d0c5f.jpg"
   },
   "sama": {
     "handle": "sama",
     "name": "Sam Altman",
-    "avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
-    "avatar_local": "assets/avatars/sama-e04eed45ad.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2046764873200394240%2Fr7BxVezs_400x400.jpg",
+    "avatar_local": "assets/avatars/sama-dc64a7f723.jpg"
   },
   "gdb": {
     "handle": "gdb",
     "name": "Greg Brockman",
-    "avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
-    "avatar_local": "assets/avatars/gdb-22506d784f.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1347621377503711233%2FbHg3ipfD_400x400.jpg",
+    "avatar_local": "assets/avatars/gdb-29ce4dfb79.jpg"
   },
   "darioamodei": {
     "handle": "DarioAmodei",
     "name": "Dario Amodei",
-    "avatar": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_400x400.jpg",
-    "avatar_local": "assets/avatars/DarioAmodei-03e9d791e1.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2015835742577012736%2FuOwdzrEz_400x400.jpg",
+    "avatar_local": "assets/avatars/DarioAmodei-0a8bfa6694.jpg"
   },
   "mustafasuleyman": {
     "handle": "mustafasuleyman",
     "name": "Mustafa Suleyman",
-    "avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_400x400.jpg",
-    "avatar_local": "assets/avatars/mustafasuleyman-fd6b460786.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1927407622602276864%2Fc_5uOZij_400x400.jpg",
+    "avatar_local": "assets/avatars/mustafasuleyman-233ba2aaf2.jpg"
   },
   "sundarpichai": {
     "handle": "sundarpichai",
     "name": "Sundar Pichai",
-    "avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
-    "avatar_local": "assets/avatars/sundarpichai-f920114857.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2051799620062429184%2FAL8CoAUG_400x400.jpg",
+    "avatar_local": "assets/avatars/sundarpichai-7b47f83855.jpg"
   },
   "satyanadella": {
     "handle": "satyanadella",
@@ -152,8 +152,8 @@
   "karpathy": {
     "handle": "karpathy",
     "name": "Andrej Karpathy",
-    "avatar": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg",
-    "avatar_local": "assets/avatars/karpathy-f2cb6ec4c3.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1296667294148382721%2F9Pr6XrPB_400x400.jpg",
+    "avatar_local": "assets/avatars/karpathy-fd37c0dd1f.jpg"
   },
   "andrewyng": {
     "handle": "AndrewYNg",
@@ -200,8 +200,8 @@
   "spacexsi": {
     "handle": "SpaceXSI",
     "name": "SpaceX Super Intelligence",
-    "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_400x400.jpg",
-    "avatar_local": "assets/avatars/SpaceXSI-feb56c7928.jpg"
+    "avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2108973816865067008%2FeES3dbLy_400x400.jpg",
+    "avatar_local": "assets/avatars/SpaceXSI-bafcbab6e9.jpg"
   },
   "polynoamial": {
     "handle": "polynoamial",
