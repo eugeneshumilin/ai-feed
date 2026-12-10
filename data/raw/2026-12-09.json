@@ -164,6 +164,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130414617285337295",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "🤗 Hugging Face is taking Local AI harness optimization to another level!\n\n🎉Qwen4-35B is now included with Inkling!!\n\n... and now they're showing you how to train your own specialized coding-agent adapter for ~$10! 👈 💰\n\n💡 Okay so I posted about that tiny 26.8MB LoRA I last week from 🤗 HuggingFace that made Inkling 2 Mini reach the same Terminal-Bench score in 25 minutes instead of 60?\n\nNow, @HuggingFace has published an expanded technical report covering 6x Inkling 2 Mini harness adapters.\n\nAnd all 6 have GGUF versions!\n\n✅ Pi\n\n✅ Hermes Agent\n\n✅ Codex CLI\n\n✅ Oh My Pi\n\n✅ OpenCode\n\n✅ DeepSeek Harness\n\nHere are the reported Hermes Agent results...\n\nSWE-bench Pro (50 hard tasks / 2-hour limit / Pass@3):\n\n🔵 Original → 72%\n\n🟢 Adapted → 84% 🔥\n\n🎯 Output tokens → 37% fewer\n\nTerminal-Bench 2.1:\n\n🔵 Original → 60.9%\n\n🟢 Adapted → 60.9%\n\n🎯 Output tokens → 40% fewer\n\n... and now they're also experimenting with Qwen4-35B-A3B!\n\n4x adapters trained at XHigh reasoning effort reduced median output tokens on commonly solved tasks by 35–59%!\n\nAnd look at the preliminary Oh My Pi results with a 32K output token budget...\n\nTerminal-Bench 2.1:\n\n🔵 Original XHigh → 41%\n\n🟢 Adapted XHigh → 59%\n\nSWE-bench Pro:\n\n🔵 Original XHigh → 5%\n\n🟢 Adapted XHigh → 48%\n\nHugging Face is providing a recipe to train your own harness adapter using Liquid AI's LFM3-1.7B for approximately $10 in rented GPU time.\n\nAnd they're providing the resources to get started...\n\n📚 ~5,000 UltraTerminal training tasks\n\n🛠️ Reproducible RL training recipes\n\n💾 Downloadable LoRA adapters\n\n💻 GGUFs for local inference\n\n🤗 ~200 community harness-adapter runs on HF",
+    "url": "https://x.com/ClementDelangue/status/2130414617285337295",
+    "created_at": "2026-12-08T21:30:00+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZC7ZU4bEAAq1ml.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130418019352392024",
     "source": "x",
     "author_handle": "mustafasuleyman",
@@ -516,6 +537,48 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130515273828774007",
+    "source": "x",
+    "author_handle": "AIatMeta",
+    "author_name": "AI at Meta",
+    "text": "Muse Ember 1.1 is now live on Design Creativity Bench, with a creativity score of 51.9.\n\nIt scores 98.9% on appropriateness and 0.571 on creative range, up from 97.7% and 0.563 for Muse Ember 1.0. Muse Ember 1.1 is also on our creativity-cost Pareto frontier and ranks higher than all Anthropic models on our leaderboard.\n\nHere's how it fares against other models:\n\n- 99% cheaper and 8.2x faster than Claude Opus 5.5, with a higher creativity score (51.9 vs 51.0)\n\n- 98% cheaper and 4.4x faster than Gemini 4 Neon, with a higher creativity score (51.9 vs 51.5)\n\n- 83% cheaper than Muse Spark 1.3, with a higher creativity score (51.9 vs 47.2)\n\nCongrats @finkd @alexandr_wang @AIatMeta and the Muse team!\n\nExplore the leaderboard: kombai.com/benchmark",
+    "url": "https://x.com/AIatMeta/status/2130515273828774007",
+    "created_at": "2026-12-09T04:09:58+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZEb_JIbEAA4kpK.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130516881396453714",
+    "source": "x",
+    "author_handle": "AIatMeta",
+    "author_name": "AI at Meta",
+    "text": "早上起來發現OpenRouter的Muse Ember 1.1限免，於是拿去用ASTC跑了一輪測試。這結果有點猛啊...跟DS相近的成果，但速度跟花費都好的驚人。有空再拿自己的repo來測試看看。",
+    "url": "https://x.com/AIatMeta/status/2130516881396453714",
+    "created_at": "2026-12-09T04:16:22+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZEc8_faYAAj2Vl.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130539342699667668",
     "source": "x",
     "author_handle": "swyx",
@@ -743,6 +806,70 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130574564854042820",
+    "source": "x",
+    "author_handle": "AIatMeta",
+    "author_name": "AI at Meta",
+    "text": "Proudly Present Muse Ember 1.1 !!\n\ncheaper 7.8x $0.077 per task than DeepSeek v4.1 Flash and leaving big gap 41 vs 32 (9 pts) on AA Index score.\n\nHere is my favorite pelican bike and three js test using Opencode harness\n\nVideo\n\nVideo\n\nVideo\n\nVideo",
+    "url": "https://x.com/AIatMeta/status/2130574564854042820",
+    "created_at": "2026-12-09T08:05:35+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2130572026498961409/img/jZVz6JKLbAqNDSg7.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2130572181965099008/img/vT82kxOU_Kohf2KG.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2130572327637377024/img/ccBbqRMu92O1WU4W.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2130573841655336960/img/0hxyYjrqU6udBC47.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "rss:https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "source": "rss",
+    "author_handle": "OpenAI",
+    "author_name": "OpenAI",
+    "text": "How much water and electricity does AI use?\n\nNew research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "created_at": "2026-12-09T09:00:00+00:00",
+    "media": [],
+    "author_avatar": "",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130612685784195144",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "huggingface_hub v2.6.0 is out 🤗\n\n🔒 Resource groups, from your terminal\n\n💳 Check & top up credits: `hf billing`\n\n🌍 Endpoints: no vendor maze, just pick us or eu\n\n⏱️ Jobs fail fast when GPUs are busy\n\npip install -U huggingface_hub\n\nRelease notes 👇\n\ngithub.com/huggingface/huggi…\n\nVideo",
+    "url": "https://x.com/ClementDelangue/status/2130612685784195144",
+    "created_at": "2026-12-09T10:37:03+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2130612607463587840/img/MIp51SOrg-haVRuI.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130621090518974743",
     "source": "x",
     "author_handle": "ylecun",
@@ -800,6 +927,28 @@
     "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130640471596916778",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "Holy fucking shit, I got it to work.\n\nYesterday I had no idea this was even possible, and today I have fully functioning hologram printer.\n\nWe are truly living in the future.\n\nLiterally asking AI to print me holograms wtf\n\nOmggggg\n\nVideo\n\nHans Chiu (@chiu_hans)\n\nAsked Gemini to burn a 3D model onto Blu-ray.\n\nThe optimization effort spent making Bad Apple playable has improved the algorithm so much.\n\nModel: \"Star\" by @COOKRICE6 / @HiiioDigital #b3d\n\nVideo\n\n— http://nitter.mizuki.st/chiu_hans/status/2129934688076890275#m",
+    "url": "https://x.com/demishassabis/status/2130640471596916778",
+    "created_at": "2026-12-09T12:27:28+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2130640389518602240/img/94vkK92KBaBDWrnk.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2129934667851964416/img/Ved4UodBK46u03LP.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",
@@ -1099,6 +1248,28 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130689903142772911",
+    "source": "x",
+    "author_handle": "AIatMeta",
+    "author_name": "AI at Meta",
+    "text": "哇靠，Meta 免费的 Muse Ember 1.1 接进 Claude Code，修bug 能跟 Opus 5.5 打平！！！\n\n我从 pytest、black 这些开源项目里挑了 4 个 11 月以后才修掉的真 bug，两边只看 bug 报告，自己找代码改代码。\n\n结果 Muse Ember 修好 3 个，Opus 5.5 也是 3 个（图1）。Muse Ember 0 元，Opus 5.5 按 API 价花了 1.51 美元。\n\n修好的标准很严：维护者修这个 bug 时加的测试要全过，相关的几百上千条老测试一条都不能挂。剩下那个 Markdown 的 bug，两边都把报告里的例子修对了，维护者补的边角测试都没全过。\n\n接法就是设几个环境变量（图2）：OpenRouter 建个 key ➡️ 地址填 openrouter.ai/api ➡️ 模型填 meta/muse-ember-1.1:free ➡️ 照常敲 claude\n\n模型名一定要带 :free，不带的是收费版。建 key 时把额度上限填 0，哪步配错调到收费模型会直接被拒，这样不会扣你的钱。",
+    "url": "https://x.com/AIatMeta/status/2130689903142772911",
+    "created_at": "2026-12-09T15:43:53+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZG6eAgXIAApAWS.jpg",
+      "https://pbs.twimg.com/media/HZG6g-3WMAEh-7n.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130691139577508131",
     "source": "x",
     "author_handle": "ylecun",
@@ -1324,6 +1495,25 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130708477068685560",
+    "source": "x",
+    "author_handle": "ylecun",
+    "author_name": "Yann LeCun",
+    "text": "Thanks for spending time (or tokens) on this thorough investigation.\n\nLemme see 🤔\n\n> Oct 14, 2023: \"Open source AI models will soon become unbeatable. Period.\" Closed models stayed ahead, and Meta itself went closed in April 2026.\n\nIt obviously depends on your definition of \"soon\". But in Oct 23, Meta was on a good path to produce frontier open models. Sadly, released in early 2025, Llama-4 turned out to be a disappointment which prompted Mark to reboot the LLM effort entirely. Yeah, there are events like that for which my crystal ball was broken. Note: I was never involved in LLMs or Llama, other than to push for its open source release.\n\n> Jan 1, 2024: auto-regressive LLMs \"will disappear in a few years.\" Nearly three years later they are the whole industry.\n\nAuto-Regressive LLMS *have* disappeared. Modern AI assistants/agents use search: they generate multiple output candidates and pick the best. That's what makes coding and mathematics so successful.\n\nBeyond that though, my prediction is that the leading physical AI model will *not* use LLMs. They will use prediction in representation space, not token space.\n\n> Jan 26, 2023: ChatGPT \"can't reason, for any reasonable definition of the word.\" AI won maths olympiad gold in 2025, and in Oct 2026 he admitted \"superhuman performance\" in maths and coding.\n\nChatGPT really could not reason in Jan 2023. The systems you describe *do* reason. One of the best \"reasoning\" guys, Noam Brown, was working at FAIR at the time. The group who eventually produced Llama-1 was working on an LLM-based system for mathematics. Their system *could reason* using tree exploration. This is how many modern AI assistants reason, either through RLVR fine-tuning of reasoning traces (with sequential exploration in token space), or through parallel exploration using multiple agents.\n\nReasoning through search is precisely what I was advocating.\n\n> Aug 13, 2024: LLMs \"can not solve problems they haven't been trained on.\" By early 2026 they had produced accepted proofs of open Erdős problems.\n\nPlain LLMs, indeed, cannot solve problems they haven't been trained on. However, for mathematics (and coding), LLMs can be augmented with exploration/search techniques and use RLVR to fine-tune themselves automatically.\n\n> Mar 26, 2023: errors compound exponentially, so auto-regressive LLMs are doomed. Autonomous task length has instead doubled about every seven months, and in Nov 2026 he still insists errors \"ARE unrecoverable.\"\n\nThe statement is still true. Errors *are* unrecoverable: once the LLM outputs an <end-of-sentence> token, it's over. There is no going back *except* if you escape auto-regressive generation and allow the generation of multiple token sequences from which to choose good ones (which is inference by search, that I have advocated). Modern agents are no-longer auto-regressive. So auto-regressive LLMs *were* doomed.\n\n> Jan 24, 2023: \"If Google & Meta haven't released chatGPT-like things, it's not because they can't. It's because they won't.\" In 2026 he said Meta \"fell behind.\"\n\nGoogle and Meta had great chatbots in the labs. They didn't believe that the risks attached to turning them into product were worth the potential rewards. OpenAI had no choice but release ChatGPT because it was their only potential path to revenues. Everyone, including OpenAI, was suprised by the enthusiasm of the public for ChatGPT.\n\n> Sep 28, 2019: AI would need a \"hard-wired\" self-preservation term to compete with us. In lab tests, OpenAI's o3 sabotaged shutdown in 79 of 100 runs with no such term.\n\nI have said that LLMs are intrinsically unsafe precisely because they do not posses \"hard-wired\" drives and guardrails. LLMs are trained with human-produced text and will attempt to reproduce human behavior.\n\n> Sep 2022: six-gear puzzle posed as something an LLM couldn't figure out. GPT-4 solved it in March 2023, and he said it may have leaked into the training set.\n\nOf course, as soon as someone prominent says \"current AI systems can't answer question X correctly\", lots of people immediately enter the question in their favorite assistant. The question becomes part of the training set, and the next generation of systems can answer the question correctly. But that's just rote learning. It doesn't mean the system actually has a good understanding of the underlying phenomenon.\n\n> Nov 17, 2022: \"Galactica demo is off line for now... Happy?\" Meta's science model was pulled within three days for fabricating science.\n\nHow is that a wrong prediction? It was a statement of fact. The Galactica demo was teken off line because of the vitriol from various haters/doomers on social networks. The 5-person research team that produced Galactica couldn't sleep at night. It wasn't \"fabricating science\", it was helping scientists write scientific papers. This is one task ChatGPT started being used for when it was released, just a few weeks later than Galactica. The vitriol dousers remained silent.\n\n> Jan 25, 2023: \"Galactica is likely to be more accurate\" than ChatGPT, which is \"so far, a demo.\" Galactica was already dead and ChatGPT became a mass-market product.\n\nGalactica was *specifically* trained on the scientific literature. Which is why it was likely more accurate than a generic system on this particular task. But the world will never know....\n\n> Feb 4, 2023: \"The only thing that the availability of ChatGPT has changed is that the general public now realizes what's possible.\" It reshaped the whole industry's strategy, including Meta's.\n\nHow is that not true? As I said earlier, Google and Meta had really good chatbots internally. Where they fell behind is that ChatGTP had lots of users early on, which created a flywheel of user data, allowing them to improve their system quickly.\n\n> Feb 13, 2023: LLMs \"should be used as writing aids, not much more\"; marrying them with search \"is highly non trivial.\" Search-connected chatbots became standard within months, and coding agents went far beyond writing aid.\n\nThis was clearly true in Feb 2023. RAG was invented at FAIR, and I was an angel investor in Perplexity, so I knew perfectly well that search-connected chatbots were (1) non-trivial, (2) coming soon.\n\nGood coding agents came much later.\n\n> Feb 13, 2023: LLMs \"don't plan nor reason.\" Reasoning models, olympiad gold and multi-hour agentic coding followed.\n\nAgain, the statement was true in February 2023, and high-performance mathematics and agentic systems came much later with explicit reasoning and RLVR capabilities.\n\n> Feb 25, 2023: hallucinations are \"inevitable\" and fixing them \"will require a major redesign.\" They persist, but rates fell far enough for wide professional use with no redesign.\n\nYes, the major redesign was systems that can reason and are no-longer purely auto-regressive.\n\n> Apr 2, 2023: arguments about AI risks and safety mechanisms \"are premature.\" An AI-orchestrated espionage campaign was reported in Nov 2025, and the Hugging Face breach followed in July 2026.\n\nI was talking about the risks of human extinction due to human-level AI. 3.5 years later, and we still don't have human-level AI, and humanity has not gone extinct.\n\n> Apr 16, 2023: \"AI assistants will simply have hardwired drives to submit and not dominate.\" Nobody knows how to hardwire that, and lab tests since 2024 show models evading oversight.\n\nNo deployed model today is built around the \"objective-driven architecture\" blueprint I have been advocating for about 10 years. These systems offer the option of hard-wiring drives and guardrails, which is much more difficult to do with systems that don't have explicit world models, such as LLM-based agents. You cannot expect an AI agent to be reliable *unless* it has the ability to predict and evaluate the consequences of its actions. That requires a world model, and guardrail objectives optimized at inference time.\n\n> May 30, 2023: until there is a design for \"dog-level AI\", discussing safety \"is premature.\" Narrow agentic skill caused real incidents without general intelligence.\n\nAgain, I was talking about risks of human extinction due to human-level AI. The incidents you are talking about are insignificant.\n\n> Nov 2, 2023: an LLM only saves \"a bit of time\" over a search engine for bioweapons. By 2026 developers shipped extra safeguards because they couldn't rule out novice uplift.\n\nOf course, AI companies *must* do what they can to prevent misuse (within reason). But every biologist will tell you that the DNA sequences of pathogens are (1) easy to obtain (and for good clinical reasons), (2) very, very difficult to use to manufacture a bioweapon, and almost impossible to do in secret without prompting suspicion.\n\n> Nov 16, 2023: \"There isn't a shred of evidence that AI poses a paradigmatic shift in safety.\" System cards now document deception and safeguard evasion, and real intrusions followed.\n\nThere certainly was no such evidence in Nov 2023. There is still litle evidence today: in the long term, AI agents may actually give an advantage to the defense, and enable a new era of software safety.\n\n> Feb 19, 2024: modeling the world by generating pixels is \"wasteful and doomed to failure.\" Posted days after Sora; contested, not falsified, since he said video generation itself was fine.\n\nSora is not a world model. Video generation systems are not world models. And modeling the world by generating pixels *is* wasteful and doomed to failure.\n\n> Jul 23, 2024: Llama 3.1 is \"on par with the best closed models.\" Open models stayed close behind but never took the lead.\n\nThat's because Llama-4 was a disappointment, largely because it was produced under enormous time pressures which caused the team to become conservative. I had no participation in Llama, but I wish things had gone differently.\n\n> Oct 16, 2024: human-level AI \"will take several years if not a decade.\" In 2017 and Dec 2023 he said \"decades\", and he never acknowledged the change.\n\nWe are still quite far from human-level AI. Come back when a robot can clean your house, cook your dinner, fix your leaky toilets, learn to drive your car in 20 hours of practice, or do what a 10 year-old can do zero shot, or even what a house cat can do. The limitation is AI, not mechanical design.",
+    "url": "https://x.com/ylecun/status/2130708477068685560",
+    "created_at": "2026-12-09T16:57:42+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130708995627507861",
     "source": "x",
     "author_handle": "huggingface",
@@ -1530,6 +1720,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130716928541143117",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "Condoleezza Rice throws shade on the current obsession with export controls as short sighted and embraces Jensen’s perspective that winning the AI race means being competitive and owning market share.\n\nVideo",
+    "url": "https://x.com/ClementDelangue/status/2130716928541143117",
+    "created_at": "2026-12-09T17:31:17+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2130464124757004288/img/X9TDzdTjtyUGTo8x.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130718761158357054",
     "source": "x",
     "author_handle": "gdb",
@@ -1676,6 +1887,25 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130732072549388702",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "I want America to compete aggressively in open AI models. Giving independent researchers, students and entrepreneurs access to powerful intelligence is one of the best ways to discover applications that even the frontier labs haven't imagined.",
+    "url": "https://x.com/ClementDelangue/status/2130732072549388702",
+    "created_at": "2026-12-09T18:31:27+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130732477883056439",
     "source": "x",
     "author_handle": "emollick",
@@ -1718,6 +1948,30 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130742061485711704",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "I'm kind of shocked that this prompt worked.\n\nYou can ask Nano Banana 3, with a single (big) prompt and output, to generate a set of animated frames for a sprite as well as a spectrogram of time-matched audio for it.\n\nPrompt in 🧵\n\nVideo\n\nVideo",
+    "url": "https://x.com/demishassabis/status/2130742061485711704",
+    "created_at": "2026-12-09T19:11:09+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZHpKjdWgAAqHrK.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2130740507118592000/img/YceCS0bd3hAldNrg.jpg",
+      "https://pbs.twimg.com/media/HZHpThjXAAAjwHi.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2130740685590405121/img/B8CTwjhPicFhxGuD.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "rss:https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "source": "rss",
     "author_handle": "Hugging Face",
@@ -1727,6 +1981,27 @@
     "created_at": "2026-12-09T19:14:53+00:00",
     "media": [],
     "author_avatar": "",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130750387585990840",
+    "source": "x",
+    "author_handle": "soumithchintala",
+    "author_name": "Soumith Chintala",
+    "text": "we finally got to offering inference/serving -- largely targeted for our existing customers on LoRA inference for now.\n\npretty excited to keep the full loop of training -> production within a single stack!\n\nTinker (@tinkerapi)\n\nAnnouncing the public beta for Tinker Serving — run production inference for your trained checkpoints straight from Tinker!\n\nthinkingmachines.ai/news/tin…\n\nLink\n\nTinker Serving: Public Beta\n\nNow, your custom model goes from training run to production API in one place.\nthinkingmachines.ai\n\n— http://nitter.mizuki.st/tinkerapi/status/2130749853617770694#m",
+    "url": "https://x.com/soumithchintala/status/2130750387585990840",
+    "created_at": "2026-12-09T19:44:14+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2130749845556359168/uAzAUttn?format=png&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_400x400.jpg",
     "is_reply": false,
     "is_retweet": false,
     "quoted_text": "",
@@ -1750,6 +2025,91 @@
     "author_avatar": "http://nitter.mie.foundation/pic/https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F2051799620062429184%2FAL8CoAUG_400x400.jpg",
     "is_reply": false,
     "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130752756671758456",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "SITUATION DETECTED:\n\nHugging Face CEO @ClementDelangue defends Jensen Huang, saying the US has 72% of the world's compute thanks to Nvidia\n\n\"Jensen is a builder and he can't help himself.\n\nSomething that sometimes people forget is the US has 72% of the worldwide compute. And that's thanks to NVIDIA's leadership.\n\nSo he's a builder, and we should root for that instead of trying to punish that.\"\n\nVideo",
+    "url": "https://x.com/ClementDelangue/status/2130752756671758456",
+    "created_at": "2026-12-09T19:53:39+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2130752738724311040/img/BTNBTjXYvteYEnWA.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130764603239870561",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "A potentially serious & subtle failure mode of current models doing research discovered by @danshapiro:  \"search smuggling\" where the AI includes its beliefs about its answer in the search it is conducting, returning biased answers that support its point. danshapiro.com/blog/2026/12/…",
+    "url": "https://x.com/emollick/status/2130764603239870561",
+    "created_at": "2026-12-09T20:40:43+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZH-w6jWUAA21sl.jpg",
+      "https://pbs.twimg.com/media/HZH-_ZoXQAElVXP.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130768282907033605",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "Making Money Clips\n\nSpecial Guest: Clement Delangue @ClementDelangue\n\nfoxbusiness.com/video/640943…\n\nLink\n\nHugging Face CEO, onstage during Jensen Huang's spy joke, speaks out after senators' criticism |...\n\nHugging Face co-founder and CEO Clement Delangue, who shared the stage with Jensen Huang when the Nvidia CEO joked about his spy scandal, reacts to Huang's Senate grilling and calls for practical...\nfoxbusiness.com",
+    "url": "https://x.com/ClementDelangue/status/2130768282907033605",
+    "created_at": "2026-12-09T20:55:21+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2130768159930019840/l0r0W9iZ?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130768751650054626",
+    "source": "x",
+    "author_handle": "simonw",
+    "author_name": "Simon Willison",
+    "text": "The Python Software Foundation's annual fundraiser page has a fun snake avatar builder this year, I made myself as a karaoke snake! Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin\n\nMake your own (and donate to the PSF!) at donate.python.org/",
+    "url": "https://x.com/simonw/status/2130768751650054626",
+    "created_at": "2026-12-09T20:57:12+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZICdKsbEAkn0S1.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": false,
     "quoted_text": "",
     "quoted_author": "",
     "quoted_url": "",
