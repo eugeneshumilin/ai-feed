@@ -870,6 +870,30 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130614765261082704",
+    "source": "x",
+    "author_handle": "AIatMeta",
+    "author_name": "AI at Meta",
+    "text": "muse ember 1.1 is really good for meta's smallest model\n\nit's free on openrouter right now so i spent the day testing it on three.js, pixel art and a few creative builds\n\n> it pays attention to details, ember 1.0 wasn't close to this\n\n> haiku level, but it tests and iterates its own work consistently\n\n> it’s super fast, finishes agent tasks in under 2 mins on average.\n\nalso used the model against deepseek v4.1 flash on the same gif prompt, took about 3 mins and the results came out surprising.\n\nwhat have you built with it so far, any thoughts?\n\nVideo\n\nVideo\n\nVideo\n\nVideo\n\nVideo",
+    "url": "https://x.com/AIatMeta/status/2130614765261082704",
+    "created_at": "2026-12-09T10:45:19+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2130614215249424384/img/_oJfTqA5R_-aNv_x.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2130614215182303232/img/7YZeQNVoR9tGYPT7.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2130614215253573634/img/T9c9-sA1tDF0VzFT.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2130614215266246656/img/uBz5tU86wb09RXBt.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130621090518974743",
     "source": "x",
     "author_handle": "ylecun",
