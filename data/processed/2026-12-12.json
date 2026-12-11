@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "id": "x:2131466959531442389",
+      "source": "x",
+      "author_handle": "OpenAI",
+      "author_name": "OpenAI",
+      "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "created_at": "2026-12-11T19:11:38+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131461993253273600/img/OYgE5YySg6wGTswN.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "GPT-6.3 Astra умеет создавать вещи сквозным циклом так, как этого не мог ни один предыдущий модель.\n\nВключая это видео.\n\nОна задаёт новую границу возможностей в кодинге, визуальном дизайне и профессиональной работе — и при этом становится лучшим коллаборатором.\n\nВыкатываем сегодня, с 3-кратным увеличением лимитов использования для Plus, Pro и Business по сравнению с GPT-6.2 Astra на тех же тарифах.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+      "context": "OpenAI анонсирует новую версию флагманской модели GPT-6.3 Astra с расширенными возможностями по коду, дизайну и сквозному выполнению задач, а также увеличенными лимитами для платных подписок.",
+      "headline": "OpenAI выпустила GPT-6.3 Astra с улучшенным кодингом, дизайном и 3x лимитами для платных планов",
+      "tag": "релиз",
+      "score": 10,
+      "avatar_local": "assets/avatars/OpenAI-c2916dbac8.jpg",
+      "media_local": [
+        "assets/media/076c65e666-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131186019987063040",
+      "source": "x",
+      "author_handle": "AnthropicAI",
+      "author_name": "Anthropic",
+      "text": "We’re publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.\n\nIn this post, we summarize these updates, and describe our approach to reducing these risks: https://www.anthropic.com/news/risk-report-updates",
+      "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+      "created_at": "2026-12-11T00:35:17+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Мы публикуем два обновления к нашему Risk Report за август 2026 года. Они отражают, как наши последние внутренние модели изменили нашу оценку двух рисков: автоматизированного ИИ-исследования и misalignment (рассинхронизации целей).\n\nВ этом посте мы суммируем эти обновления и описываем наш подход к снижению этих рисков: https://www.anthropic.com/news/risk-report-updates",
+      "context": "Anthropic обновляет свой отчёт о рисках, пересматривая оценки угроз от автоматизированного ИИ-исследования и рассинхронизации целей на основе новых внутренних моделей.",
+      "headline": "Anthropic обновила Risk Report: пересмотрены риски автоматизированного ИИ-исследования и рассинхронизации",
+      "tag": "исследование",
+      "score": 8,
+      "avatar_local": "assets/avatars/AnthropicAI-ecb5e3cb1a.jpg"
+    },
+    {
+      "id": "x:2131403865073274908",
+      "source": "x",
+      "author_handle": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "text": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.\n\nThey use hardware the grid already has to reroute electricity around bottlenecks faster than conventional tools. Find out more → https://goo.gle/3Y3LjTb",
+      "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+      "created_at": "2026-12-11T15:00:55+00:00",
+      "media": [
+        "https://pbs.twimg.com/tweet_video_thumb/HZREdS9WgAAWnxC.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Познакомьтесь с CANOS-PST и CANOS-Switch — двумя физически обоснованными ИИ-моделями, созданными для устранения перегрузок в электрических сетях за миллисекунды.\n\nОни используют уже имеющееся в сети оборудование для перенаправления электричества вокруг узких мест быстрее, чем обычные инструменты. Подробнее → https://goo.gle/3Y3LjTb",
+      "context": "Google DeepMind представляет две новые модели для управления энергосетями в реальном времени, которые оптимизируют потоки электричества на существующем железе.",
+      "headline": "Google DeepMind представила CANOS-PST и CANOS-Switch — ИИ для устранения перегрузок в энергосетях за миллисекунды",
+      "tag": "релиз",
+      "score": 6,
+      "avatar_local": "assets/avatars/GoogleDeepMind-906962f4ca.jpg",
+      "media_local": [
+        "assets/media/de16ab8f3e-0.jpg"
+      ]
+    }
+  ],
+  "telegram_sent": true
+}
