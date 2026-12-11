@@ -1416,6 +1416,48 @@
     "article_blocks": []
   },
   {
+    "id": "x:2130698936377823380",
+    "source": "x",
+    "author_handle": "OpenAI",
+    "author_name": "OpenAI",
+    "text": "We gave four teams of four AI agents, each powered by an internal OpenAI model, the same goal: reduce drag across the whole Mazda CX-5. They explored different shapes in parallel, ran simulations, checked design constraints, and shared what they learned on a message board.\n\nWhen one team found a promising change to the spoiler and rear corners, another picked it up and combined it with its own changes to the nose and wheels.\n\nThe resulting whole-car design showed lower overall drag in preliminary simulation.\n\nVideo",
+    "url": "https://x.com/OpenAI/status/2130698936377823380",
+    "created_at": "2026-12-09T16:19:47+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2130698085194158083/img/Xm7Vob8X-0tZYU1g.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2130698934578463156",
+    "source": "x",
+    "author_handle": "OpenAI",
+    "author_name": "OpenAI",
+    "text": "We started with the panel between the grille and hood. In about 24 hours, Astra tested dozens of shapes in simulation and found one that helped air flow more smoothly over the nose.\n\nThen Mazda simulated the whole car. The improvement at the front held up, but the change sent air around the sides in a way that added even more drag at the rear.\n\nThe next experiment had to account for how the parts worked together.\n\nVideo",
+    "url": "https://x.com/OpenAI/status/2130698934578463156",
+    "created_at": "2026-12-09T16:19:47+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2130697691395239936/img/fBO91lr1FOfz5NSH.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "x:2130698940093956400",
     "source": "x",
     "author_handle": "OpenAI",
