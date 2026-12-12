@@ -85,6 +85,348 @@
       "media_local": [
         "assets/media/de16ab8f3e-0.jpg"
       ]
+    },
+    {
+      "id": "x:2131497608992678109",
+      "source": "x",
+      "author_handle": "simonw",
+      "author_name": "Simon Willison",
+      "text": "The \"xhigh\" pelican I got from GPT-6.3 Astra is really good! The \"max\" pelican put the back foot and pedal in front of the tire when it should be behind it",
+      "url": "https://x.com/simonw/status/2131497608992678109",
+      "created_at": "2026-12-11T21:13:25+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HZSZxnJbEAEnKAJ.jpg?name=orig",
+        "https://pbs.twimg.com/media/HZSZcDjbcAATKNh.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_200x200.jpeg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+      "quoted_author": "OpenAI (@OpenAI)",
+      "quoted_url": "https://x.com/OpenAI/status/2131466959531442389",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "«Xhigh» пеликан, который я получил от GPT-6.3 Astra, действительно крутой! А «max» пеликан поставил заднюю ногу и педаль перед шиной, хотя они должны быть сзади",
+      "context": "Саймон Уиллисон, известный разработчик и исследователь ИИ, тестирует возможности новой модели GPT-6.3 Astra на генерации 3D-моделей (пеликана) и отмечает прогресс по сравнению с предыдущей версией.",
+      "headline": "Саймон Уиллисон: GPT-6.3 Astra лучше генерирует 3D-модели, но ещё ошибается в деталях",
+      "tag": "мнение",
+      "score": 9,
+      "avatar_local": "assets/avatars/simonw-6af174276e.jpg",
+      "media_local": [
+        "assets/media/da254cc341-0.jpg",
+        "assets/media/da254cc341-1.jpg"
+      ],
+      "quoted_media_local": [
+        "assets/media/da254cc341-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131846009944994275",
+      "source": "x",
+      "author_handle": "perplexity_ai",
+      "author_name": "Perplexity",
+      "text": "GPT-6.3 Astra is now available in Perplexity and Computer.\n\nOn our WANDR benchmark, it scored 84.6% at $3.13 per task, up 6.7 points from GPT-6.2 Astra at less than half the cost.\n\nAvailable now for Max and Enterprise Max subscribers on web, mobile, and desktop.",
+      "url": "https://x.com/perplexity_ai/status/2131846009944994275",
+      "created_at": "2026-12-12T20:17:51+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HZXWpfEbIAAZjD5.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "GPT-6.3 Astra теперь доступен в Perplexity и Computer.\n\nПо нашему бенчмарку WANDR он набрал 84,6% за $3,13 за задачу — на 6,7 пункта выше, чем GPT-6.2 Astra, при менее чем половине стоимости.\n\nДоступно уже сейчас для подписчиков Max и Enterprise Max в вебе, на мобильных и десктопе.",
+      "context": "Perplexity анонсирует интеграцию новой модели OpenAI GPT-6.3 Astra со своими продуктами, приводя результаты внутреннего бенчмарка WANDR с улучшением качества и снижением цены.",
+      "headline": "Perplexity добавила GPT-6.3 Astra для подписчиков Max и Enterprise Max",
+      "tag": "релиз",
+      "score": 8,
+      "avatar_local": "assets/avatars/perplexity_ai-c8e086bd8c.jpg",
+      "media_local": [
+        "assets/media/b10b07aaa9-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131807422507581786",
+      "source": "x",
+      "author_handle": "gdb",
+      "author_name": "Greg Brockman",
+      "text": "GPT-6.3 can help people in new ways:",
+      "url": "https://x.com/gdb/status/2131807422507581786",
+      "created_at": "2026-12-12T17:44:31+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "OpenAI’s GPT-6.3 Astra model has now achieved top radiologist level!\n\nI wouldn’t be surprised if it can compete with the best radiologists in the world.\n\nIts spatial 3D understanding is out of this world.🤯",
+      "quoted_author": "Derya Unutmaz, MD (@DeryaTR_)",
+      "quoted_url": "https://x.com/DeryaTR_/status/2131753858884112698",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "GPT-6.3 помогает людям новыми способами:",
+      "context": "Грег Брокман, президент OpenAI, репостит врача Дерью Унутмаза, который утверждает, что GPT-6.3 Astra достиг уровня лучших рентгенологов и демонстрирует выдающееся пространственное 3D-понимание.",
+      "headline": "Грег Брокман: GPT-6.3 Astra показал уровень лучших рентгенологов",
+      "tag": "исследование",
+      "score": 8,
+      "avatar_local": "assets/avatars/gdb-6b248da8c9.jpg"
+    },
+    {
+      "id": "x:2131799584922103902",
+      "source": "x",
+      "author_handle": "gdb",
+      "author_name": "Greg Brockman",
+      "text": "GPT-6.3 for research-grade simulation:",
+      "url": "https://x.com/gdb/status/2131799584922103902",
+      "created_at": "2026-12-12T17:13:22+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "GPT-6.3 Astra created what I believe is the most complex immune cell signaling simulator ever built! I feel this is my first truly research-grade simulation & I'm now convinced that I will be able to build an entire virtual immune cell with 6.3! This model is unbelievably good!",
+      "quoted_author": "Derya Unutmaz, MD (@DeryaTR_)",
+      "quoted_url": "https://x.com/DeryaTR_/status/2131507984966504682",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131507766837530624/img/yU1vZXQi-b-nWIjz.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "GPT-6.3 для исследовательского моделирования:",
+      "context": "Грег Брокман делится впечатлениями Дерьи Унутмаза: GPT-6.3 Astra создал сложнейший симулятор сигнальных путей иммунных клеток, что приближает создание виртуальной иммунной клетки.",
+      "headline": "Грег Брокман: GPT-6.3 Astra построил исследовательский симулятор иммунной системы",
+      "tag": "исследование",
+      "score": 8,
+      "avatar_local": "assets/avatars/gdb-6b248da8c9.jpg",
+      "quoted_media_local": [
+        "assets/media/28f886e957-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131527487356285028",
+      "source": "x",
+      "author_handle": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "text": "Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear out in the world. Congrats to all the teams & partners!! 👓",
+      "url": "https://x.com/demishassabis/status/2131527487356285028",
+      "created_at": "2026-12-11T23:12:09+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Hands-free help from Gemini, now in a pair of glasses. 👓\n\nIntelligent eyewear, made in partnership with @_GentleMonster_, @WarbyParker, and @SamsungMobile,  starts hitting shelves today.\n\nA few things to try first ↓",
+      "quoted_author": "Google Gemini (@GeminiApp)",
+      "quoted_url": "https://x.com/GeminiApp/status/2131049150938845451",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HZL_Ok4aEAACmSm.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Очки всегда казались одним из самых естественных способов взаимодействия с Gemini — рад видеть наши умные очки в мире. Поздравляю все команды и партнёры!! 👓",
+      "context": "Демис Хассабис, глава Google DeepMind, комментирует запуск умных очков с Gemini в партнёрстве с Gentle Monster, Warby Parker и Samsung.",
+      "headline": "Google запустила умные очки с Gemini в партнёрстве с Gentle Monster, Warby Parker и Samsung",
+      "tag": "релиз",
+      "score": 8,
+      "avatar_local": "assets/avatars/demishassabis-d115039ede.jpg",
+      "quoted_media_local": [
+        "assets/media/13283def77-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131765690029723777",
+      "source": "x",
+      "author_handle": "ClementDelangue",
+      "author_name": "clem 🤗",
+      "text": "This weekend, we started shipping the very first Microducks. Before Christmas as promised! 🦆🎄\n\nIt’s been crazy for the team to go from announcing Microduck on August 27 to manufacturing 1,000 robots a week just 15 weeks later! Especially because during stress testing, we decided to switch to more durable metal gearboxes, which slowed down production.\n\nWe’re targeting 5,000 shipped in December & 50,000 by June! We’re really sorry if yours won’t make it under the Christmas tree in time (we werent expecting to become the most popular robot of 2026 🤯)\n\nAs with any first version of a robot, expect some bugs, rough edges & very few apps initially. But we (and your agents) are here to help\n\nLet’s go open-source robotics! 🤗🦆",
+      "url": "https://x.com/ClementDelangue/status/2131765690029723777",
+      "created_at": "2026-12-12T14:58:41+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HZWNmAtWAAA9ogh.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_200x200.png",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "На этих выходных мы начали отгрузку первых Microducks. К Рождеству, как и обещали! 🦆🎄\n\nКоманде было безумно сложно: от анонса Microduck 27 августа до производства 1000 роботов в неделю прошло всего 15 недель! Особенно потому что во стресс-тестах мы решили перейти на более надёжные металлические редукторы, что замедлило производство.\n\nЦель — отгрузить 5000 в декабре и 50 000 к июню! Нам очень жаль, если ваш не успеет под ёлку к Рождеству (мы не ожидали, что станем самым популярным роботом 2026 года 🤯)\n\nКак и у любой первой версии робота, ждите баги, шероховатости и очень мало приложений изначально. Но мы (и ваши агенты) здесь, чтобы помочь\n\nВперёд, опенсорс-робототехника! 🤗🦆",
+      "context": "Клементьен Деланг, CEO Hugging Face, сообщает о старте отгрузок открытого робота Microduck, делится планами по масштабированию производства и предупреждает о возможных проблемах первой версии.",
+      "headline": "Hugging Face начала отгрузку открытых роботов Microduck, цель — 50 тысяч к июню",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/ClementDelangue-7dfa154ae9.png",
+      "media_local": [
+        "assets/media/f8775a2172-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131501385678225431",
+      "source": "x",
+      "author_handle": "mustafasuleyman",
+      "author_name": "Mustafa Suleyman",
+      "text": "Absolutely breathtaking. 6.3 Astra looks incredible",
+      "url": "https://x.com/mustafasuleyman/status/2131501385678225431",
+      "created_at": "2026-12-11T21:28:26+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "6.3 Astra recreated the original Sutro Baths in Blender.\n\nThe bathhouse was destroyed in a fire in 1966 so there's almost no footage of it. But Astra found historic building plans and hundreds of old photos to create this historically accurate scene:",
+      "quoted_author": "Sharif Shameem (@sharifshameem)",
+      "quoted_url": "https://x.com/sharifshameem/status/2131470229683548483",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Просто завораживает. 6.3 Astra выглядит невероятно",
+      "context": "Мустафа Сулейман, CEO Microsoft AI, восхищается возможностями GPT-6.3 Astra, которая воссоздала историческое здание Сутро Батс в Blender по чертежам и старым фото.",
+      "headline": "Мустафа Сулейман: GPT-6.3 Astra впечатляюще воссоздаёт исторические объекты в 3D",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/mustafasuleyman-2e78c25621.jpg",
+      "quoted_media_local": [
+        "assets/media/abc81cd78e-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131837838727467199",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later.\n\nI gave GPT-6.3 the same assignment as in the quote tweet, to reconstruct the never-built 1784 Cenotaph for Sir Isaac Newton from the same drawings, just using Blender.\n\nA very large improvement.",
+      "url": "https://x.com/emollick/status/2131837838727467199",
+      "created_at": "2026-12-12T19:45:23+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131837265349320705/img/EZTSNOmEA4PYbBAe.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Another neat one: I had GPT-6 Astra build a model of a famous never-built building, Boullée’s 1784 Centotaph. There were only a few black and white sketches to work with, along with a description.\n\nIt built a full Blender model & directed a dramatic narrated walkthrough of it.",
+      "quoted_author": "Ethan Mollick (@emollick)",
+      "quoted_url": "https://x.com/emollick/status/2096270461122347131",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2096266632150618113/img/SXIPBv2kZhtJLSvc.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Вот насколько велик разрыв в 3D между GPT-6 и GPT-6.3 всего через пару месяцев.\n\nЯ дал GPT-6.3 то же задание, что и в цитируемом твите — восстановить никогда не построенный Ценотаф сэра Айзек Ньютона 1784 года по тем же чертежам, используя Blender.\n\nОчень большой прогресс.",
+      "context": "Итан Моллик, профессор Уортона, демонстрирует качественный скачок в 3D-моделировании: GPT-6.3 Astra успешно восстановила сложное архитектурное сооружение по историческим эскизам, в отличие от предыдущей версии.",
+      "headline": "Итан Моллик: GPT-6.3 Astra сделала огромный скачок в 3D-моделировании по чертежам",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "media_local": [
+        "assets/media/3b142393fd-0.jpg"
+      ],
+      "quoted_media_local": [
+        "assets/media/3b142393fd-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131811425643594113",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "It really is worth a quick click, as you can see from the prompts (in the thread) this was essentially designed by the AI as well, and there is a surprising amount of depth in the simulation (including puppet shows conducted by traveling theater troupes about events in the game).",
+      "url": "https://x.com/emollick/status/2131811425643594113",
+      "created_at": "2026-12-12T18:00:25+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.\n\nFor a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. https://mossmere.netlify.app/",
+      "quoted_author": "Ethan Mollick (@emollick)",
+      "quoted_url": "https://x.com/emollick/status/2131471744556802165",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Стоит кликнуть, чтобы посмотреть — судя по промптам (в треде), это была по сути разработана самой ИИ, и в симуляции удивительно много глубины (включая кукольные представления бродячих театральных трупп о событиях в игре).",
+      "context": "Итан Моллик — профессор Уортона, изучающий влияние ИИ на работу и образование. Делится впечатлениями от раннего тестирования GPT-6.3 Astra, отмечая улучшенную управляемость и глубину генерации контента.",
+      "headline": "Итан Моллик: GPT-6.3 Astra лучше управляется и создает глубокие симуляции",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "quoted_media_local": [
+        "assets/media/a4e5e4e935-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131794295946686700",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "A fun exploration of Fable 5.2 orchestrating GPT 6.3 Astra (Max effort) subagents in Perplexity. Pure code render of a town in the Arctic. No blender or video generation models. Just raw code: Three.js + GLSL shaders rendered on cloud GPUs. Music with 11labs API. Video generation models are going to be irrelevant soon.",
+      "url": "https://x.com/AravSrinivas/status/2131794295946686700",
+      "created_at": "2026-12-12T16:52:21+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131794178963300352/img/lqpe4q801aFIY4nP.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Забавное исследование Fable 5.2, оркестрирующего субагентов GPT 6.3 Astra (Max effort) в Perplexity. Чистый кодовый рендер города в Арктике. Никакого Blender или видеогенеративных моделей. Только чистый код: Three.js + GLSL шейдеры, рендеринг на облачных GPU. Музыка через 11labs API. Видеогенеративные модели скоро станут неактуальны.",
+      "context": "Аравинд Шринивас — CEO Perplexity. Демонстрирует возможности нового инструмента Fable 5.2 для управления подагентами GPT-6.3 Astra, создавающих сложные 3D-сцены исключительно кодом без видеогенерации.",
+      "headline": "Perplexity: Fable 5.2 управляет подагентами GPT-6.3 Astra для рендеринга 3D-города на чистом коде",
+      "tag": "инструменты",
+      "score": 6,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "media_local": [
+        "assets/media/9df65f1dd3-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131606595498893821",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves\" and \"make it better\"",
+      "url": "https://x.com/emollick/status/2131606595498893821",
+      "created_at": "2026-12-12T04:26:30+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131606426833276928/img/1WHna0P4YbAljsEu.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Had early access to GPT-5.2. Its an impressive model.\n\nHere is GPT 5.2 Pro's version of \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves,\" single shot.",
+      "quoted_author": "Ethan Mollick (@emollick)",
+      "quoted_url": "https://x.com/emollick/status/1999185085719887978",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/1999184975564869632/img/5rBiBkY8mYIEM0ow.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Ровно через год, Astra 6.3 в Persistent-режиме с теми же двумя промптами: «создай визуально интересный шейдер для twigl-dot-app — бесконечный город неоготических башен, частично поглощенный бурным океаном с крупными волнами» и «сделай лучше».",
+      "context": "Итан Моллик сравнивает результат работы Astra 6.3 в Persistent-режиме с тем, что генерировал GPT-5.2 год назад по идентичным промптам, показывая прогресс за год.",
+      "headline": "Итан Моллик: через год Astra 6.3 в Persistent-режиме справляется с теми же промптами лучше",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "media_local": [
+        "assets/media/9b1c1ada35-0.jpg"
+      ],
+      "quoted_media_local": [
+        "assets/media/9b1c1ada35-q0.jpg"
+      ]
     }
   ],
   "telegram_sent": true
