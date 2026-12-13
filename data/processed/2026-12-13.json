@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "x:2131847266097090683",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Use GPT 6.3 Astra on Perplexity Computer. It’s a really good harness with the option to pair it with other models and use it inside Teammates. Astra 6.3 is a clear step up over the previous 6.2 generation both on performance and cost. OpenAI is back at the frontier.",
+      "url": "https://x.com/AravSrinivas/status/2131847266097090683",
+      "created_at": "2026-12-12T20:22:50+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "GPT-6.3 Astra is now available in Perplexity and Computer.\n\nOn our WANDR benchmark, it scored 84.6% at $3.13 per task, up 6.7 points from GPT-6.2 Astra at less than half the cost.\n\nAvailable now for Max and Enterprise Max subscribers on web, mobile, and desktop.",
+      "quoted_author": "Perplexity (@perplexity_ai)",
+      "quoted_url": "https://x.com/perplexity_ai/status/2131846009944994275",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HZXWpfEbIAAZjD5.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Используйте GPT 6.3 Astra на Perplexity Computer. Это действительно хороший фреймворк с возможностью связать его с другими моделями и использовать внутри Teammates. Astra 6.3 — явный шаг вперёд по сравнению с предыдущим поколением 6.2 как по производительности, так и по стоимости. OpenAI снова на передовой.",
+      "context": "Аравинд Шринивас, CEO Perplexity, анонсирует доступность новой модели OpenAI GPT-6.3 Astra в продуктах компании с улучшенными метриками производительности и стоимости.",
+      "headline": "Perplexity добавила GPT-6.3 Astra в Computer и Teammates для подписчиков Max",
+      "tag": "релиз",
+      "score": 9,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "quoted_media_local": [
+        "assets/media/baf77cd59a-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2131877805571092747",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Perplexity Multiagent is a beast. It can divide computation into parallel specialist agents (Neon and Opus here) and do the work of an entire team of analysts and scientists in a single prompt.",
+      "url": "https://x.com/AravSrinivas/status/2131877805571092747",
+      "created_at": "2026-12-12T22:24:11+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "I asked Perplexity to build an interactive app that tracks and annotates players on broadcast NBA footage.\n\nIn multiagent mode, Perplexity used Gemini 4 Neon to build a pan-tilt-zoom camera model using court lines as reference points, then used Claude Opus 5.5 to read jersey numbers and run YOLOX and RTMPose on each frame.",
+      "quoted_author": "Jeff Grimes (@jeffgrimes9)",
+      "quoted_url": "https://x.com/jeffgrimes9/status/2131875217228304780",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131875021908066304/img/PLqvZzBp_S9ey4Uu.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Perplexity Multiagent — зверь. Он может разделять вычисления на параллельных специализированных агентов (здесь Neon и Opus) и выполнять работу целой команды аналитиков и учёных за один промпт.",
+      "context": "Аравинд Шринивас демонстрирует возможности мультиагентного режима Perplexity на примере сложной задачи компьютерного зрения для анализа NBA-трансляций.",
+      "headline": "Аравинд Шринивас: Perplexity Multiagent решает задачи целой команды аналитиков за один промпт",
+      "tag": "инструменты",
+      "score": 7,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "quoted_media_local": [
+        "assets/media/bc5c3783b6-q0.jpg"
+      ]
+    }
+  ],
+  "telegram_sent": true
+}
