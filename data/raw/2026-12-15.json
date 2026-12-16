@@ -668,6 +668,27 @@
     "article_blocks": []
   },
   {
+    "id": "x:2132895599561519135",
+    "source": "x",
+    "author_handle": "GoogleDeepMind",
+    "author_name": "Google DeepMind",
+    "text": "Last month, I wrote that we're seeing a phase transition in the speed of scientific progress . Today, in a @NewsFromGoogle blog, we are sharing the impact of this acceleration - scientific results obtained by the @GoogleDeepMind Science team using Gemini 4 models in @Google @antigravity.\n\nThese examples span a wide range of disciplines, from quantum computing to protein modeling to open-source scientific software:\n\nPhysics: Showing that 3D passive quantum memory is possible, answering a decades-old problem in quantum physics.\n\nProtein prediction: Predicting rare or fast-evolving proteins, with Gemini guiding AlphaFold 3. This significantly improved prediction accuracies on challenging targets in this year’s CASP17 protein structure prediction competition.\n\nEnzyme design: Designing and validating 800+ enzymes for several complex reactions, from breaking down toxic plastic additives to early work with Rubisco, the vital enzyme that converts carbon dioxide into plant food.\n\nOpen-source scientific software: Finding speed-ups for 9 of the 10 most-cited open-source simulation engines, with 62 code patches reviewed and accepted by maintainers across eight core package families.\n\nWe want to make sure these capabilities are empowering scientists working on solving the hardest challenges the world is facing, from human health to energy and climate change. We have now given complimentary access to the highest usage tier for Gemini models in Google Antigravity to 1,000s of scientists across the world.\n\nYou can join our Google Antigravity for Science program waitlist, and read more about our recent progress, in our blog: blog.google/innovation-and-a…\n\nLink\n\nHow Gemini 4 is helping scientists accelerate their research\n\nSee how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.\nblog.google",
+    "url": "https://x.com/GoogleDeepMind/status/2132895599561519135",
+    "created_at": "2026-12-15T17:48:32+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2132892459277357056/z_fUOdJD?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
     "id": "rss:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
     "source": "rss",
     "author_handle": "Google DeepMind",
