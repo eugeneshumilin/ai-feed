@@ -290,5 +290,90 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2133026223786012790",
+    "source": "x",
+    "author_handle": "simonw",
+    "author_name": "Simon Willison",
+    "text": "I used the new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo datasette.io/videos/day-15-f…\n\nLink\n\nUsing Fly Sprites as a sandboxed code execution environment for Datasette Agent\n\nTranscript of a Datasette video, with frames from the video.\ndatasette.io\n\nFly.io (@flydotio)\n\nWe put on our best plumber outfits and rebuilt everything underneath Sprites.\n\nSprites 2.0 is generally available today. It’s more reliable and performs better (restores are 2x faster!) than Sprites 1.0. Forking is now available, custom images are live, Sprites can finally talk to your Machines and Postgres in private, and…so many more things. Read up here: fly.io/blog/sprites-2/\n\n— http://nitter.mizuki.st/flydotio/status/2132867187635331215#m",
+    "url": "https://x.com/simonw/status/2133026223786012790",
+    "created_at": "2026-12-16T02:27:36+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2133026226629746689/UDU6rwuF?format=jpg&amp;name=800x419",
+      "https://pbs.twimg.com/media/HZl3ZzhWUAA1h4Q.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133041357723664392",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Interesting: scientists using AI report saving an average of 8 hours a week.\n\n2/3 say AI lets them tackle research questions that were impossible. Yet, paradoxically, more scientists say AI pushes them to safer rather than riskier research (likely because of data availability)\n\nAlex Imas (@alexolegimas)\n\nToday we are releasing new findings from our AI in Science work, now including 1 mil Gemini interactions, 185k Antigravity trajectories, 22,000 specialized AI models and tools, and 2 surveys totaling 1,600 scientists. This was co-led with the amazing @m_codreanu and @JMateosGarcia and an incredible team across @GoogleDeepMind and Google.\n\n— We can see AI now touches almost all scientific subfields, though adoption varies widely. CS and Math have about 3x tasks touched by AI than Pharmacology. The type of AI tools used is also different across fields with specialized AI, agents and chatbots remaining complementary.\n\n— We also find almost two-thirds of AI using scientists say they can now pursue questions they considered impractical or impossible before. This is evidence AI is not just a GPT, but an IMI: an invention in the method of invention.\n\n— We are already seeing signs of a completely new type of scientist emerging. About 12% of Antigravity trajectories call specialized AI tools from our inventory *automatically*. These are early glimpses of a new AI scientist: a human directing AI orchestrators that plans experiments, calls (or even help build) specialized tools, and interprets results in its own.\n\nThere’s more granular data, a “scooping” survey experiment, questions about peer review and policy interventions, all here.\n\nai.google/static/documents/A…\n\n— http://nitter.mizuki.st/alexolegimas/status/2132862616380825996#m",
+    "url": "https://x.com/emollick/status/2133041357723664392",
+    "created_at": "2026-12-16T03:27:44+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZlx_KTW8AAD4eD.png"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133049126451544567",
+    "source": "x",
+    "author_handle": "simonw",
+    "author_name": "Simon Willison",
+    "text": "I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps\n\nCharlie Marsh (@charliermarsh)\n\nWe reduced thread start latency in Codex by ~75% (3.34s to 0.87s on macOS) via more intelligent prewarming.\n\nThis is the time between hitting Enter in a new thread and kicking off the first model request.\n\n— http://nitter.mizuki.st/charliermarsh/status/2132941377189110236#m",
+    "url": "https://x.com/simonw/status/2133049126451544567",
+    "created_at": "2026-12-16T03:58:36+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZm6e1hXEAEMXXZ.png"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133067577039741004",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Got my Excel Wrapped! So many fond memories.\n\nVideo",
+    "url": "https://x.com/emollick/status/2133067577039741004",
+    "created_at": "2026-12-16T05:11:55+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133067464405585920/img/dFe_xwJdRV2VHgD0.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]
