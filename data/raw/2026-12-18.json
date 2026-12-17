@@ -1,0 +1,86 @@
+[
+  {
+    "id": "x:2133668566834827697",
+    "source": "x",
+    "author_handle": "GoogleDeepMind",
+    "author_name": "Google DeepMind",
+    "text": "Watch the full episode on YouTube → goo.gle/4jUCeox\n\nOr listen wherever you get your podcasts!\n\nLink\n\nA look back at AI in 2026 with Hannah Fry\n\nThat’s a wrap! 2026 has been a landmark year for AI research—from u...\nyoutube.com",
+    "url": "https://x.com/GoogleDeepMind/status/2133668566834827697",
+    "created_at": "2026-12-17T21:00:02+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2133668570265681920/7wASmCJ5?format=jpg&amp;name=800x320_1"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_400x400.jpg",
+    "is_reply": true,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133668566084002058",
+    "source": "x",
+    "author_handle": "GoogleDeepMind",
+    "author_name": "Google DeepMind",
+    "text": "Is the human brain computable? Can we simulate a living cell? How close are we to recursive self-improvement?\n\nIn our special end-of-year podcast episode, @fryrsquared revisits the biggest questions we explored with our researchers in 2026.\n\nTimecodes:\n\n00:00 Introduction\n\n00:55 Recursive Self-Improvement — Koray Kavukcuoglu\n\n04:11 Rethinking AGI & Multi-Agent Systems — Nenad Tomašev\n\n07:20 How Do We Know What AI Is Thinking? — Neel Nanda\n\n10:52 Uncertainty, Continual Learning & Brain Efficiency — Zoubin Ghahramani\n\n13:57 Is the Brain Computable? — Kim Stachenfeld & Maria Eckstein\n\n17:10 AGI Economics & Human Value — Alex Imas\n\n20:17 Watermarking AI & Biology with SynthID — Jeremy Ratcliff & Pushmeet Kohli\n\n23:04 AI Weather Forecasting with WeatherNext — Peter Battaglia\n\n25:40 Decoding DNA & Modeling a Cell with AlphaGenome 2 — Žiga Avsec & Adam Gayoso\n\n28:58 Wrap-up & Looking Ahead\n\nVideo",
+    "url": "https://x.com/GoogleDeepMind/status/2133668566084002058",
+    "created_at": "2026-12-17T21:00:02+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133664663325814784/img/S3fmqao9PiOaKOCU.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133672576673026071",
+    "source": "x",
+    "author_handle": "OpenAI",
+    "author_name": "OpenAI",
+    "text": "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity.\n\nIt describes progress against four objectives:\n\n- Advance the AI frontier for humanity\n\n- Broadly distribute AI’s benefits\n\n- Protect people and preserve human control\n\n- Grow responsibly\n\nWe’re releasing this report annually and continuing to evolve how we measure and communicate our impact.\n\nopenai.com/index/pbc-impact-…\n\nLink\n\nOpenAI Public Benefit Impact Report 2026\n\nRead the first OpenAI Public Benefit Impact Report, covering advances in AI research, broader access, safety and human control, and responsible growth.\nopenai.com",
+    "url": "https://x.com/OpenAI/status/2133672576673026071",
+    "created_at": "2026-12-17T21:15:58+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2133673979982290944/_aQLC7pC?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133675858108026985",
+    "source": "x",
+    "author_handle": "simonw",
+    "author_name": "Simon Willison",
+    "text": "Today's Datasette advent video is the first to feature a guest presenter - here's @agarcia_me demonstrating Datasette Paper, a collaborative Markdown editor plugin for Datasette with deep integration to your existing tables datasette.io/videos/day-17-d…\n\nLink\n\nDatasette Paper, collaborative markdown documents inside of Datasette\n\nTranscript of a Datasette video, with frames from the video.\ndatasette.io",
+    "url": "https://x.com/simonw/status/2133675858108026985",
+    "created_at": "2026-12-17T21:29:01+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2133675858330357760/bEfPfSIB?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  }
+]
