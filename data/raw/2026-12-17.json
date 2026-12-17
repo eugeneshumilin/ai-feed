@@ -1,0 +1,147 @@
+[
+  {
+    "id": "x:2133309007100342517",
+    "source": "x",
+    "author_handle": "kevinweil",
+    "author_name": "Kevin Weil 🇺🇸",
+    "text": "Super fun conversation about @warpsciences, robotics, re-shoring pharma, AI and science, and more with @SooahCho, @ericjlarsen777, and @dpatil. Thanks for having us on!\n\nSooah Cho (@SooahCho)\n\n“The AI models you use today are the worst AI models you will ever use for the rest of your life.”\n\nThat’s how @kevinweil (CEO of @warpsciences & Former @OpenAI CPO) opened our new episode of HALE with @EricJLarsen777 (Venture Partner, @SignalFire & President, TowerBrook Advisors), and DJ Patil (COO of Warp Sciences, Former CTO of Devoted Health and U.S. Chief Data Scientist of The White House).\n\nAI is already mastering math and coding, but what will it take to see the same breakthroughs in #biology and #chemistry for curing diseases? \n\nWhat we covered in our conversation:\n\n🔹 The “bits to atoms” bottleneck: Unlike math, biology and chemistry are experimentally driven and data-poor. As AI generates 10x–100x more drug targets, manual lab work becomes the chokepoint. Automating the lab 24/7 with AI and robotics is the only way to scale.\n\n🔹 Reshoring critical infrastructure: Much of U.S. small-molecule chemistry has been offshored. Lab automation changes the economics, making it possible to rebuild this vital capability domestically and protect biological sovereignty.\n\n🔹 Chemistry is cooking, not baking: Synthesizing molecules requires reacting on the fly. Pairing frontier AI with robotic dexterity automates the “sous chef” prep, freeing human chemists to focus on judgment, creativity, and play.\n\n🔹 Enablement, not competition: Warp Sciences isn’t building its own drug pipeline. They are building critical infrastructure to empower biotechs and pharma—bending the $2B+ drug development cost curve so that treatments are discovered faster and more affordably.\n\n🔹 Missionaries over mercenaries: Behind the tech, the urgency is deeply human. As DJ put it: “This doesn’t count until it’s a molecule in somebody’s hands that is helping someone’s life get better.”\n\nWatch the full episode of HALE and learn more about the HALE AI Lab below. You'll hear how Warp Sciences is reimagining the #scientific method, and why now is the first moment in history this is possible.\n\nVideo\n\n— http://nitter.mizuki.st/SooahCho/status/2133228179586527697#m",
+    "url": "https://x.com/kevinweil/status/2133309007100342517",
+    "created_at": "2026-12-16T21:11:16+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133225879614738432/img/n4Yr4zsv0fl0LSXb.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/536369378632032256/fleA5Ipm_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133323371790430604",
+    "source": "x",
+    "author_handle": "SpaceXSI",
+    "author_name": "SpaceX Super Intelligence",
+    "text": "SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forward to working with its authors and Congressional leaders in the months ahead.\n\nTeam Hakeem (@teamhakeemhq)\n\nBREAKING: Democrats unveil ‘AI Bill of Rights’ to regulate dangerous AI models.\n\nThe groundbreaking framework would rein in data centers, safeguard children and hold AI companies accountable.\n\n— http://nitter.mizuki.st/teamhakeemhq/status/2133257538967945484#m",
+    "url": "https://x.com/SpaceXSI/status/2133323371790430604",
+    "created_at": "2026-12-16T22:08:21+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZraULnWMAAn3Oo.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133323393197887676",
+    "source": "x",
+    "author_handle": "AIatMeta",
+    "author_name": "AI at Meta",
+    "text": "Introducing Muse Video 2 and Muse Image 2, our most capable media models yet, built to take creation from initial ideas to complete films.\n\nDesigned to work together across the full creative workflow:\n\n🎬 Muse Video 2 brings multi-shot generation, seamless video extension, and natural-language video-to-video editing with synchronized native audio.\n\n🖼️ Muse Image 2 advances text-to-image realism, precise single-image editing, and multi-turn identity preservation.\n\nWe’re starting to roll out Muse Video 2 and Muse Image 2 in Meta Model API, @Muse, and across our apps.\n\nLearn more about these models and see what you can create: research.meta.ai/blog/muse-v…\n\nVideo",
+    "url": "https://x.com/AIatMeta/status/2133323393197887676",
+    "created_at": "2026-12-16T22:08:26+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133321356246749184/img/pshUkDtFAb3HOk3N.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_400x400.png",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133327061813186900",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "gpt-6.3 astra is incredibly good at economically useful tasks\n\nSemiAnalysis (@SemiAnalysis_)\n\nGPT-6.3 Astra is the single biggest jump we’ve ever seen on GDPx, scoring 29.3%. That’s 10 points above GPT-6.2 Astra, the previous leader. (1/8)🧵\n\n— http://nitter.mizuki.st/SemiAnalysis_/status/2133319815573934530#m",
+    "url": "https://x.com/gdb/status/2133327061813186900",
+    "created_at": "2026-12-16T22:23:01+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZsTETnXYAAg5ff.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133329653511401622",
+    "source": "x",
+    "author_handle": "sama",
+    "author_name": "Sam Altman",
+    "text": "Sophia Benoit (@1followernodad)\n\nI actually don’t need nor want a whole new way to use my computer and neither does anyone in my life. The life tech bros imagine for us is nothing like what we want. We want whales to exist. We want jobs. We want to be able to afford groceries.\n\n— http://nitter.mizuki.st/1followernodad/status/2132967420977619030#m",
+    "url": "https://x.com/sama/status/2133329653511401622",
+    "created_at": "2026-12-16T22:33:19+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZsb5-uasAAoLZN.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133338112294302061",
+    "source": "x",
+    "author_handle": "sama",
+    "author_name": "Sam Altman",
+    "text": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+    "url": "https://x.com/sama/status/2133338112294302061",
+    "created_at": "2026-12-16T23:06:56+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133345734464520634",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity is well liked by regulatory and litigation teams in law firms. We are actively signing new law firms  as customers and existing law firms are expanding their enterprise Perplexity commitment.\n\nJeff Grimes (@jeffgrimes9)\n\nPerplexity built an app for litigation and regulatory teams at law firms.\n\nWhen a court enters a judgment, the app calculates the resulting deadlines and cites the governing court rule for each one. Docketing staff can verify every date before it’s added to an attorney’s calendar.\n\nThe app also monitors the Federal Register for regulatory changes, identifies clients potentially affected by new CFTC rules, and drafts client alerts for partner approval, using connected data sources.\n\nVideo\n\n— http://nitter.mizuki.st/jeffgrimes9/status/2133319869345185863#m",
+    "url": "https://x.com/AravSrinivas/status/2133345734464520634",
+    "created_at": "2026-12-16T23:37:13+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133319727565221888/img/xjYyML-mwOryIBWe.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  }
+]
