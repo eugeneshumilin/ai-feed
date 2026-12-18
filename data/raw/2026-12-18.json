@@ -82,5 +82,108 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2133702879563465154",
+    "source": "x",
+    "author_handle": "simonw",
+    "author_name": "Simon Willison",
+    "text": "If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now have an answer for you, courtesy of a burst of vibe coding with GPT-6.3 Astra: tools.simonwillison.net/fits…\n\nVideo",
+    "url": "https://x.com/simonw/status/2133702879563465154",
+    "created_at": "2026-12-17T23:16:23+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133702839579164672/img/tgi6F7tnUnlqdX4L.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133743419722019090",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "thinky is the most exciting american neolab rn.\n\nonly neolab shipping interaction model apis right after gemini live duplex and openai skydive.\n\ni am completely obsessed by how @miramurati and @soumithchintala are somehow fighting with labs 100x their size and funding\n\nThinking Machines (@thinkymachines)\n\nAn ideal collaborator understands your intent, however you choose to express it.\n\nToday, we are introducing our next step toward that ideal: Inkling Interaction.\n\nIt perceives the world continuously, communicates judiciously, and takes action when needed.\n\nthinkingmachines.ai/news/ink…\n\nVideo\n\n— http://nitter.mizuki.st/thinkymachines/status/2133649998873292857#m",
+    "url": "https://x.com/swyx/status/2133743419722019090",
+    "created_at": "2026-12-18T01:57:28+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133649314429947904/img/HanpOn7MkC5W8HGv.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133744873744560211",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity Decider is the best decision model in the industry\n\nArnav Gupta (@championswimmer)\n\nthe best decision model company is @perplexity_ai and not Typesafe.\n\nran a personal benchmark that evaluates the models on how well they pick which skill to use with a given task.\n\nperplexity decider models come out on tops. Jev is one of the fastest but worst in false-positives.\n\n— http://nitter.mizuki.st/championswimmer/status/2133733648994066636#m",
+    "url": "https://x.com/AravSrinivas/status/2133744873744560211",
+    "created_at": "2026-12-18T02:03:15+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZyLJtzWcAA2lDB.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2133746372407071091",
+    "source": "x",
+    "author_handle": "_akhaliq",
+    "author_name": "AK",
+    "text": "Grog3D\n\n3D Grounded Generation of Complete Scenes from Sparse Views\n\npaper: huggingface.co/papers/2612.1…\n\napp: huggingface.co/spaces/facebo…\n\nVideo",
+    "url": "https://x.com/_akhaliq/status/2133746372407071091",
+    "created_at": "2026-12-18T02:09:12+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133743108823375872/img/pwgcswvUe7HF6NcE.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "rss:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "rss",
+    "author_handle": "Hugging Face",
+    "author_name": "Hugging Face",
+    "text": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "created_at": "2026-12-18T05:00:13+00:00",
+    "media": [],
+    "author_avatar": "",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]
