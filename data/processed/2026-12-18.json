@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "x:2133656852638634030",
+      "source": "x",
+      "author_handle": "DarioAmodei",
+      "author_name": "Dario Amodei",
+      "text": "In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vast amount of biological data that scientists have collected.\n\nAI has made this pattern-spotting far easier—in fact, it has now reached a point where it is good enough at spotting patterns that it can arrive at genuinely good ideas for scientific research. Our life sciences team has been working with Claude agents to dig through DNA and other data, and they’ve uncovered tens of thousands of new ideas for scientists to explore. We’re sharing some of the most well-supported (and potentially impactful) ones today as Claude Conjectures.\n\nAll of these ideas still need confirmation, usually by lab experiment. We’ve started testing a few of them in our own lab, but we want the scientific community to join us. So we’re providing up to $100 million in grants and Claude credits to support scientists to explore these conjectures independently.\n\nThe Claude Conjectures project is itself an experiment. We don’t know for sure if this is the right way to work with the scientific community, and we’re very open to feedback on how we could do it in ways that would, ultimately, lead to better science.\n\nIn my essay Machines of Loving Grace, I wrote about how some discoveries have had a disproportionate impact on scientific progress—for example, those that allow us to flexibly yet precisely intervene in biological systems, such as gene editing. Some of the conjectures we’re sharing today have the potential to be such techniques. One is a new family of RNA-guided enzymes that cut DNA (which our researchers have named FRIDGE)—after the Claude agents described it, our team experimentally validated it in just two weeks. We don’t yet know if this will be a useful tool, but this work shows that Claude can help us identify and characterize these systems quickly.\n\nBiology is, to me, the most obvious area where AI can have major benefits for humanity. It is already being applied to several stages of the research process (from helping write grant applications to operating lab machinery), but until now it has only made modest contributions to generating research ideas. These are early days, but we hope that reading Claude Conjectures will convince scientists that this has begun to change.",
+      "url": "https://x.com/DarioAmodei/status/2133656852638634030",
+      "created_at": "2026-12-17T20:13:29+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.\n\nhttps://www.anthropic.com/conjectures",
+      "quoted_author": "Anthropic (@AnthropicAI)",
+      "quoted_url": "https://x.com/AnthropicAI/status/2133613460378243115",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "В моей прошлой карьере в биологии меня поражало, насколько больше прогресса мы могли бы достичь, если бы лучше умели находить закономерности в огромном объеме биологических данных, собранных учеными.\n\nИИ сделал этот поиск паттернов гораздо проще — более того, он уже достиг точки, где достаточно хорошо находит закономерности, чтобы генерировать действительно хорошие идеи для научных исследований. Наша команда в области живых наук работала с агентами Claude, копаясь в ДНК и других данных, и они обнаружили десятки тысяч новых идей для ученых. Сегодня мы делимся некоторыми из самых обоснованных (и потенциально самых влиятельных) из них в рамках проекта Claude Conjectures.\n\nВсе эти идеи всё ещё требуют подтверждения, обычно лабораторным экспериментом. Мы уже начали тестировать некоторые из них в собственной лаборатории, но хотим, чтобы к нам присоединилось научное сообщество. Поэтому мы предоставляем до 100 миллионов долларов в грантах и кредитах Claude для поддержки ученых, которые хотят исследовать эти гипотезы независимо.\n\nПроект Claude Conjectures — это сам по себе эксперимент. Мы не знаем наверняка, является ли это правильным способом работы с научным сообществом, и мы очень открыты к обратной связи о том, как мы могли бы делать это так, чтобы в конечном итоге это вело к лучшей науке.\n\nВ своем эссе «Машины любящей благодати» я писал о том, как некоторые открытия оказывают непропорционально большое влияние на научный прогресс — например, те, что позволяют нам гибко, но точно вмешиваться в биологические системы, такие как редактирование генов. Некоторые из гипотез",
+      "context": "Дарио Амодеи, CEO Anthropic, анонсировал проект Claude Conjectures: ИИ генерирует десятки тысяч научных гипотез в биологии, компания выделяет $100 млн грантов и кредитов для их проверки учеными.",
+      "headline": "Anthropic запустила проект Claude Conjectures с гипотезами ИИ для биологии и $100 млн грантов",
+      "tag": "релиз",
+      "score": 9,
+      "avatar_local": "assets/avatars/DarioAmodei-47dbe2982c.jpg",
+      "quoted_media_local": [
+        "assets/media/bb5b33dbc1-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2133629913743663493",
+      "source": "x",
+      "author_handle": "MistralAI",
+      "author_name": "Mistral",
+      "text": "As the world debates\nthe fate of open weights,\nwe’re running back the 7B…\nand setting the NemoChonks free.\n\nHello from Mistral 5 Nano and Flash, aka the NemoChonks.\n\nPound for pound (weight-for-weight?), they are the best open models ever released. They might even be the best open OR proprietary models in their weight-class.\n\nNemoChonk Nano (95B / 7B Active) delivers frontier-class intelligence at ~1/10th the size of the average frontier model, with higher intelligence-per-dollar output than any model today, open or closed.\n\nThe larger NemoChonk Flash (422B / 24B Active) matches the performance of the latest models from DeepSeek, GLM, and Qwen while being roughly 33% smaller, and handily outperforms every US-built open model.\n\nThe NemoChonks are jointly pretrained with @NVIDIAAI  as part of the Nemotron Coalition. Together, we’re bringing Europe and the US back to the open frontier.",
+      "url": "https://x.com/MistralAI/status/2133629913743663493",
+      "created_at": "2026-12-17T18:26:27+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133628019755401216/img/VZfS9Q7Pz4Sskgt4.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Пока мир спорит о судьбе открытых весов, мы возвращаемся к 7B… и выпускаем NemoChonks на волю.\n\nПривет от Mistral 5 Nano и Flash, также известных как NemoChonks.\n\nПо соотношению качества к размеру (weight-for-weight?) это лучшие открытые модели, когда-либо выпускавшиеся. Они могут даже быть лучшими моделями — открытыми ИЛИ проприетарными — в своем весовом классе.\n\nNemoChonk Nano (95B / 7B Active) доставляет интеллект уровня frontier при ~1/10 размера средней frontier-модели, с более высоким интеллектом на доллар выхода, чем у любой модели сегодня, открытой или закрытой.\n\nБольший NemoChonk Flash (422B / 24B Active) сравнивается по производительности с последними моделями от DeepSeek, GLM и Qwen, будучи примерно на 33% меньше, и уверенно обходит каждую открытую модель, созданную в США.\n\nNemoChonks были совместнопредобучены с @NVIDIAAI как часть коалиции Nemotron. Вместе мы возвращаем Европу и США на открытый фронт.",
+      "context": "Mistral выпустила две открытые модели — NemoChonk Nano (7B активных параметров) и Flash (24B активных) — созданные вместе с NVIDIA в рамках коалиции Nemotron, заявляя о лучшем соотношении интеллекта к размеру среди открытых и проприетарных моделей.",
+      "headline": "Mistral выпустила открытые модели NemoChonk Nano и Flash вместе с NVIDIA",
+      "tag": "релиз",
+      "score": 9,
+      "avatar_local": "assets/avatars/MistralAI-529f67a706.jpg",
+      "media_local": [
+        "assets/media/6fc4a71b7a-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2133618005741645871",
+      "source": "x",
+      "author_handle": "perplexity_ai",
+      "author_name": "Perplexity",
+      "text": "Introducing Perplexity for Engineering.\n\nPerplexity is now a coding agent across local dev environments, remote machines, and the cloud.\n\nIt orchestrates frontier models and persistent Teammates from a single workspace.",
+      "url": "https://x.com/perplexity_ai/status/2133618005741645871",
+      "created_at": "2026-12-17T17:39:07+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133617952310403072/img/G_S5FlHWFOy4--_l.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Представляем Perplexity for Engineering.\n\nPerplexity теперь — агент для кодирования в локальных средах разработки, на удаленных машинах и в облаке.\n\nОн оркестрирует frontier-модели и персистентных Teammates из единого рабочего пространства.",
+      "context": "Perplexity запустила Perplexity for Engineering — агента для кодирования, работающего в локальной среде, на удалённых серверах и в облаке, с оркестрацией frontier-моделей и персистентных Teammates.",
+      "headline": "Perplexity запустила Perplexity for Engineering — агента для кода в локальных и облачных средах",
+      "tag": "релиз",
+      "score": 8,
+      "avatar_local": "assets/avatars/perplexity_ai-c8e086bd8c.jpg",
+      "media_local": [
+        "assets/media/aac27adfc4-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2133608343839400353",
+      "source": "x",
+      "author_handle": "sundarpichai",
+      "author_name": "Sundar Pichai",
+      "text": "EmbeddingGemma for Biomedicine is our open, lightweight, multimodal embedding model for biomedical developers.\n\nIt unifies medical images, clinical text, and single-cell data to help developers build private classification, search, and retrieval for health agents without sensitive records leaving a hospital or device:\n\n- Outperforms MedSigLIP on 26 of 27 medical imaging and clinical text benchmarks at nearly half the active size\n- Compact and modular: on-device versions start under 200 MB to run completely offline\n- 8,192-token context window to embed full radiology reports, patient summaries, or multi-view scans in a single pass",
+      "url": "https://x.com/sundarpichai/status/2133608343839400353",
+      "created_at": "2026-12-17T17:00:44+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HZwXGX2bsAAeho0.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "EmbeddingGemma для биомедицины — наша открытая, легковесная, мультимодальная эмбеддинг-модель для биомедицинских разработчиков.\n\nОна объединяет медицинские изображения, клинический текст и данные одиночных клеток, помогая разработчикам строить приватную классификацию, поиск и ретривал для агентов в области здравоохранения без ухода чувствительных записей за пределы больницы или устройства:\n\n- Превосходит MedSigLIP на 26 из 27 бенчмарков по медицинской визуализации и клиническому тексту при почти вдвое меньшем активном размере\n- Компактная и модульная: on-device версии начинаются от 200 МБ для полностью офлайн работы\n- Контекстное окно 8192 токенов для эмбеддинга полных рентгеновских отчетов, резюме пациентов или многоракурсных сканов за один проход",
+      "context": "Сандар Пичаи (Google) представил открытую мультимодальную эмбеддинг-модель EmbeddingGemma для биомедицины, которая работает на устройстве (от 200 МБ), объединяет изображения, текст и данные одиночных клеток и превосходит MedSigLIP на большинстве бенчмарков.",
+      "headline": "Google выпустила открытую мультимодальную эмбеддинг-модель EmbeddingGemma для биомедицины",
+      "tag": "релиз",
+      "score": 8,
+      "avatar_local": "assets/avatars/sundarpichai-7d9cb6a32e.jpg",
+      "media_local": [
+        "assets/media/b9c00cfed4-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2133656698426454199",
+      "source": "x",
+      "author_handle": "soumithchintala",
+      "author_name": "Soumith Chintala",
+      "text": "interaction models now available on a full playground (for you to try) and a partner API.\nwe're ready to crank the wheels with the people who're ready to build the future of product experiences with us!",
+      "url": "https://x.com/soumithchintala/status/2133656698426454199",
+      "created_at": "2026-12-17T20:12:52+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "An ideal collaborator understands your intent, however you choose to express it.\nToday, we are introducing our next step toward that ideal: Inkling Interaction.\n\nIt perceives the world continuously, communicates judiciously, and takes action when needed.\n\nhttps://thinkingmachines.ai/news/inkling-interaction/",
+      "quoted_author": "Thinking Machines (@thinkymachines)",
+      "quoted_url": "https://x.com/thinkymachines/status/2133649998873292857",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133649314429947904/img/HanpOn7MkC5W8HGv.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "модели взаимодействия теперь доступны на полноценном playground (для вас, чтобы попробовать) и через партнерский API.\nмы готовы крутить колеса вместе с теми, кто готов строить будущее продуктовых опытов вместе с нами!",
+      "context": "Сумит Чинтала (Thinking Machines) анонсировал доступность моделей взаимодействия Inkling через полноценный playground и партнерский API для создания будущих продуктовых опытов.",
+      "headline": "Thinking Machines открыла доступ к моделям взаимодействия Inkling через playground и API",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/soumithchintala-0d55836fc1.jpg",
+      "quoted_media_local": [
+        "assets/media/f0550999e5-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2133626130967965841",
+      "source": "x",
+      "author_handle": "AIatMeta",
+      "author_name": "AI at Meta",
+      "text": "Muse Realtime Voice, the speech-to-speech system that powers voice in @Muse, is now available to developers via the Meta Model API.\n\nIt pairs a conversational voice model with a reasoning and agentic text backend. When a request needs tools or more intelligence, it delegates the work to a Muse model or your own agent, and keeps the conversation going while the task runs in the background.\n\nCompared with other realtime voice models, Muse Realtime Voice delivers top-tier performance on agentic voice tasks at a much lower cost.\n\nLearn more on our research blog: https://research.meta.ai/blog/muse-realtime-voice",
+      "url": "https://x.com/AIatMeta/status/2133626130967965841",
+      "created_at": "2026-12-17T18:11:25+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HZwoJrLXwAAajaw.jpg?name=orig",
+        "https://pbs.twimg.com/tweet_video_thumb/HZwoLHoWcAASIB3.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_200x200.png",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Muse Realtime Voice, система speech-to-speech, обеспечивающая голос в @Muse, теперь доступна разработчикам через Meta Model API.\n\nОна объединяет конверсационную голосовую модель с бэкендом для рассуждений и агентских текстовых задач. Когда запрос требует инструментов или большего интеллекта, она делегирует работу модели Muse или вашему собственному агенту, и продолжает диалог, пока задача выполняется в фоне.\n\nПо сравнению с другими моделями реального времени для голоса, Muse Realtime Voice показывает топовую производительность на агентских голосовых задачах при гораздо более низкой стоимости.\n\nПодробнее в нашем исследовательском блоге: https://research.meta.ai/blog/muse-realtime-voice",
+      "context": "Meta предоставила разработчикам доступ к системе реального времени Muse Realtime Voice через Meta Model API: она сочетает голосовую модель с агентским текстовым бэкендом и показывает высокую производительность при низкой стоимости.",
+      "headline": "Meta предоставила разработчикам систему реального времени Muse Realtime Voice через API",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/AIatMeta-fc56e7cd20.png",
+      "media_local": [
+        "assets/media/59ba5888c9-0.jpg",
+        "assets/media/59ba5888c9-1.jpg"
+      ]
+    },
+    {
+      "id": "rss:https://openai.com/index/global-post-election-report",
+      "source": "rss",
+      "author_handle": "OpenAI",
+      "author_name": "OpenAI",
+      "text": "Global post-election report\n\nOpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "created_at": "2026-12-17T17:00:00+00:00",
+      "media": [],
+      "author_avatar": "",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Глобальный пост-электоральный отчет\n\nOpenAI рассматривает, как ChatGPT помог избирателям находить надежную информацию в 2026 году. Отчет охватывает усилия по предотвращению злоупотреблений ИИ и защите избирательных систем.",
+      "context": "OpenAI опубликовала отчет о роли ChatGPT на выборах 2026 года: как ИИ помогал избирателям находить достоверную информацию и какие меры принимались против злоупотреблений.",
+      "headline": "OpenAI опубликовала отчет о роли ChatGPT на выборах 2026 года",
+      "tag": "исследование",
+      "score": 7
+    },
+    {
+      "id": "x:2133672576673026071",
+      "source": "x",
+      "author_handle": "OpenAI",
+      "author_name": "OpenAI",
+      "text": "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity.\n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI’s benefits\n- Protect people and preserve human control\n- Grow responsibly\n\nWe’re releasing this report annually and continuing to evolve how we measure and communicate our impact.\n\nhttps://openai.com/index/pbc-impact-report-2026/",
+      "url": "https://x.com/OpenAI/status/2133672576673026071",
+      "created_at": "2026-12-17T21:15:58+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Мы публикуем наш первый отчет о влиянии общественной выгоды (Public Benefit Impact Report), который показывает, как мы работаем над миссией обеспечения того, чтобы AGI приносила пользу всей человечеству.\n\nВ нем описан прогресс по четырем целям:\n- Продвижение фронтира ИИ для человечества\n- Широкое распространение выгод от ИИ\n- Защита людей и сохранение человеческого контроля\n- Ответственный рост\n\nМы будем выпускать этот отчет ежегодно и продолжать развивать то, как мы измеряем и коммуницируем свое влияние.\n\nhttps://openai.com/index/pbc-impact-report-2026/",
+      "context": "OpenAI выпустила первый ежегодный Public Benefit Impact Report с отчетом о прогрессе по четырём целям миссии: продвижение фронтира ИИ, широкое распространение выгод, защита людей и ответственный рост.",
+      "headline": "OpenAI выпустила первый отчет о публичной выгоде (Public Benefit Impact Report)",
+      "tag": "бизнес",
+      "score": 6,
+      "avatar_local": "assets/avatars/OpenAI-c2916dbac8.jpg"
+    },
+    {
+      "id": "x:2133624835289026594",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Good way to make your presence felt when you start something new",
+      "url": "https://x.com/AravSrinivas/status/2133624835289026594",
+      "created_at": "2026-12-17T18:06:16+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HZwoZgoW4AALOGD.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index at 60, by pairing Gemini 4 Carbon with a Claude Opus 5.5 \"critic\"\n\nPerplexity CLI runs Gemini 4 Carbon (high) with Claude Opus 5.5 (max) as a critic. It gains 5 points over Gemini 4 Carbon (high) alone in Antigravity CLI at 12% higher Cost per Task, and costs ~2.6x as much as GitHub Copilot Fusion (max), which also scores 60.\n\nKey results:\n\n➤ FrontierCode-AA 2.0 drives the gain: 46%, vs 38% for Gemini 4 Carbon alone, behind only Claude Fable 5.2 in Claude Code (49%)\n\n➤ Ahead of either model in its own harness: 60, vs 58 for Claude Opus 5.5 (max) in Claude Code and 55 for Gemini 4 Carbon (high) in Antigravity CLI\n\n➤ The Claude Opus 5.5 critic is about a quarter of the cost: $2.79 of the $10.92 per task\n\nCongratulations to @perplexity_ai on the launch! 🧵",
+      "quoted_author": "Artificial Analysis (@ArtificialAnlys)",
+      "quoted_url": "https://x.com/ArtificialAnlys/status/2133622264377847972",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HZwmJCIbMAAI9Fu.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Хороший способ заявить о себе, когда запускаешь что-то новое",
+      "context": "Аравинд Шринивас (CEO Perplexity) комментирует результаты бенчмарка Artificial Analysis, где Perplexity CLI разделила первое место с GitHub Copilot Fusion в рейтинге кодинг-агентов.",
+      "headline": "Perplexity: CLI возглавила рейтинг кодинг-агентов по версии Artificial Analysis",
+      "tag": "релиз",
+      "score": 6,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "media_local": [
+        "assets/media/d65014b302-0.jpg"
+      ],
+      "quoted_media_local": [
+        "assets/media/d65014b302-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2133563833763729717",
+      "source": "x",
+      "author_handle": "ClementDelangue",
+      "author_name": "clem 🤗",
+      "text": "As @dwarkesh_sp pointed out, the gap between unreleased and released models at frontier labs is growing. IMO, that gap is becoming a real safety risk!\n\nA perfect example of “AI virtue signaling” where you try to make AI safer and end up doing the exact opposite.\n\nMany such cases!",
+      "url": "https://x.com/ClementDelangue/status/2133563833763729717",
+      "created_at": "2026-12-17T14:03:52+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_200x200.png",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "The AI labs say they're slowing down encryption-breaking research.\n\nWhen I brought this up to @huggingface CEO @ClementDelangue, he made a good point: How do we know?\n\n\"Something that I can't see, I don't really trust\"",
+      "quoted_author": "Alex Kantrowitz (@Kantrowitz)",
+      "quoted_url": "https://x.com/Kantrowitz/status/2133555168356561173",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133554516356218880/img/hHW1pQEz12E7ZT4E.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Как верно заметил @dwarkesh_sp, разрыв между невыпущенными и выпущенными моделями в передовой лабораториях растёт. ИМХО, этот разрыв становится реальным риском безопасности!\n\nИдеальный пример «добродетельного сигналинга» в ИИ: пытаешься сделать ИИ безопаснее, а получаешь ровно противоположное. таких случаев масса!",
+      "context": "Клемент Деланг (CEO Hugging Face) предупреждает, что растущий разрыв между внутренними и публичными моделями фронтирных лабов создаёт риски безопасности и называет это «добродетельным сигналингом».",
+      "headline": "Клемент Деланг: разрыв между внутренними и публичными моделями — риск безопасности",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/ClementDelangue-7dfa154ae9.png",
+      "quoted_media_local": [
+        "assets/media/35a0fb20e9-q0.jpg"
+      ]
+    }
+  ],
+  "telegram_sent": true
+}
