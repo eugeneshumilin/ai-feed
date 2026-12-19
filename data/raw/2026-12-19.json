@@ -291,5 +291,108 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2134158944625111167",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "still my #1 KPI of all time\n\nDylan Patel (@dylan522p)\n\nIt's wild that @swyx has literally created love.\n\n@leannch86920 @_chenglou met at the  @aiDotEngineer conference last year\n\nNow they live together, have a dog, and plan to live a life together\n\n— http://nitter.mizuki.st/dylan522p/status/1930431154907426839#m",
+    "url": "https://x.com/swyx/status/2134158944625111167",
+    "created_at": "2026-12-19T05:28:37+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/GspE5jCbkAALinp.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134179540150935869",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "skydive for windows:\n\nOpenAI Developers (@OpenAIDevs)\n\nSkydive (computer) now supports Windows. As told by GPT-6.3 Astra.\n\nVideo\n\n— http://nitter.mizuki.st/OpenAIDevs/status/2134039628982423836#m",
+    "url": "https://x.com/gdb/status/2134179540150935869",
+    "created_at": "2026-12-19T06:50:28+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134039580378849280/img/UJXfKiViZaP3b3XC.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134185146978902229",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "there’s never been a better time to build and create",
+    "url": "https://x.com/gdb/status/2134185146978902229",
+    "created_at": "2026-12-19T07:12:44+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134189154892198156",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "ChatGPT for Marketing marketing:\n\nChatGPT (@ChatGPT)\n\nThis is the marketing for the ChatGPT marketing plugin brought to you by ChatGPT for Marketing.\n\nOur new ChatGPT for Marketing plugin allows you to connect your marketing tools to ChatGPT and draw on your brand guidelines, customer research, and past campaigns.\n\nWrite creative briefs, explore ad concepts, draft emails, and analyze campaign performance.\n\nopenai.com/index/market-beyo…\n\nVideo\n\n— http://nitter.mizuki.st/ChatGPT/status/2134039032632135764#m",
+    "url": "https://x.com/gdb/status/2134189154892198156",
+    "created_at": "2026-12-19T07:28:40+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134037618904182784/img/ss6vw-DkObBM6JLD.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134202384939368791",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "very much looking forward to the future of dynamic AI-powered presentations and meetings\n\nStefan Erschwendner (@eranium)\n\nSkydive is controlling the presentation of @mrlesk\n\nVideo\n\n— http://nitter.mizuki.st/eranium/status/2133948078432677912#m",
+    "url": "https://x.com/gdb/status/2134202384939368791",
+    "created_at": "2026-12-19T08:21:14+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133948001701801984/img/51XoJuMuCEXfMKPo.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]
