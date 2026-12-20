@@ -143,5 +143,112 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2134515383625498668",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Yep. I was pleasantly surprised when the third party evals came.   Here's how we did it: perplexity.ai/hub/blog/intel…\n\nLink\n\nThe emerging computer architecture of intelligence\n\nHow we rearchitected the Perplexity Harness with RISC toolsets, Code Mode, and hierarchical memory for agents.\nperplexity.ai\n\nThe New Stack (@thenewstack)\n\nPerplexity's new coding agent outscores Claude Code and Antigravity on a leading coding benchmark thenewstack.io/perplexity-en…\n\nLink\n\nPerplexity's new coding agent outscores Claude Code and Antigravity on a leading coding benchmark\n\nPerplexity for Engineering’s default setup mixes models from Google and Anthropic, the labs behind the tools it outscored. But GitHub Copilot Fusion matched its score at less than half the API cost.\nthenewstack.io\n\n— http://nitter.mizuki.st/thenewstack/status/2134378297169481985#m",
+    "url": "https://x.com/AravSrinivas/status/2134515383625498668",
+    "created_at": "2026-12-20T05:04:59+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2133618396591706115/zETHZRgh?format=jpg&amp;name=800x419",
+      "https://pbs.twimg.com/card_img/2134046135870214144/bJDS6Sz6?format=png&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134531365622477233",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models.\n\nYes, got it, thank you.",
+    "url": "https://x.com/emollick/status/2134531365622477233",
+    "created_at": "2026-12-20T06:08:29+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZ9gz4vXIAAS4lX.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134533624510709928",
+    "source": "x",
+    "author_handle": "polynoamial",
+    "author_name": "Noam Brown",
+    "text": "In math, years of steady LLM progress led to a sudden phase transition when performance finally surpassed top humans. LLMs have now solved 3 millennium prize problems in ~3 months.\n\nWe’re seeing the same steady progress in other domains like robotics, bio, and AI research itself.\n\nSam Altman (@sama)\n\nThe rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nalphaxiv.org/pdf/2612.birch-…\n\nLink\n\nThe rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q\n\nWe prove that for every elliptic curve $E/\\mathbb{Q}$ the rank of $E(\\mathbb{Q})$ equals the order of vanishing of $L(E,s)$ at $1$. This establishes the rank equality in the Birch and...\nalphaxiv.org\n\n— http://nitter.mizuki.st/sama/status/2134459705598894566#m",
+    "url": "https://x.com/polynoamial/status/2134533624510709928",
+    "created_at": "2026-12-20T06:17:28+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2134452244397625345/wD_mBhdS?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1872883170292457472/8ywVGO5M_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134563051043205382",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "as always there is a relevant @SiliconHBO clip\n\nVideo\n\nNikita Bier (@nikitabier)\n\nI currently have Astra Ultrafast training my dog to pee outside. Every time it identifies a successful pee, it plays “Good Girl” over the camera’s speaker. And I come out to give her a treat.\n\nAnd if there’s cleanup, it sends a notification to my phone and sounds“Poop alert 🚨“ through my doorbell chime.\n\nI have tested a variety of models and today I am announcing Poop Bench 1.0 as the latest measure of AGI.\n\nVideo\n\n— http://nitter.mizuki.st/nikitabier/status/2134385495904010267#m",
+    "url": "https://x.com/swyx/status/2134563051043205382",
+    "created_at": "2026-12-20T08:14:24+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134557479359152128/img/RXC6oEsTvd268G8F.jpg",
+      "https://pbs.twimg.com/media/HZ7cPcwbQAANzUd.jpg",
+      "https://pbs.twimg.com/media/HZ7cPcnacAAPYEx.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2134385431437582337/img/mV8G5AUeh_vMpTqp.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134599510777364765",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "♥️\n\nlua ~ 🌸 (@x0_lua)\n\nso chatgpt somewhat saved my dads life recently\n\na couple of weeks ago, my dad ate a kebab from the local kebab shop and got a pretty bad case of food poisoning. he never gets sick ever, so it was pretty shocking already to see something wreck him for a full 5 days.\n\non the 6th day he seemed over the illness but then suddenly he was feeling weak in the legs and shaky in the hands.\n\nwe all just passed it off as him still recovering from the food poisoning, having not eaten much and he had lost a significant amount of weight\n\nanother day passed and his “muscle weakness” (so we thought) was getting worse and he suddenly couldn’t lift his feet to take a step and his arms so weak he couldn’t open a bottle of water\n\nmy mum is a pretty avid chatgpt user and basically consults it constantly\n\nshe asked if it’s just muscle weakness from the food poisoning and it said it was possible, but seemed more likely that he had Guillain-Barré syndrome, despite it being rare.\n\nmum argued with it for a day, and it was adamant that she needed to take him to hospital and would not sway from this.\n\nshe finally relented and put dad in a car and drove him to emergency despite his arguments\n\nthe small town hospital were reluctant to consider it was this syndrome and argued that he was just weak from the food poisoning\n\nmum consulted her oracle and it urged her to push back and not take no for an answer\n\nthey ended up calling the larger hospital an hour away, and they told them to put my dad in an ambulance and send him there asap.\n\nturns out he did have Guillain-Barré and his antibodies were attacking his nervous system and damaging his nerves.\n\nafter a 5 day hospital stay, they treated him and concluded that they had caught it in the most earliest stage, and if left another day or two he would likely be on a ventilator and would take him a very long time to recover.\n\nthey said that it usually does get passed off as weakness from the initial illness and often goes untreated until it gets significantly worse, causing more nerve damage.\n\nat this stage he will only need a few months to recover and regain full movement of his legs and hands.\n\nthe whole thing has really shaken up my family, my dad has never even had a headache in his life. our family friends are all shocked by it too, we would never have expected someone like my dad to get sick like this but we are all so thankful that mums a crazy chatgpt addict.\n\n— http://nitter.mizuki.st/x0_lua/status/2134466349644783871#m",
+    "url": "https://x.com/gdb/status/2134599510777364765",
+    "created_at": "2026-12-20T10:39:16+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]
