@@ -309,5 +309,129 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2134700180142424413",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "♥️\n\nFrederick James (@frederickjames)\n\nChatGPT just saved my wife's life\n\nHer symptoms:\n\n- Constant need to urinate\n\n- Burning when urinating\n\n- Lower back pain right side\n\nWe did tests at hospital\n\nDoctor said was all clear\n\nI sent results to Astra 6.3:\n\n- Elevated leucocyte (100)\n\n- Elevated erythrocytes (150)\n\n- CRP 10.4 (inflammation)\n\nDiagnosis: Confirmed UTI, very likely kidney infection. Left untreated can cause: permenant kidney damage & sepsis.\n\nShe's now on a course of antibiotics. Not ideal, but better than the alternative.\n\nAI access is a human right.\n\n— http://nitter.mizuki.st/frederickjames/status/2134653427406025066#m",
+    "url": "https://x.com/gdb/status/2134700180142424413",
+    "created_at": "2026-12-20T17:19:18+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZ_P-jPa4AA_-an.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134702631868321927",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release.\n\nYou should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work.",
+    "url": "https://x.com/emollick/status/2134702631868321927",
+    "created_at": "2026-12-20T17:29:02+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134703724790702179",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "A 3D snowmobile freeride game built by Perplexity Computer, with Fable 5.2 orchestrating a swarm of Astra 6.3 agents. The agents used USGS elevation data at 5-metre resolution to build the mountain landscape and studied real snowmobile stunt footage frame by frame to recreate rider movements. They wrote a custom physics engine running at 120 Hz, simulating snow compression, ski traction, suspension and mid-air rotation, and seven aerial stunts including backflips, 360s, Supermans and no-foot cans. The entire game runs in a browser.\n\nsnowmobile.pplx.app\n\nVideo",
+    "url": "https://x.com/AravSrinivas/status/2134703724790702179",
+    "created_at": "2026-12-20T17:33:23+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134703548822933504/img/mkAo5LFLlC02JMdM.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134734679341433298",
+    "source": "x",
+    "author_handle": "demishassabis",
+    "author_name": "Demis Hassabis",
+    "text": "An epic and super fun evening with the legends @MagnusCarlsen and @GMHikaru... and turns out the perfect way to celebrate the Nobel, which I'd only found out about the previous day (the chess & poker evening already was planned by the wonderful @AAMortazavi!) - great memories ❤️\n\nAli Mortazavi (@AAMortazavi)\n\nConvergence - Chess, AI, Biotech and Poker\n\nVideo\n\n— http://nitter.mizuki.st/AAMortazavi/status/2134392090884718794#m",
+    "url": "https://x.com/demishassabis/status/2134734679341433298",
+    "created_at": "2026-12-20T19:36:23+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134392044395118592/img/wed9Tr8-rlRVIFL1.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134743412075024535",
+    "source": "x",
+    "author_handle": "JeffDean",
+    "author_name": "Jeff Dean",
+    "text": "Well said, @StefanoErmon.  The spread of scientific discoveries and the ability to discover things more easily is at the heart of our mission at Discovery Loop.\n\n@DiscoLoopAI\n\nStefano Ermon (@StefanoErmon)\n\n“Much of the danger comes from the risk of discoveries spreading.”\n\nThe spread of discoveries is the point of science. Never been a stronger argument for open models and open research.\n\nanthropic.com/news/expanding…\n\nLink\n\nExpanding our safeguards on AI research\n\nOur Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.\nanthropic.com\n\n— http://nitter.mizuki.st/StefanoErmon/status/2134144679306481854#m",
+    "url": "https://x.com/JeffDean/status/2134743412075024535",
+    "created_at": "2026-12-20T20:11:05+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2133899953164431362/SskDEKip?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/935325968280907776/AcBo6zJc_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134754570391949617",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity for everything\n\nPerplexity Developers (@perplexitydevs)\n\nYou can now move your Claude Code and Codex setup into Perplexity for Engineering.\n\nImport chats, skills, and remote MCP server configurations.\n\nRun perplexity computer import in the CLI for Claude Code and Codex, or use Import in the Mac app settings.\n\nVideo\n\n— http://nitter.mizuki.st/perplexitydevs/status/2134753861047099597#m",
+    "url": "https://x.com/AravSrinivas/status/2134754570391949617",
+    "created_at": "2026-12-20T20:55:26+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134753839404441600/img/Er7Ka71tQcb6SKzU.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]
