@@ -1,0 +1,147 @@
+[
+  {
+    "id": "x:2134404866571399541",
+    "source": "x",
+    "author_handle": "sama",
+    "author_name": "Sam Altman",
+    "text": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays!\n\nChatGPT (@ChatGPT)\n\nSkydive into the ChatGPT desktop app for Windows.\n\nAnd a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.\n\nVideo\n\n— http://nitter.mizuki.st/ChatGPT/status/2134029835479499198#m",
+    "url": "https://x.com/sama/status/2134404866571399541",
+    "created_at": "2026-12-19T21:45:50+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134027753586356224/img/Yvv846a7awkUhj6m.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134421946418733278",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "I am also a bit surprised that Hugging Face is still the big example of rogue agents causing damage. Was it that the testing techniques that led to it were uniquely bad? Or that open weights models have not reached Mythos level? Does it tell us anything useful about future risks?\n\nNoah Giansiracusa (@ProfNoahGian)\n\nHelp me understand something. The rogue agent hack of Hugging Face was 5 months ago. Many viewed that as a dire warning shot that much worse is on the way. So why hasn’t there been any major rogue AI incidents (on that scale or worse) since then? All I’ve heard about were smaller ones last summer.\n\nAI capabilities are growing exponentially, so shouldn’t 5 months be long enough for much worse rogue incidents to be happening now? And open weight models, whose safety features can easily be removed, are only a few months behind frontier models, so again, shouldn’t 5 months be enough for much more chaos?\n\nAm I missing something here or is this a sign to be at least a bit optimistic (at the moment…)?\n\n— http://nitter.mizuki.st/ProfNoahGian/status/2134261837650674088#m",
+    "url": "https://x.com/emollick/status/2134421946418733278",
+    "created_at": "2026-12-19T22:53:42+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134439210824421458",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "Astra for determining the optimal coffee cup for your walk to your desk:\n\narXS (@RDX_arXS)\n\nGPT-6.3 Astra may have just saved my white shirts.\n\nI asked it to model 48 mug widths and simulate the walk to my desk.\n\nSame 300 ml of coffee. Same 120 walks.\n\nCoffee crossed the rim on 83 walks with a 90 mm mug and 52 with a 70 mm mug.\n\nand i blamed my hands\n\nVideo\n\n— http://nitter.mizuki.st/RDX_arXS/status/2134383453239914805#m",
+    "url": "https://x.com/gdb/status/2134439210824421458",
+    "created_at": "2026-12-20T00:02:18+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134383311615049729/img/2kX_MCnFbs_D00Zs.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134459705598894566",
+    "source": "x",
+    "author_handle": "sama",
+    "author_name": "Sam Altman",
+    "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nalphaxiv.org/pdf/2612.birch-…\n\nLink\n\nThe rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q\n\nWe prove that for every elliptic curve $E/\\mathbb{Q}$ the rank of $E(\\mathbb{Q})$ equals the order of vanishing of $L(E,s)$ at $1$. This establishes the rank equality in the Birch and...\nalphaxiv.org",
+    "url": "https://x.com/sama/status/2134459705598894566",
+    "created_at": "2026-12-20T01:23:44+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2134452244397625345/wD_mBhdS?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134463393884967064",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "proof of the birch and swinnerton-dyer conjecture: alphaxiv.org/pdf/2612.birch-…\n\nLink\n\nThe rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q\n\nWe prove that for every elliptic curve $E/\\mathbb{Q}$ the rank of $E(\\mathbb{Q})$ equals the order of vanishing of $L(E,s)$ at $1$. This establishes the rank equality in the Birch and...\nalphaxiv.org",
+    "url": "https://x.com/gdb/status/2134463393884967064",
+    "created_at": "2026-12-20T01:38:24+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2134452244397625345/wD_mBhdS?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134485526275358817",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Build the best harness,\n\nExpose the primitives in code,\n\nEval and measure,\n\nClose the loop.\n\nThat’s what we’re doing and come join us to help accelerate even further, and deploy this recipe inside other companies.\n\nMTS (@MTSlive)\n\nPerplexity is now shipping nearly 4X as many PRs as it was 6 months ago, with 80% coming through its own agent, \"Perplexity for Engineering.\"\n\nCo-founder @randomjohnnyh explains why its engineers chose it despite being free to use tools like Claude Code and Codex:\n\n\"Our developer philosophy at Perplexity is that we give everyone the choice so that we can actually determine, are our products the best in the market or not?\"\n\n\"If you just watch the sheer velocity of our shipping and number of PRs and reliability metrics, all of those increased over time, and it correlates one-to-one with using our own products.\"\n\n\"Over the last six months, our PRs have roughly almost quadrupled across the whole company. The only point where we could really say it was 80% was maybe one or two weeks before launch, actually.\"\n\n\"You have maybe the first week only 1%, or just the one team's using it. But as people talk, engineers always pick the best tools. Engineers are very bottom-up.\"\n\nVideo\n\n— http://nitter.mizuki.st/MTSlive/status/2134079261401334092#m",
+    "url": "https://x.com/AravSrinivas/status/2134485526275358817",
+    "created_at": "2026-12-20T03:06:20+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134079183768936448/img/UZQM4i1kQR0Q_MeZ.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134508687884783909",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity value prop well explained\n\nJesse Dwyer (@Publera)\n\nSince you asked “genuinely,”\n\nur GPT sub can’t orchestrate Astra with Fable and Neon. Your Perplexity can put any combo of labs on 1 task.\n\nIn Perplexity, Gemini writing with Claude in reviewing scored 60 on the Artificial Analysis coding index. Codex on Astra scored 55.\n\n— http://nitter.mizuki.st/Publera/status/2134020839708446752#m",
+    "url": "https://x.com/AravSrinivas/status/2134508687884783909",
+    "created_at": "2026-12-20T04:38:23+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZ2QpM5agAAXXky.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  }
+]
