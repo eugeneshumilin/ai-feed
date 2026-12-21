@@ -19,5 +19,110 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2134783114593587486",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "about 1/3 of the US population uses chat every week\n\nKalshi (@Kalshi)\n\n6.1% of US households now pay for AI, with ChatGPT accounting for two-thirds of them\n\n— http://nitter.mizuki.st/Kalshi/status/2134619849187860925#m",
+    "url": "https://x.com/gdb/status/2134783114593587486",
+    "created_at": "2026-12-20T22:48:51+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZ-tkrZWQAAuqVI.jpg",
+      "https://pbs.twimg.com/media/HZ-toLlWwAAjhpU.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134789843771420990",
+    "source": "x",
+    "author_handle": "simonw",
+    "author_name": "Simon Willison",
+    "text": "I packaged Datasette Lite (my Datasette Python web app running in WebAssembly via Pyodide) as a <datasette-lite> web Component, making it trivial to drop into any web page with any data - here's a video demo datasette.io/videos/day-20-d…",
+    "url": "https://x.com/simonw/status/2134789843771420990",
+    "created_at": "2026-12-20T23:15:35+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134840286539080045",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "One of the more unusual incident reports from OpenAI.\n\nMicah Carroll (@MicahCarroll)\n\nOn December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\n\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\n\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\n\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\n\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nopenai.com/safety-alignment/…\n\nLink\n\nUnexpected goal drift during use of an internal model outside its approved safety case\n\nOn December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.\nopenai.com\n\n— http://nitter.mizuki.st/MicahCarroll/status/2134781958031086029#m",
+    "url": "https://x.com/emollick/status/2134840286539080045",
+    "created_at": "2026-12-21T02:36:02+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HaB5mJOWwAA83AO.png",
+      "https://pbs.twimg.com/card_img/2134043250096799744/PA9UC5zL?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134862377690743031",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "📈\n\nSimilarweb (@Similarweb)\n\nThe number of advertisers on ChatGPT grew 300x in just eight months.\n\nWhen we started tracking ads on ChatGPT at the end of March, we identified just 602 advertisers. By November 30, that number had surpassed 181,000.\n\nSeptember marked a turning point, with a record 54K new advertisers. And while percentage growth has since slowed, ChatGPT is still adding around 45K new advertisers a month.\n\nBy December 5, the total was already approaching 187K.\n\nRead more in our full blog: similarweb.com/blog/marketin…\n\n— http://nitter.mizuki.st/Similarweb/status/2134662151742599671#m",
+    "url": "https://x.com/gdb/status/2134862377690743031",
+    "created_at": "2026-12-21T04:03:49+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HZ_XXIQXAAAUo-k.png"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134876213780885931",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "prompt to product:\n\nSafinaz Elhadary (@Safinazelhadry)\n\nOne of my favorite features we recently released in @ChatGPT  is turning generated images into real products.\n\nI just turned my 2026 wrap-up into laptop stickers!\n\nVideo\n\n— http://nitter.mizuki.st/Safinazelhadry/status/2134845618312864067#m",
+    "url": "https://x.com/gdb/status/2134876213780885931",
+    "created_at": "2026-12-21T04:58:48+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134845010243735552/img/oiBLV763ADQnVizl.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]
