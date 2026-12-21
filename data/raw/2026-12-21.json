@@ -124,5 +124,88 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2134894722443596279",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Perplexity CLI and Mac App for Engineering explained well on this YT Video: piped.video/watch?v=bC8NpK4U8v0\n\nLink\n\nPerplexity 2.0 Just Dropped (New #1 Coding Agent)\n\nI moved my coding setup into Perplexity to see if it could replace ...\nyoutube.com",
+    "url": "https://x.com/AravSrinivas/status/2134894722443596279",
+    "created_at": "2026-12-21T06:12:20+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2134894367194443776/xbztNhb5?format=jpg&amp;name=800x320_1"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134914460645228552",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "skydive for cleaning up your desktop:\n\nReezy (@ReezyResells)\n\nI got skydive today. I turned it on, I told it to open a new desktop window and then I noticed my desktop had thousands of items on it (100% full and stacked deep)\n\nI asked it to clean up the desktop, and it was basically done before I finished saying the word desktop.\n\nIt took it maybe a quarter second\n\nAbout to dive in more but holy shit, if this is the future, I’m never touching a mouse again\n\n— http://nitter.mizuki.st/ReezyResells/status/2134853022912332217#m",
+    "url": "https://x.com/gdb/status/2134914460645228552",
+    "created_at": "2026-12-21T07:30:46+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2134914688219857226",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "skydive is so much fun\n\nbloom 𖧧 (@bloomjpg)\n\nStreamers are having a FIELD DAY with OpenAI's Skydive 🤯\n\nVideo\n\n— http://nitter.mizuki.st/bloomjpg/status/2134845110634332643#m",
+    "url": "https://x.com/gdb/status/2134914688219857226",
+    "created_at": "2026-12-21T07:31:41+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2134844050779844608/img/AZRe3h5L1sVOy3UG.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135002839198175533",
+    "source": "x",
+    "author_handle": "kevinweil",
+    "author_name": "Kevin Weil 🇺🇸",
+    "text": "A year ago at OpenAI we said \"2026 will be for AI and science what 2025 was for AI and software engineering.\"\n\nScience Magazine (@ScienceMagazine)\n\nScience’s 2026 Breakthrough of the Year is the transformation of mathematics by artificial intelligence.\n\nThis year, mathematicians working with AI companies released a slew of remarkable results, capped by a proof of the Riemann hypothesis, a puzzle regarding the distribution of prime numbers that stood unproven for 167 years.\n\nMathematicians now face the hard work of unpacking these proofs in terms that humans can understand—and hard questions about what these developments mean for the future of their field.\n\nLearn more about this year’s #BOTY and other big advances in science: scim.ag/4jNlpvG\n\nCREDITS: (ILLUSTRATION) ADRIÀ VOLTÀ; (ANIMATION) BELIRIUM\n\nVideo\n\n— http://nitter.mizuki.st/ScienceMagazine/status/2133639687965466953#m",
+    "url": "https://x.com/kevinweil/status/2135002839198175533",
+    "created_at": "2026-12-21T13:21:57+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133635915276800000/img/0BGOOGXIIxmyfI_m.jpg",
+      "https://pbs.twimg.com/media/HZw0F_MX0AAungm.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/536369378632032256/fleA5Ipm_400x400.jpeg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]

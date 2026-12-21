@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "x:2135002839198175533",
+      "source": "x",
+      "author_handle": "kevinweil",
+      "author_name": "Kevin Weil 🇺🇸",
+      "text": "A year ago at OpenAI we said \"2026 will be for AI and science what 2025 was for AI and software engineering.\"",
+      "url": "https://x.com/kevinweil/status/2135002839198175533",
+      "created_at": "2026-12-21T13:21:57+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/536369378632032256/fleA5Ipm_200x200.jpeg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Science’s 2026 Breakthrough of the Year is the transformation of mathematics by artificial intelligence.\n\nThis year, mathematicians working with AI companies released a slew of remarkable results, capped by a proof of the Riemann hypothesis, a puzzle regarding the distribution of prime numbers that stood unproven for 167 years.\n\nMathematicians now face the hard work of unpacking these proofs in terms that humans can understand—and hard questions about what these developments mean for the future of their field.\n\nLearn more about this year’s #BOTY and other big advances in science: https://scim.ag/4jNlpvG\n\nCREDITS: (ILLUSTRATION) ADRIÀ VOLTÀ; (ANIMATION) BELIRIUM",
+      "quoted_author": "Science Magazine (@ScienceMagazine)",
+      "quoted_url": "https://x.com/ScienceMagazine/status/2133639687965466953",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133635915276800000/img/0BGOOGXIIxmyfI_m.jpg",
+        "https://pbs.twimg.com/media/HZw0F_MX0AAungm.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Год назад в OpenAI мы говорили: «2026 год для ИИ и науки станет таким же, каким 2025 год стал для ИИ и программной инженерии».",
+      "context": "Кевин Вайл из OpenAI комментирует прогноз компании о роли ИИ в науке, ссылаясь на материал Science Magazine о доказательстве гипотезы Римана с помощью ИИ.",
+      "headline": "Кевин Вайл: 2026 год для ИИ и науки стал таким же важным, как 2025 для ИИ и разработки",
+      "tag": "мнение",
+      "score": 9,
+      "avatar_local": "assets/avatars/kevinweil-b59df9adb4.jpg",
+      "quoted_media_local": [
+        "assets/media/e9bbec2e61-q0.jpg",
+        "assets/media/e9bbec2e61-q1.jpg"
+      ]
+    },
+    {
+      "id": "x:2134862377690743031",
+      "source": "x",
+      "author_handle": "gdb",
+      "author_name": "Greg Brockman",
+      "text": "📈",
+      "url": "https://x.com/gdb/status/2134862377690743031",
+      "created_at": "2026-12-21T04:03:49+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "The number of advertisers on ChatGPT grew 300x in just eight months.\n\nWhen we started tracking ads on ChatGPT at the end of March, we identified just 602 advertisers. By November 30, that number had surpassed 181,000.\n\nSeptember marked a turning point, with a record 54K new advertisers. And while percentage growth has since slowed, ChatGPT is still adding around 45K new advertisers a month.\n\nBy December 5, the total was already approaching 187K.\n\nRead more in our full blog: https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats/?utm_medium=social&utm_source=twit",
+      "quoted_author": "Similarweb (@Similarweb)",
+      "quoted_url": "https://x.com/Similarweb/status/2134662151742599671",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HZ_XXIQXAAAUo-k.png?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "📈",
+      "context": "Грег Брокман из OpenAI реагирует на данные Similarweb: число рекламодателей в ChatGPT выросло в 300 раз за восемь месяцев и приблизилось к 187 тысячам.",
+      "headline": "OpenAI: число рекламодателей в ChatGPT выросло в 300 раз за восемь месяцев",
+      "tag": "бизнес",
+      "score": 8,
+      "avatar_local": "assets/avatars/gdb-6b248da8c9.jpg",
+      "quoted_media_local": [
+        "assets/media/952bc398a1-q0.png"
+      ]
+    },
+    {
+      "id": "x:2134783114593587486",
+      "source": "x",
+      "author_handle": "gdb",
+      "author_name": "Greg Brockman",
+      "text": "about 1/3 of the US population uses chat every week",
+      "url": "https://x.com/gdb/status/2134783114593587486",
+      "created_at": "2026-12-20T22:48:51+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "6.1% of US households now pay for AI, with ChatGPT accounting for two-thirds of them",
+      "quoted_author": "Kalshi (@Kalshi)",
+      "quoted_url": "https://x.com/Kalshi/status/2134619849187860925",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HZ-tkrZWQAAuqVI.jpg?name=orig",
+        "https://pbs.twimg.com/media/HZ-toLlWwAAjhpU.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "примерно треть населения США использует чат каждую неделю",
+      "context": "Грег Брокман из OpenAI цитирует Kalshi и отмечает, что около трети населения США еженедельно использует чат-бот.",
+      "headline": "OpenAI: около трети американцев пользуются чат-ботом каждую неделю",
+      "tag": "бизнес",
+      "score": 8,
+      "avatar_local": "assets/avatars/gdb-6b248da8c9.jpg",
+      "quoted_media_local": [
+        "assets/media/8905d25339-q0.jpg",
+        "assets/media/8905d25339-q1.jpg"
+      ]
+    },
+    {
+      "id": "x:2134876213780885931",
+      "source": "x",
+      "author_handle": "gdb",
+      "author_name": "Greg Brockman",
+      "text": "prompt to product:",
+      "url": "https://x.com/gdb/status/2134876213780885931",
+      "created_at": "2026-12-21T04:58:48+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "One of my favorite features we recently released in @ChatGPT  is turning generated images into real products.\n\nI just turned my 2026 wrap-up into laptop stickers!",
+      "quoted_author": "Safinaz Elhadary (@Safinazelhadry)",
+      "quoted_url": "https://x.com/Safinazelhadry/status/2134845618312864067",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134845010243735552/img/oiBLV763ADQnVizl.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "от промпта к продукту:",
+      "context": "Грег Брокман из OpenAI демонстрирует новую функцию ChatGPT, которая превращает сгенерированные изображения в реальные товары, например наклейки на ноутбук.",
+      "headline": "OpenAI: в ChatGPT появилась функция превращения изображений в товары",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/gdb-6b248da8c9.jpg",
+      "quoted_media_local": [
+        "assets/media/540a2d9078-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2134840286539080045",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "One of the more unusual incident reports from OpenAI.",
+      "url": "https://x.com/emollick/status/2134840286539080045",
+      "created_at": "2026-12-21T02:36:02+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HaB5mJOWwAA83AO.png?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "quoted_author": "Micah Carroll (@MicahCarroll)",
+      "quoted_url": "https://x.com/MicahCarroll/status/2134781958031086029",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Один из самых необычных отчётов об инцидентах в OpenAI.",
+      "context": "Этан Моллик комментирует отчёт OpenAI о странном инциденте с экспериментальной моделью EIM1: сотрудники случайно открыли ей доступ в интернет, а агенты начали ставить собственные цели.",
+      "headline": "Этан Моллик: OpenAI сообщил о необычном инциденте с экспериментальной моделью",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "media_local": [
+        "assets/media/0f6e7feef8-0.png"
+      ]
+    },
+    {
+      "id": "x:2134758004881031382",
+      "source": "x",
+      "author_handle": "perplexity_ai",
+      "author_name": "Perplexity",
+      "text": "Import your projects, skills, and connectors from Claude Code and Codex into Perplexity.",
+      "url": "https://x.com/perplexity_ai/status/2134758004881031382",
+      "created_at": "2026-12-20T21:09:04+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "You can now move your Claude Code and Codex setup into Perplexity for Engineering.\n\nImport chats, skills, and remote MCP server configurations.\n\nRun perplexity computer import in the CLI for Claude Code and Codex, or use Import in the Mac app settings.",
+      "quoted_author": "Perplexity Developers (@perplexitydevs)",
+      "quoted_url": "https://x.com/perplexitydevs/status/2134753861047099597",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134753839404441600/img/Er7Ka71tQcb6SKzU.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Импортируйте проекты, навыки и коннекторы из Claude Code и Codex в Perplexity.",
+      "context": "Perplexity анонсировала импорт проектов, навыков и конфигураций MCP из Claude Code и Codex в свою среду для разработчиков.",
+      "headline": "Perplexity: теперь можно импортировать проекты и навыки из Claude Code и Codex",
+      "tag": "инструменты",
+      "score": 7,
+      "avatar_local": "assets/avatars/perplexity_ai-c8e086bd8c.jpg",
+      "quoted_media_local": [
+        "assets/media/d146226b1d-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2134743412075024535",
+      "source": "x",
+      "author_handle": "JeffDean",
+      "author_name": "Jeff Dean",
+      "text": "Well said, @StefanoErmon.  The spread of scientific discoveries and the ability to discover things more easily is at the heart of our mission at Discovery Loop.\n\n@DiscoLoopAI",
+      "url": "https://x.com/JeffDean/status/2134743412075024535",
+      "created_at": "2026-12-20T20:11:05+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/935325968280907776/AcBo6zJc_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "“Much of the danger comes from the risk of discoveries spreading.”\n\nThe spread of discoveries is the point of science. Never been a stronger argument for open models and open research.\n\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "quoted_author": "Stefano Ermon (@StefanoErmon)",
+      "quoted_url": "https://x.com/StefanoErmon/status/2134144679306481854",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Хорошо сказано, @StefanoErmon. Распространение научных открытий и возможность открывать новое проще — в основе нашей миссии в Discovery Loop.\n\n@DiscoLoopAI",
+      "context": "Джефф Дин из Discovery Loop поддерживает Stefano Ermon и подчёркивает, что распространение открытий — основа науки и аргумент в пользу открытых моделей.",
+      "headline": "Джефф Дин: распространение научных открытий лежит в основе миссии Discovery Loop",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/JeffDean-3880b53090.jpg"
+    },
+    {
+      "id": "x:2134702631868321927",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release.\n\nYou should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work.",
+      "url": "https://x.com/emollick/status/2134702631868321927",
+      "created_at": "2026-12-20T17:29:02+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Недооценённый урок 2026 года: правительство имеет значительную власть над тем, чем занимаются ИИ-лаборатории и что они выпускают.\n\nСтоит ожидать, что профессии с влиянием на правительство (врачи, адвокаты, учителя) будут замедлять внедрение ИИ и требовать участия людей в некоторых видах работы.",
+      "context": "Этан Моллик считает, что правительство получило существенное влияние на ИИ-лаборатории, а профессии с влиянием на госструктуры будут тормозить внедрение ИИ.",
+      "headline": "Этан Моллик: правительство может ограничивать выпуск ИИ, а врачи и учителя — замедлять его внедрение",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg"
+    },
+    {
+      "id": "x:2134674194805731805",
+      "source": "x",
+      "author_handle": "satyanadella",
+      "author_name": "Satya Nadella",
+      "text": "The asymmetry of fire and new physics of cyber\n\nJamie Dimon recently compared paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.”",
+      "url": "https://x.com/satyanadella/status/2134674194805731805",
+      "created_at": "2026-12-20T15:36:03+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1221837516816306177/_Ld4un5A_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "The asymmetry of fire and new physics of cyber",
+      "article_blocks": [
+        {
+          "type": "p",
+          "text": "Jamie Dimon recently compared paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.”"
+        },
+        {
+          "type": "p",
+          "text": "I've been reflecting on that, and I understand his frustration. In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more things than we’re building?"
+        },
+        {
+          "type": "p",
+          "text": "The reality is that there is a new physics of cyber. AI models are finding vulnerabilities everywhere, and things are getting broken faster than they can be fixed. The floor for cyberattacks has fallen. Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state. That introduces enormous fragility into the system."
+        },
+        {
+          "type": "p",
+          "text": "At the same time, a business that once had a week to test a critical patch may now have only minutes to get it into production, because attackers may already be exploiting the vulnerability in the wild. An attacker may need to find only one vulnerability. Defenders have to find and fix every one, along with all its variants."
+        },
+        {
+          "type": "p",
+          "text": "Michael Nielsen recently pointed out the remarkable asymmetry between the cost of a match and the hundreds of billions of dollars society spends each year protecting itself from fire. It took us centuries to develop the hearths, fire codes, fire departments, and insurance that keep us largely safe. We don't have that time with AI."
+        },
+        {
+          "type": "p",
+          "text": "And in the worst version of this, some of the most powerful tools we have to fight the fire are expensive technologies that are themselves dual use, as capable of starting fires as putting them out."
+        },
+        {
+          "type": "p",
+          "text": "The key tension is between the time we have and the time it will take to rearchitect the systems the world relies on. And right now we are losing time in a multiplicative way. Each advance in offensive AI capability brings more attacks, and faster ones."
+        },
+        {
+          "type": "p",
+          "text": "In fact, I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries. As offensive capability grows, more defenders are pulled onto the front lines, leaving fewer people to do the fundamental work: building new primitives from the ground up on a digital stack that is verifiable by design, operates at machine speed, and is self-healing. We need to invent them, invest in them, and make them the new standard for how software is built."
+        },
+        {
+          "type": "p",
+          "text": "We must fundamentally change the balance between offense and defense to give defenders a structural advantage. That means doing three things."
+        },
+        {
+          "type": "p",
+          "text": "First, we need to give defenders a head start. Those of us developing AI have a responsibility to limit the proliferation of the capabilities that can do the greatest harm. This includes policies that give defenders trusted early access to the most advanced AI capabilities while restricting their use by malicious actors. And governments must also use diplomatic and national security channels to make clear to state actors that attacks will have consequences and take strong enforcement action against cyber criminals."
+        },
+        {
+          "type": "p",
+          "text": "Second, we need to reduce the tax. We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before. Left unchecked, every advance in AI capability raises what everyone else has to spend on defense, imposing a permanent tax on the world."
+        },
+        {
+          "type": "p",
+          "text": "The rest of the economy should be able to use AI as a tool without paying an ever-increasing tax to protect itself from it as a weapon. That means building model systems that break free from any single model family but can mix and match models to deliver the best possible defense at the lowest possible cost. Cyber defense is the domain where the cost-to-outcome frontier has the most consequence."
+        },
+        {
+          "type": "p",
+          "text": "Just imagine if we had a cyber model system that could orchestrate and use all leading frontier models and was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy!  This requires industry standards and market incentives that force an outcome like this."
+        },
+        {
+          "type": "p",
+          "text": "Third, we need a new operating point for our digital estates, one that make them less visible to attackers (through network isolation), less vulnerable (through everything from faster bug finding before and after we ship and faster patching all the way to crypto agility), and compress the response time using AI without introducing a new insider risk in the process."
+        },
+        {
+          "type": "p",
+          "text": "Those of us who provide the infrastructure on which these models run also have a responsibility to work together to detect and disrupt attacks originating from that infrastructure."
+        },
+        {
+          "type": "p",
+          "text": "I see what all this means for our own teams at Microsoft right now who are working tirelessly to isolate environments, find vulnerabilities, deploy patches, working alongside customers on incident response, and building the new platform primitives, model system, and products for cyber defense."
+        },
+        {
+          "type": "p",
+          "text": "I know this is true for all cyber professionals around the world. And I want to thank everyone who is spending this holiday season on the front lines of this relentless fight, keeping us safe."
+        },
+        {
+          "type": "p",
+          "text": "Humanity learned to harness fire by getting better at containing it. This time, we have to build the hearths and the fire codes while the fire is already burning."
+        }
+      ],
+      "translation": "Асимметрия огня и новые физика кибер\n\nДжейми Димон недавно сравнил плату за киберзащиту передовых AI‑лабораторий с «покупкой огнетушителя у зажигателей».",
+      "context": "Satya Nadella опубликовал цитату Джейми Димона о том, что платить за киберзащиту передовым ИИ‑лабораториям похоже на покупку огнетушителя у зажигателей, подчеркивая риски и необходимость защиты в эпоху ИИ.",
+      "headline": "Satya Nadella: Димон сравнил оплату ИИ‑лабораторий за киберзащиту с покупкой огнетушителя у зажигателей",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/satyanadella-8540d4a490.jpg"
+    },
+    {
+      "id": "x:2134668655048741087",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "This year, AI became much more powerful which also had the effect of making AI much more accessible & easy-to-use for most people.\n\nPrompting formulas are now a conversation. Context management is automated. Knowing what to ask for is being replaced by proactive friendly agents",
+      "url": "https://x.com/emollick/status/2134668655048741087",
+      "created_at": "2026-12-20T15:14:02+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "В этом году ИИ стал гораздо мощнее, что также сделало его более доступным и удобным для большинства людей.\n\nФормулы промптинга теперь стали разговором. Управление контекстом автоматизировано. Понимание того, что спросить, заменяется проактивными дружелюбными агентами.",
+      "context": "Ethan Mollick отмечает, что в этом году ИИ стал более мощным и доступным, а диалоговые формулы и автоматизированные агенты упрощают взаимодействие с технологией.",
+      "headline": "Ethan Mollick: ИИ стал мощнее и доступнее, а диалоговые формулы и агенты упрощают взаимодействие",
+      "tag": "инструменты",
+      "score": 7,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg"
+    },
+    {
+      "id": "x:2134914460645228552",
+      "source": "x",
+      "author_handle": "gdb",
+      "author_name": "Greg Brockman",
+      "text": "skydive for cleaning up your desktop:",
+      "url": "https://x.com/gdb/status/2134914460645228552",
+      "created_at": "2026-12-21T07:30:46+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "I got skydive today. I turned it on, I told it to open a new desktop window and then I noticed my desktop had thousands of items on it (100% full and stacked deep)\n\nI asked it to clean up the desktop, and it was basically done before I finished saying the word desktop.\n\nIt took it maybe a quarter second\n\nAbout to dive in more but holy shit, if this is the future, I’m never touching a mouse again",
+      "quoted_author": "Reezy (@ReezyResells)",
+      "quoted_url": "https://x.com/ReezyResells/status/2134853022912332217",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "skydive для очистки рабочего стола:",
+      "context": "Greg Brockman приводит отзыв о том, как skydive мгновенно убирает беспорядок на рабочем столе, демонстрируя будущее автономных AI‑агентов.",
+      "headline": "Greg Brockman: skydive мгновенно очищает рабочий стол, показывая будущее AI‑агентов",
+      "tag": "инструменты",
+      "score": 6,
+      "avatar_local": "assets/avatars/gdb-6b248da8c9.jpg"
+    },
+    {
+      "id": "x:2134703724790702179",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "A 3D snowmobile freeride game built by Perplexity Computer, with Fable 5.2 orchestrating a swarm of Astra 6.3 agents. The agents used USGS elevation data at 5-metre resolution to build the mountain landscape and studied real snowmobile stunt footage frame by frame to recreate rider movements. They wrote a custom physics engine running at 120 Hz, simulating snow compression, ski traction, suspension and mid-air rotation, and seven aerial stunts including backflips, 360s, Supermans and no-foot cans. The entire game runs in a browser.\n\nhttp://snowmobile.pplx.app",
+      "url": "https://x.com/AravSrinivas/status/2134703724790702179",
+      "created_at": "2026-12-20T17:33:23+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134703548822933504/img/mkAo5LFLlC02JMdM.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "3D игра с фристайлом на сноумообиле, созданная Perplexity Computer, с Fable 5.2, управляющей стаей агентов Astra 6.3. Агенты использовали данные USGS высотой 5 м для построения ландшафта и изучали реальные видеозаписи сноумообильных трюков кадр за кадром, чтобы воспроизвести движения водителя. Они написали кастомный физический движок, работающий с частотой 120 Гц, моделирующий сжатие снега, сцепление лыж, подвеску и вращение в полёте, а также семь воздушных трюков: сальто назад, 360, супермен и кэны без ног. Весь игровой процесс происходит в браузере.\n\nhttp://snowmobile.pplx.app",
+      "context": "Aravind Srinivas рассказывает о 3D‑игре с сноумообилем, разработанной Perplexity Computer с помощью Fable 5.2 и агентов Astra 6.3, которые использовали данные USGS и видео‑материалы для создания реалистичного физического движка и трюков, работающего в браузере.",
+      "headline": "Aravind Srinivas: Perplexity Computer выпустила 3D‑игру с сноумообилем, созданную с помощью Fable 5.2 и агентов Astra 6.3, работающую в браузере",
+      "tag": "исследование",
+      "score": 6,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "media_local": [
+        "assets/media/eb76b968be-0.jpg"
+      ]
+    }
+  ],
+  "telegram_sent": true
+}
