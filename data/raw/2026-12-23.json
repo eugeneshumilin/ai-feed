@@ -145,5 +145,176 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2135517108444488034",
+    "source": "x",
+    "author_handle": "gdb",
+    "author_name": "Greg Brockman",
+    "text": "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:\n\nOpenAI (@OpenAI)\n\nChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nopenai.com/index/chatgpt-fin…\n\nVideo\n\n— http://nitter.mizuki.st/OpenAI/status/2135466129850249397#m",
+    "url": "https://x.com/gdb/status/2135517108444488034",
+    "created_at": "2026-12-22T23:25:29+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2135466045414731776/img/iKkuAukdqBciQkEv.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135520111679480126",
+    "source": "x",
+    "author_handle": "OfficialLoganK",
+    "author_name": "Logan Kilpatrick",
+    "text": "A conversation with @ralucaadapopa and @four on Gemini Titanium, our Fairwind Cyber program, how to navigate the fast changing cyber landscape as a startup or large company, and more. So much happening in Cybersecurity right now, this was a fascinating conversation!\n\nVideo",
+    "url": "https://x.com/OfficialLoganK/status/2135520111679480126",
+    "created_at": "2026-12-22T23:37:25+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2135519600989396992/img/Lb6_I9XeLWJ8gV_p.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135558772370059530",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "I asked Opus 5.6 for a new translation of Cavafy's 1904 poem \"Waiting for the Barbarians\" (the best poem about ASI yet obviously not written about ASI) in a video.\n\nIt developed a stunning Byzantine mosaic animation, though still has the AI weakness of showing what it is telling.\n\nVideo",
+    "url": "https://x.com/emollick/status/2135558772370059530",
+    "created_at": "2026-12-23T02:11:02+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2135557746715942912/img/xKwdHEoDCeuYv-kD.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135579452675674192",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "What you can create with Perplexity using agent swarms that can rent cloud GPUs is Unreal. This combines the best of Opus 5.6 and Astra 6.3 inside Perplexity Computer connected to cloud GPUs.\n\nVideo\n\nPerplexity (@perplexity_ai)\n\nBuild playable prototypes, generate 3D assets, train AI opponents, and run automated playtests.\n\nEverything runs in a private GPU environment that persists across threads, billed directly to your credits.\n\nperplexity.ai/explore/gamede…\n\nVideo\n\n— http://nitter.mizuki.st/perplexity_ai/status/2135463471844393357#m",
+    "url": "https://x.com/AravSrinivas/status/2135579452675674192",
+    "created_at": "2026-12-23T03:33:13+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2135579204322467840/img/ayAe3oPJ7KHNCpKD.jpg",
+      "https://pbs.twimg.com/amplify_video_thumb/2135463386662281216/img/tMnAC-7wfvonEbUX.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135579522304991563",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "The METR report on AI safety at Anthropic has a central tension.\n\nOn one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
+    "url": "https://x.com/emollick/status/2135579522304991563",
+    "created_at": "2026-12-23T03:33:29+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HaMZl2WXgAASsLT.png",
+      "https://pbs.twimg.com/media/HaMZqAGXYAAmFhq.png"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135582415393566933",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx",
+    "text": "uh oh, neuralese is much much stronger than chain of thought.\n\nto be expected but the alignment guys are not going to like what happens next\n\nChubby♨️ (@kimmonismus)\n\nOpenAI’s GPT-Ada may be the strongest example of looped transformers yet, according to The Information.\n\nLooped transformers reuse the same layers multiple times, allowing AI to think harder without generating more tokens.\n\nAda using looped transformers wasn't officially announced but everything points to it.\n\n— http://nitter.mizuki.st/kimmonismus/status/2135419227972472993#m",
+    "url": "https://x.com/swyx/status/2135582415393566933",
+    "created_at": "2026-12-23T03:44:59+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HaMc1bLaoAAgyWn.jpg",
+      "https://pbs.twimg.com/media/HaKIdnSWIAASWRO.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135605483331576111",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "There exists a type of scientific diagram called a \"horrendogram\" whose point is not to clarify something, but to show how complex and messy reality is, and why that makes things hard to understand.\n\nThis is quite the horrendogram\n\nMETR (@METR_Evals)\n\nAgent ensemble activity was very hard to understand even with AI assistance.\n\nOur monitors worked so poorly in this setting that much of the misbehavior we report instead came from our own use.\n\nWe think there's significantly worse behavior than what we characterized.\n\n— http://nitter.mizuki.st/METR_Evals/status/2135502843125833742#m",
+    "url": "https://x.com/emollick/status/2135605483331576111",
+    "created_at": "2026-12-23T05:16:39+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HaLUhJAbcAAefTa.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135614215377375633",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Fortunately, the Inference Engine will never engage in scheming or hiding its chain-of-thought.\n\nEthan Mollick (@emollick)\n\nI had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious.\n\nI have many things to share. In this post alone: novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass & gears. open.substack.com/pub/oneuse…\n\nVideo\n\n— http://nitter.mizuki.st/emollick/status/2135097816351699390#m",
+    "url": "https://x.com/emollick/status/2135614215377375633",
+    "created_at": "2026-12-23T05:51:21+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2135090150996586496/img/hu7-FNiLgcG1mudc.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]
