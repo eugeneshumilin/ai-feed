@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "x:2135455971493441626",
+      "source": "x",
+      "author_handle": "OpenAI",
+      "author_name": "OpenAI",
+      "text": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update",
+      "url": "https://x.com/OpenAI/status/2135455971493441626",
+      "created_at": "2026-12-22T19:22:33+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Теперь каждая исследовательская работа в OpenAI, связанная с инференсом, должна быть покрыта утверждённым safety case — обоснованным доказательствами аргументом о том, как мы контролируем риски для новых рабочих нагрузок и возможностей. Это обновление описывает, как эволюционировал наш процесс, вместе с отредактированным safety case из нашего последнего пограничного RL-обучения. Мы делимся этим, чтобы пригласить к обсуждению и способствовать итеративному процессу разработки общих лучших практик и технических мер защиты.",
+      "context": "OpenAI сделала обязательными safety cases для всех исследовательских задач с инференсом и опубликовала пример из последнего пограничного RL-обучения.",
+      "headline": "OpenAI ввела обязательные safety cases для исследовательских задач с инференсом",
+      "tag": "исследование",
+      "score": 8,
+      "avatar_local": "assets/avatars/OpenAI-c2916dbac8.jpg"
+    },
+    {
+      "id": "x:2135411818650534072",
+      "source": "x",
+      "author_handle": "MistralAI",
+      "author_name": "Mistral",
+      "text": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it. We believe this is highly unscientific and dangerous.\n\n🧪 Introducing Mistral Discovery, our new research team with one goal: build the AI that accelerates science, in the open, for researchers everywhere. The ambition of Bell Labs, the openness of CERN, for the AI era 🧵",
+      "url": "https://x.com/MistralAI/status/2135411818650534072",
+      "created_at": "2026-12-22T16:27:06+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135409758592974848/img/dvAPKN22yri87-DE.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2135687915556466688/EASMtSUv_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Несколько ИИ-компаний решают, какие ученые получают доступ к пограничному ИИ и что им разрешено спрашивать. Мы считаем это крайне ненаучным и опасным. 🧪 Представляем Mistral Discovery — нашу новую исследовательскую команду с одной целью: создавать ИИ, ускоряющий науку, открыто, для исследователей по всему миру. Амбиции Bell Labs, открытость CERN — для эпохи ИИ 🧵",
+      "context": "Mistral анонсировала создание исследовательской команды Mistral Discovery, цель которой — открыто развивать ИИ для ускорения научных открытий.",
+      "headline": "Mistral запустила исследовательскую команду Mistral Discovery для открытого ИИ в науке",
+      "tag": "бизнес",
+      "score": 8,
+      "avatar_local": "assets/avatars/MistralAI-45dc2418ca.jpg",
+      "media_local": [
+        "assets/media/99fb3019a8-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2135646884492714155",
+      "source": "x",
+      "author_handle": "MistralAI",
+      "author_name": "Mistral",
+      "text": "Dear Santa,\n\nNever mind.\n\nThe Max plan is here: https://mistral.ai/pricing/",
+      "url": "https://x.com/MistralAI/status/2135646884492714155",
+      "created_at": "2026-12-23T08:01:10+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2135687915556466688/EASMtSUv_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "We just launched the Max plan for Mistral Vibe.\n5x usage of Pro - enjoy!\nhttps://mistral.ai/pricing/",
+      "quoted_author": "Isidor Nikolic (@IsidorN)",
+      "quoted_url": "https://x.com/IsidorN/status/2135415419301474526",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HaKE0NIWgAAgOcj.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Дорогой Санта, неважно. Тариф Max уже здесь: https://mistral.ai/pricing/",
+      "context": "Mistral представила тариф Max для Mistral Vibe с пятикратным увеличением лимитов по сравнению с Pro.",
+      "headline": "Mistral запустила тариф Max для Vibe с пятикратными лимитами Pro",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/MistralAI-45dc2418ca.jpg",
+      "quoted_media_local": [
+        "assets/media/5839f3a7e7-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2135495906405532006",
+      "source": "x",
+      "author_handle": "OpenAI",
+      "author_name": "OpenAI",
+      "text": "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://openai.com/index/next-generation-game-development/",
+      "url": "https://x.com/OpenAI/status/2135495906405532006",
+      "created_at": "2026-12-22T22:01:14+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135495825954590720/img/frd4OACiDQ9Ka_JL.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "GPT-Ada мирового класса в разработке игр. Всего за две недели мы создали две игры с GPT-Ada — первой моделью в программе OpenAI Voyager. Более быстрое прототипирование позволяет разработчикам иметь больше времени для параллельного исследования творческих идей.",
+      "context": "OpenAI продемонстрировала возможности новой модели GPT-Ada из программы Voyager, создав две игры за две недели.",
+      "headline": "OpenAI показала GPT-Ada из программы Voyager: две игры за две недели",
+      "tag": "исследование",
+      "score": 7,
+      "avatar_local": "assets/avatars/OpenAI-c2916dbac8.jpg",
+      "media_local": [
+        "assets/media/de1ab6188f-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2135466129850249397",
+      "source": "x",
+      "author_handle": "OpenAI",
+      "author_name": "OpenAI",
+      "text": "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nhttps://openai.com/index/chatgpt-financial-services-updates/",
+      "url": "https://x.com/OpenAI/status/2135466129850249397",
+      "created_at": "2026-12-22T20:02:55+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135466045414731776/img/iKkuAukdqBciQkEv.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "ChatGPT для финансовых сервисов получил крупное обновление: усиленное финансовое рассуждение GPT-6.3 Astra объединено с новыми инструментами для инвестиционного исследования и анализа. Благодаря Company Screeners, более точному финансовому поиску и более богатым встроенным данным, финансовые профессионалы могут оценивать больше инвестиционных возможностей глубже. Мы тесно сотрудничали с финансовыми экспертами, чтобы внести их инсайты в обучение моделей, оценку производительности и создание надежных инструментов для сложной финансовой работы.",
+      "context": "OpenAI обновила ChatGPT для финансового сектора, добавив модель GPT-6.3 Astra и специализированные инструменты анализа.",
+      "headline": "OpenAI обновила ChatGPT для финансов: новая модель GPT-6.3 Astra и инструменты анализа",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/OpenAI-c2916dbac8.jpg",
+      "media_local": [
+        "assets/media/388138064b-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2135463296618938651",
+      "source": "x",
+      "author_handle": "perplexity_ai",
+      "author_name": "Perplexity",
+      "text": "You can now add on-demand GPUs inside Perplexity Computer.\n\nTrain custom models on your own data, render high-resolution 3D scenes, or prototype video games directly from a thread.\n\nOpen the + menu, select Add a GPU, and set a spend cap to get started.",
+      "url": "https://x.com/perplexity_ai/status/2135463296618938651",
+      "created_at": "2026-12-22T19:51:39+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135463263945248768/img/Mi73vW5T2Opm6Zjl.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Теперь можно добавлять GPU по запросу внутри Perplexity Computer. Обучайте кастомные модели на своих данных, рендерите высокорешающие 3D-сцены или прототипируйте видеоигры прямо из треда. Откройте меню +, выберите Add a GPU, установите лимит расходов и начните.",
+      "context": "Perplexity добавила возможность подключать GPU по требованию в своей среде Perplexity Computer для обучения моделей, рендеринга и геймдева.",
+      "headline": "Perplexity добавила подключение GPU по запросу в Perplexity Computer",
+      "tag": "инструменты",
+      "score": 7,
+      "avatar_local": "assets/avatars/perplexity_ai-c8e086bd8c.jpg",
+      "media_local": [
+        "assets/media/00a018ca85-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2135442804109418978",
+      "source": "x",
+      "author_handle": "gdb",
+      "author_name": "Greg Brockman",
+      "text": "gpt-6.2 cyber is very strong:",
+      "url": "https://x.com/gdb/status/2135442804109418978",
+      "created_at": "2026-12-22T18:30:13+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%.\n\nThanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵",
+      "quoted_author": "SemiAnalysis (@SemiAnalysis_)",
+      "quoted_url": "https://x.com/SemiAnalysis_/status/2135425325416726596",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HaKOBGnWUAAQfwt.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "gpt-6.2 cyber очень силен:",
+      "context": "Грег Брокман (президент OpenAI) отмечает высокую производительность GPT-6.2 в кибербезопасности по данным SemiAnalysis: 64,8% на тесте GDPx Cybersecurity.",
+      "headline": "Грег Брокман: GPT-6.2 Cyber установил рекорд 64,8% на тесте GDPx Cybersecurity",
+      "tag": "исследование",
+      "score": 7,
+      "avatar_local": "assets/avatars/gdb-6b248da8c9.jpg",
+      "quoted_media_local": [
+        "assets/media/fbff2a0240-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2135379373309960493",
+      "source": "x",
+      "author_handle": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "text": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://goo.gle/3XUtmGP",
+      "url": "https://x.com/GoogleDeepMind/status/2135379373309960493",
+      "created_at": "2026-12-22T14:18:10+00:00",
+      "media": [
+        "https://pbs.twimg.com/tweet_video_thumb/HaJkBqrXsAA78WG.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Мы публикуем раннюю оценку нашего агента безопасности: встроенной защиты, помогающей автономному ИИ работать независимо, сохраняя безопасность в центре. Работая рядом с существующими гарантиями, он сочетает правило-ориентированный код и селективное ИИ-рассуждение для проверки действий перед выполнением — и всё это без замедления рутинной работы.",
+      "context": "Google DeepMind представила агента безопасности для надзора за автономными ИИ-системами, комбинирующий правила и ИИ-рассуждение.",
+      "headline": "Google DeepMind представила агента безопасности для автономного ИИ",
+      "tag": "исследование",
+      "score": 7,
+      "avatar_local": "assets/avatars/GoogleDeepMind-906962f4ca.jpg",
+      "media_local": [
+        "assets/media/86365d96c6-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2135488417626829005",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "We have a Model Training Teammate now in Perplexity.",
+      "url": "https://x.com/AravSrinivas/status/2135488417626829005",
+      "created_at": "2026-12-22T21:31:28+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Fine-tune open language models or train predictive decision models for tasks like forecasting, fraud, churn, and ranking.\n\nComputer runs training on GPU, saves checkpoints across threads, and tracks spend under your credit cap.\n\nhttps://perplexity.ai/explore/training",
+      "quoted_author": "Perplexity (@perplexity_ai)",
+      "quoted_url": "https://x.com/perplexity_ai/status/2135463373613719570",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135463309679935488/img/CfkTKqKr4xZxdfir.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "У нас в Perplexity появился Model Training Teammate.",
+      "context": "Аравинд Шринивас, CEO Perplexity, анонсирует новую функцию платформы — возможность дообучать открытые языковые модели и обучать предиктивные модели для задач вроде прогнозирования, обнаружения мошенничества, оттока и ранжирования прямо в интерфейсе Perplexity.",
+      "headline": "Perplexity запустила инструмент для дообучения моделей и обучения предиктивных моделей",
+      "tag": "релиз",
+      "score": 6,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "quoted_media_local": [
+        "assets/media/f401381517-q0.jpg"
+      ]
+    }
+  ],
+  "telegram_sent": true
+}

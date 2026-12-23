@@ -2,8 +2,8 @@
   "mistralai": {
     "handle": "MistralAI",
     "name": "Mistral",
-    "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_400x400.jpg",
-    "avatar_local": "assets/avatars/MistralAI-300b0c0402.jpg"
+    "avatar": "https://pbs.twimg.com/profile_images/2135687915556466688/EASMtSUv_400x400.jpg",
+    "avatar_local": "assets/avatars/MistralAI-ef410f35a2.jpg"
   },
   "huggingface": {
     "handle": "huggingface",
