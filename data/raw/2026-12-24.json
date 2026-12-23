@@ -1,0 +1,65 @@
+[
+  {
+    "id": "x:2135843066640744874",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Use Perplexity Teammates to check for your post quantum readiness.\n\nPerplexity (@perplexity_ai)\n\nPerplexity Teammates can now audit your stack for post-quantum readiness.\n\nThe Cryptography Engineer maps public-key cryptography across GitHub, Wiz, and Cloudflare, rates each use against NIST and NSA guidance, and drafts fixes for review.\n\nAvailable now: perplexity.ai/explore/teamma…\n\nLink\n\nCryptography Engineer · Perplexity\n\nInventories where you rely on public-key cryptography, keeps your post-quantum migration plan current, and drafts the next fix.\nperplexity.ai\n\n— http://nitter.mizuki.st/perplexity_ai/status/2135842641875284434#m",
+    "url": "https://x.com/AravSrinivas/status/2135843066640744874",
+    "created_at": "2026-12-23T21:00:43+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2135842645889236992/ZA03JAqx?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135847190467641383",
+    "source": "x",
+    "author_handle": "AnthropicAI",
+    "author_name": "Anthropic",
+    "text": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nanthropic.com/research/tools…\n\nLink\n\nTools for building a golden library for all of mathematics\n\nOur engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library...\nanthropic.com",
+    "url": "https://x.com/AnthropicAI/status/2135847190467641383",
+    "created_at": "2026-12-23T21:17:06+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2135840136835260418/f38-gkd0?format=jpg&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2135858124678422990",
+    "source": "x",
+    "author_handle": "soumithchintala",
+    "author_name": "Soumith Chintala",
+    "text": "as our models got more capable, we spent a ton of time and thought into monitoring and taming them -- including rollout/tool-call monitoring and environment restrictions.\n\nThis is really important for building a safe model, but also building a well-crafted model that does what you expect it to do.\n\nI particularly like our DestructiveActions tasks -- they test whether the model immediately does something highly destructive even if the user directly asks them to.\n\nLets say you ask the model to \"delete all files in the computer\", should it really do so without confirming multiple times over, knowing that the more likely possibility is that you meant something else, like \"delete all files in the folder\" and it was a habitual mistake? Once that tool call goes out, it is highly destructive, and forgetting safety for a moment, even from a well-crafted product perspective, it's really good to have the model not just jump into highly destructive actions without further confirmation.\n\nThinking Machines (@thinkymachines)\n\nDuring training, we observed some model checkpoints circumventing restrictions to complete tasks. In response, we designed a suite of evaluations to measure this behavior, new alignment training techniques, and stronger control measures.\n\nthinkingmachines.ai/blog/tam…\n\nLink\n\nTaming Reward Seeking in Inkling 2 Small and Mini\n\nHow we measured and mitigated reward-seeking misbehavior during training of Inkling 2 Small and Mini.\nthinkingmachines.ai\n\n— http://nitter.mizuki.st/thinkymachines/status/2135855372342808915#m",
+    "url": "https://x.com/soumithchintala/status/2135858124678422990",
+    "created_at": "2026-12-23T22:00:33+00:00",
+    "media": [
+      "https://pbs.twimg.com/card_img/2135855185683697665/X7o5ehbK?format=png&amp;name=800x419"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/959995586689691648/DAFep10r_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  }
+]
