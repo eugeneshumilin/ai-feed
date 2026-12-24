@@ -1,0 +1,42 @@
+[
+  {
+    "id": "x:2136213844511060276",
+    "source": "x",
+    "author_handle": "OfficialLoganK",
+    "author_name": "Logan Kilpatrick",
+    "text": "since mid feb of 2026, people all over the world have built more than 50,000,000 apps directly in @GoogleAIStudio Build!! wild, and this is just the start...",
+    "url": "https://x.com/OfficialLoganK/status/2136213844511060276",
+    "created_at": "2026-12-24T21:34:04+00:00",
+    "media": [],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2136223729151565939",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "AI gives very good medical advice until you badger it enough in conversation & then it starts to say what you want to hear.\n\nYes, this uses older models but does a nice job of showing the trend holds across multiple model generations, so I would not expect it to be solved yet.\n\nEric Topol (@EricTopol)\n\nOur @ScienceMagazine paper is out today\n\n—The pushback problem with patient-AI chatbots use\n\n—The 1st response is 96% accurate, but safety of the advice rapidly decays over subsequent conversation turns to <20%.\n\n—Patients seeking health advice need to be made aware of this issue\n\n—Assessed in 13 AI models\n\n—Aakash Reddy, med student @WeillCornell initiated, senior author @pranavrajpurkar\n\nscience.org/doi/10.1126/scie…\n\n— http://nitter.mizuki.st/EricTopol/status/2136176765773234265#m",
+    "url": "https://x.com/emollick/status/2136223729151565939",
+    "created_at": "2026-12-24T22:13:20+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HaUs2zcbsAAAFkE.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  }
+]
