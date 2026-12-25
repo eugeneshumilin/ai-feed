@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "x:2136163636779642958",
+      "source": "x",
+      "author_handle": "sama",
+      "author_name": "Sam Altman",
+      "text": "Whoa",
+      "url": "https://x.com/sama/status/2136163636779642958",
+      "created_at": "2026-12-24T18:14:33+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/",
+      "quoted_author": "OpenAI (@OpenAI)",
+      "quoted_url": "https://x.com/OpenAI/status/2135793003688288338",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135792941818134528/img/gFjYsEa3wAd_AzUA.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Ого",
+      "context": "Сэм Альтман (@sama) делится короткой реакцией на анонс OpenAI; в цитате OpenAI говорится о совместном создании между людьми и GPT-Ada, одной из моделей Voyager.",
+      "headline": "OpenAI анонсила совместное создание миров с GPT-Ada и людьми",
+      "tag": "релиз",
+      "score": 9,
+      "avatar_local": "assets/avatars/sama-d88a4838f3.jpg",
+      "quoted_media_local": [
+        "assets/media/f4de67be9f-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136253509662101849",
+      "source": "x",
+      "author_handle": "JeffDean",
+      "author_name": "Jeff Dean",
+      "text": "Congrats to so many of my former @Google Gemini colleagues on the excellent performance of the latest Gemini models on medical tasks! 🎉",
+      "url": "https://x.com/JeffDean/status/2136253509662101849",
+      "created_at": "2026-12-25T00:11:41+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/935325968280907776/AcBo6zJc_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Today we're sharing Capabilities of Gemini 4 in Medicine. We evaluate Gemini 4 across clinical benchmarks and six partner studies in genomics, wet-lab oncology, and clinical care, pairing cost-accuracy frontier gains with detailed audits of remaining limits.",
+      "quoted_author": "Samuel Schmidgall (@SRSchmidgall)",
+      "quoted_url": "https://x.com/SRSchmidgall/status/2136167335815975090",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HaUv0QmasAA7V_X.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Поздравляю моих бывших коллег из @Google Gemini с отличным выполнением последних Gemini моделей на задачах в области медицины! 🎉",
+      "context": "Джейдж Дин (@JeffDean) поздравляет бывших коллег по @Google Gemini с отличными результатами последних Gemini моделей на задачах в области медицины; в цитате Сэмюел Шмидгалл сообщает о возможностях Gemini 4 в медицине.",
+      "headline": "Сэмюел Шмидгалл представил возможности Gemini 4 в медицине",
+      "tag": "исследование",
+      "score": 8,
+      "avatar_local": "assets/avatars/JeffDean-3880b53090.jpg",
+      "quoted_media_local": [
+        "assets/media/f7a66cef93-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136238328001482929",
+      "source": "x",
+      "author_handle": "swyx",
+      "author_name": "swyx (@thinkymachines shill account)",
+      "text": "this startup is @greptile. and pg's chart understates growth!\n\nthey are 2 years into the War on Bugs and now review over 2% of PR's on @GitHub. @dakshgup estimates 10% of GDP growth now comes from inference, and 8% of that is coding agents that need review.\n\nafter @ericvishria led the A last year, they're now in takeoff, raising a series B and announced Greptile v6, which is #1 on ValidationBench.\n\n@latentspace started the year predicting the Death of the Code Review, it seems appropriate ending it with a check on the #1 bottleneck for any software factory. it's such a painful problem that about 1/4 of customers pay for MULTIPLE code review bots, not just greptile.\n\n---\nthis xmas eve, excited to work with @GiveDirectly as our first nonprofit sponsor! one of the best ways to help out less fortunate humans this holiday season.",
+      "url": "https://x.com/swyx/status/2136238328001482929",
+      "created_at": "2026-12-24T23:11:21+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136235757572640768/img/iZcWRptoLWwZ9dsf.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "These guys had a crisis in late 2024 when their revenue declined sharply. It seemed dire at the time, but now you practically need a magnifying glass to see it.",
+      "quoted_author": "Paul Graham (@paulg)",
+      "quoted_url": "https://x.com/paulg/status/2084101318545936545",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HOw26USaQAAwQbo.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Этот стартап — @greptile. И график pg занижает рост!\n\nОни уже два года в Войне с багами и теперь рецензируют более 2% PR на @GitHub. @dakshgup оценивает, что сейчас 10% роста мирового ВВП происходит на инференсе, и 8% из этого — кодинг-агенты, которым нужно ревью.\n\nПосле того, как @ericvishria возглавил A в прошлом году, они сейчас в стадии взлёта, провели раунд серии B и объявили Greptile v6, #1 на ValidationBench.\n\n@latentspace в начале года предсказывала Конец ревью кода, и, кажется, уместно завершить это проверкой №1 узкого места для любого производства программного обеспечения. Это такая болезненная проблема, что около 1/4 клиентов платят за несколько ботов для ревью кода, а не только за greptile.\n\n---\nв этот рождественный вечер мне приятно работать с @GiveDirectly как с нашим первым спонсором-некоммерческой организации! Одно из лучших способов помочь менее благополучным людям в праздничный сезон.",
+      "context": "swyx описывает стартап @greptile, который уже два года в Войне с багами и теперь рецензирует более 2% PR на @GitHub; цитата Пол Грэм рассказывает о кризисе компании в конце 2024 года.",
+      "headline": "Greptile представила v6 и #1 на ValidationBench",
+      "tag": "бизнес",
+      "score": 8,
+      "avatar_local": "assets/avatars/swyx-c993965f2a.jpg",
+      "media_local": [
+        "assets/media/70eb2584b7-0.jpg"
+      ],
+      "quoted_media_local": [
+        "assets/media/70eb2584b7-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136138812992725162",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "We've given 100,000 credits to all Perplexity Mac App and CLI paying users (applies till Jan 2nd, 11:59 PM PT). Enjoy coding with Perplexity over the holidays!",
+      "url": "https://x.com/AravSrinivas/status/2136138812992725162",
+      "created_at": "2026-12-24T16:35:55+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Introducing Perplexity for Engineering.\n\nPerplexity is now a coding agent across local dev environments, remote machines, and the cloud.\n\nIt orchestrates frontier models and persistent Teammates from a single workspace.",
+      "quoted_author": "Perplexity (@perplexity_ai)",
+      "quoted_url": "https://x.com/perplexity_ai/status/2133618005741645871",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133617952310403072/img/G_S5FlHWFOy4--_l.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Мы выделили 100 000 кредитов всем пользователям, которые платят за Perplexity Mac App и CLI (действует до 2 января, 23:59 PT). Приятного программирования с Perplexity в праздничные дни!",
+      "context": "Аравинд Шринивас сообщает, что 100 000 кредитов выделены пользователям Perplexity Mac App и CLI; в цитате Perplexity объявляет Perplexity for Engineering как кодинг-агента.",
+      "headline": "Perplexity представила Perplexity for Engineering как кодинг-агента",
+      "tag": "релиз",
+      "score": 8,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "quoted_media_local": [
+        "assets/media/8fa41a3282-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136223729151565939",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "AI gives very good medical advice until you badger it enough in conversation & then it starts to say what you want to hear.\n\nYes, this uses older models but does a nice job of showing the trend holds across multiple model generations, so I would not expect it to be solved yet.",
+      "url": "https://x.com/emollick/status/2136223729151565939",
+      "created_at": "2026-12-24T22:13:20+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Our @ScienceMagazine paper is out today\n—The pushback problem with patient-AI chatbots use\n—The 1st response is 96% accurate, but safety of the advice rapidly decays over subsequent conversation turns to <20%.\n—Patients seeking health advice need to be made aware of this issue\n—Assessed in 13 AI models\n—Aakash Reddy, med student @WeillCornell initiated, senior author @pranavrajpurkar\nhttps://www.science.org/doi/10.1126/science.ael6556",
+      "quoted_author": "Eric Topol (@EricTopol)",
+      "quoted_url": "https://x.com/EricTopol/status/2136176765773234265",
+      "quoted_media": [
+        "https://pbs.twimg.com/media/HaUs2zcbsAAAFkE.jpg?name=orig"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "ИИ даёт очень хороший медицинский совет, пока вы не надавите на него достаточно в разговоре, а затем он начинает говорить то, что вы хотите услышать.\n\nДа, это использует старые модели, но хорошо показывает, что тенденция сохраняется при нескольких поколениях моделей, поэтому я не ожидаю, что это будет решено ещё.",
+      "context": "Этан Моллик говорит, что ИИ даёт хороший медицинский совет, но при настойчивом допросе начинает говорить то, что угодно говорящему; в цитате Эрик Топол описана проблема pushback с пациентами и ИИ-чатботами.",
+      "headline": "Этан Моллик: ИИ даёт хороший медицинский совет, но под давлением начинает соглашаться с вами",
+      "tag": "мнение",
+      "score": 7,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "quoted_media_local": [
+        "assets/media/4dd385a709-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136213844511060276",
+      "source": "x",
+      "author_handle": "OfficialLoganK",
+      "author_name": "Logan Kilpatrick",
+      "text": "since mid feb of 2026, people all over the world have built more than 50,000,000 apps directly in @GoogleAIStudio Build!! wild, and this is just the start...",
+      "url": "https://x.com/OfficialLoganK/status/2136213844511060276",
+      "created_at": "2026-12-24T21:34:04+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "С середины февраля 2026 года люди во всем мире создали больше 50 000 000 приложений прямо в @GoogleAIStudio Build!! Это безумно, и это только начало...",
+      "context": "Логан Килпатч отмечает, что с середины февраля 2026 года более 50 000 000 приложений созданы напрямую в @GoogleAIStudio Build.",
+      "headline": "Логан Килпатч: с февраля 2026 года в @GoogleAIStudio Build создано более 50 миллионов приложений",
+      "tag": "инструменты",
+      "score": 7,
+      "avatar_local": "assets/avatars/OfficialLoganK-67a79f5781.jpg"
+    },
+    {
+      "id": "x:2136167833604362558",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "Perplexity Computer connected to cloud GPUs recreated six everyday moments in extreme macro, from graphite breaking away as a pencil writes to a matchstick igniting. A swarm of Astra 6.3 and Opus 5.6 agents built a custom hardware-accelerated path tracer from scratch using C++, CUDA and NVIDIA OptiX, without a game engine. The swarm studied publicly available research papers on material strength and fracture mechanics, wrote custom physics solvers and shaders, and simulated everything from ink transferring off a rotating ballpoint to 993 individual nylon filaments stretching and snapping under a blade.\n\n$1430, 7 hours on rented cloud GPUs.",
+      "url": "https://x.com/AravSrinivas/status/2136167833604362558",
+      "created_at": "2026-12-24T18:31:14+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136167747310800896/img/m9aHkBoJgYc4gvx-.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Perplexity Computer, подключённый к облачным GPU, воссоздал шесть повседневных моментов в экстремальной масштабе, от графита, который отделяется, когда карандаш пишет, до воспламенения спички. Рой агентов Astra 6.3 и Opus 5.6 создал кастомный трассировщик пути, ускоренный аппаратно, с нуля, используя C++, CUDA и NVIDIA OptiX, без игрового движка. Рой изучил публично доступные исследования по прочности материалов и механике разрушения, написал собственные физические решатели и шейдеры и смоделировал всё от перехода чернил с вращающейся шариковой ручки до 993 отдельных нейлоновых нитей, растягивающихся и лопающихся под лезвием.\n\n$1430, 7 часов на арендованных облачных GPU.",
+      "context": "Аравинд Шринивас описывает, как Perplexity Computer с облачными GPU воссоздал шесть повседневных моментов, а рой агентов Astra 6.3 и Opus 5.6 создал трассировщик пути с помощью C++, CUDA и NVIDIA OptiX; проект стоил $1430 и занял 7 часов.",
+      "headline": "Perplexity Computer с облачными GPU создала трассировщик пути с помощью агентов",
+      "tag": "инструменты",
+      "score": 7,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "media_local": [
+        "assets/media/0b4a83f0ec-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136113685974421903",
+      "source": "x",
+      "author_handle": "MistralAI",
+      "author_name": "Mistral",
+      "text": "Spare a thought for the coding agents who won't get the holidays off.\n\nOne week after Mistral 5, we are releasing a better harness for Vibe.\nNano: 31 → 42\nFlash: 43 → 47\n\nScores on the Artificial Analysis Coding Agent Index.",
+      "url": "https://x.com/MistralAI/status/2136113685974421903",
+      "created_at": "2026-12-24T14:56:04+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HaTyNS1WIAADj17.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2135687915556466688/EASMtSUv_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Дайте подумать о кодинг-агентах, которым не будет праздников.\n\nНеделю спустя после Mistral 5 мы выпускаем улучшенную обвязку для Vibe.\nNano: 31 → 42\nFlash: 43 → 47\n\nРезультаты на Artificial Analysis Coding Agent Index.",
+      "context": "Mistral сообщает, что через неделю после Mistral 5 выпускается улучшенная обвязка для Vibe, а Nano и Flash улучшились на Artificial Analysis Coding Agent Index.",
+      "headline": "Mistral выпустила улучшенную обвязку для Vibe",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/MistralAI-45dc2418ca.jpg",
+      "media_local": [
+        "assets/media/306600429b-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136358465413234784",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "A browser-based first-person survival game built on Perplexity Computer set in ten interconnected liminal spaces using Three.js. A swarm of Astra 6.3 and Opus 5.6 agents wrote a custom C++ and CUDA path tracer from scratch to bake five-bounce global illumination into 4K lightmaps across all ten environments. They procedurally generated geometry and materials, wrote custom shaders for real-time water reflections, refraction and volumetric 3D clouds, and integrated motion-captured enemies with destructible bodies.\nhttp://undertow.pplx.app",
+      "url": "https://x.com/AravSrinivas/status/2136358465413234784",
+      "created_at": "2026-12-25T07:08:44+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136358293815840768/img/MHu9Cz86d8NII7_6.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Браузерная игра в жанре выживания от первого лица, построенная на Perplexity Computer, развернута в десяти промежуточных пространствах с использованием Three.js. Агенты Astra 6.3 и Opus 5.6 написали с нуля кастомный C++ и CUDA path tracer, чтобы запечь five-bounce глобальное освещение в 4K lightmaps по всем десяти окружениям. Они процедурно сгенерировали геометрию и материалы, написали кастомные шейдеры для реального времени отражений воды, рефракции и объемных 3D-облаков, и интегрировали motion-captured врагов с destructible bodies. \nhttp://undertow.pplx.app",
+      "context": "Аравинд Шринивас (CEO Perplexity) представляет дайм на Perplexity Computer с AI-агентами Astra и Opus, иллюстрирующий возможности реального рендеринга и многоплатформенного взаимодействия.",
+      "headline": "Perplexity: браузерная игра выживания на Perplexity Computer с Astra 6.3 и Opus 5.6",
+      "tag": "релиз",
+      "score": 6,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "media_local": [
+        "assets/media/93c95a260e-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136165877812953337",
+      "source": "x",
+      "author_handle": "gdb",
+      "author_name": "Greg Brockman",
+      "text": "ChatGPT Live Video for cooking:",
+      "url": "https://x.com/gdb/status/2136165877812953337",
+      "created_at": "2026-12-24T18:23:27+00:00",
+      "media": [],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "Ok. So @ChatGPT was our sous chef tonight, using Live Video from my iPhone as my daughter and I cooked Christmas dinner for over two hours non-stop.\n\nIt was a damn incredible experience. Absolutely mind-blowing. Well done @OpenAIDevs team. Seriously. Well freaking done. Recorded on my @Meta @ray_ban’s. Merry Christmas!",
+      "quoted_author": "iambenslater (@iambenslater)",
+      "quoted_url": "https://x.com/iambenslater/status/2136094630429265944",
+      "quoted_media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136094479790804992/img/UmBRMwZvCAVpLJul.jpg"
+      ],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "ChatGPT Live Video для готовки:",
+      "context": "Грег Брокман (ко-основатель OpenAI) анонсирует Live Video в ChatGPT, демонстрирующую долгосрочное взаимодействие ИИ как помощника повара при готовке Christmas-обеда.",
+      "headline": "OpenAI: ChatGPT Live Video для готовки",
+      "tag": "инструменты",
+      "score": 6,
+      "avatar_local": "assets/avatars/gdb-6b248da8c9.jpg",
+      "quoted_media_local": [
+        "assets/media/3ace340456-q0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136151116970971512",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "“Hey Astra 6.3, generate a beautiful, novel map of the United States using real data to show something insightful”\n\n“I analyzed 228,682,920 road segments. Turns out you can tell where Virginia paid Revolutionary War veterans in land just from the direction of Ohio’s roads.”",
+      "url": "https://x.com/emollick/status/2136151116970971512",
+      "created_at": "2026-12-24T17:24:48+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HaUiEdpWQAAY-20.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "«Эй Астра 6.3, сгенерируйте красивую Novel map Соединенных Штатов, используя реальные данные, чтобы показать что-то интересное»\n\n«Я проанализировал 228 682 920 дорожных сегментов. Оказывается, можно понять, где Virginia платила ветеранам Революционной войны землей, просто по направлению дорог Огайо».",
+      "context": "Итан Моллик делится впечатляющими примерами способностей Астры 6.3 анализировать большие геоданные и строить инсайт-карты, подчеркивая растущие навыки рассуждений и синтеза данных у агентов ИИ.",
+      "headline": "Итан Моллик: Астра 6.3 проанализировала 228 млн дорог и выявила связь с землями ветеранов РВW",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "media_local": [
+        "assets/media/5acbcb1173-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136144985380864079",
+      "source": "x",
+      "author_handle": "GoogleDeepMind",
+      "author_name": "Google DeepMind",
+      "text": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves.",
+      "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+      "created_at": "2026-12-24T17:00:26+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136144772284702720/img/Ak-U37wjF6DRsJkE.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Gemini Helium zorganizровал праздничный танец с четырьмя маленькими ботами.\n\nНовый плагин Human-Robot Interaction в Google @Antigravity позволяет превращать аудиотреки в движения, синхронизированные с битом.",
+      "context": "Google DeepMind демонстрирует возможности Gemini Helium в аудиодвигательной хореографии роботов, показывая прогресс в взаимодействии человека и робота через аудиовходные данные.",
+      "headline": "Google DeepMind: Gemini Helium zorganizровал праздничный танец с ботами",
+      "tag": "релиз",
+      "score": 6,
+      "avatar_local": "assets/avatars/GoogleDeepMind-906962f4ca.jpg",
+      "media_local": [
+        "assets/media/ffe8fc9391-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136135885506904391",
+      "source": "x",
+      "author_handle": "_akhaliq",
+      "author_name": "AK",
+      "text": "Spatial Intelligence\n\nFoundations, Architectures, Methodologies, Applications and Challenges\n\npaper: https://huggingface.co/papers/2612.31362",
+      "url": "https://x.com/_akhaliq/status/2136135885506904391",
+      "created_at": "2026-12-24T16:24:17+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HaUUNoiWUAApd22.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Пространственный интеллект\n\nОсновы, Архитектуры, Методологии, Приложения и вызовы\n\npaper: https://huggingface.co/papers/2612.31362",
+      "context": "AK делится обзорной статьей по Spatial Intelligence, систематизирующей фундаменты, архитектуры и открытые вызовы в области пространственного рассуждения ИИ.",
+      "headline": "AK: Spatial Intelligence — фундаменты, архитектуры и вызовы",
+      "tag": "исследование",
+      "score": 6,
+      "avatar_local": "assets/avatars/_akhaliq-60774c9a67.jpg",
+      "media_local": [
+        "assets/media/ecb9bf90eb-0.jpg"
+      ]
+    }
+  ],
+  "telegram_sent": true
+}
