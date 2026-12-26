@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "x:2136510272278008137",
+      "source": "x",
+      "author_handle": "AravSrinivas",
+      "author_name": "Aravind Srinivas",
+      "text": "A 3D simulation of Arctic wolves to test fur mechanics and physics built by a swarm of Astra 6.3 and Opus 5.6 agents on Perplexity Computer Multiagent mode.  The agents simulated nearly five million strands of fur on the adult wolf alone, accounting for wind, inertia, wet hair clumping and the forces that fling water droplets off the wolf as it shakes itself dry.",
+      "url": "https://x.com/AravSrinivas/status/2136510272278008137",
+      "created_at": "2026-12-25T17:11:58+00:00",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136510142946615297/img/nXnCFt2Qt5AT8dn2.jpg"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "3D-симуляция арктических волков для тестирования механики и физики шерсти, построенная стайью агентов Astra 6.3 и Opus 5.6 на Perplexity Computer Multiagent mode. Агенты смоделили почти пять миллионов шерстяных волос на взрослой волке, учитывая ветер, инерцию, скопление мокрых прядей и силы, выбрасывающие воду с волка при содрожении.",
+      "context": "CEO Perplexity Aravind Srinivas демонстрирует возможности режима Computer Multiagent, где агенты моделируют физику волчьей шерсти в 3D.",
+      "headline": "Perplexity: 3D-симуляция арктических волков стайью агентов Astra 6.3 и Opus 5.6 Multiagent mode",
+      "tag": "релиз",
+      "score": 7,
+      "avatar_local": "assets/avatars/AravSrinivas-275f2e7839.jpg",
+      "media_local": [
+        "assets/media/b9260f4221-0.jpg"
+      ]
+    },
+    {
+      "id": "x:2136702976282567041",
+      "source": "x",
+      "author_handle": "emollick",
+      "author_name": "Ethan Mollick",
+      "text": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what human reviewers want to read\n\nThe Frankenpaper where AI tries to address every possible concern is one such mismatch. https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating?r=i5f7&utm_medium=ios",
+      "url": "https://x.com/emollick/status/2136702976282567041",
+      "created_at": "2026-12-26T05:57:42+00:00",
+      "media": [
+        "https://pbs.twimg.com/media/HacYB_yWoAAN_ki.jpg?name=orig",
+        "https://pbs.twimg.com/media/HacYB_zWMAAAgJC.jpg?name=orig"
+      ],
+      "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_200x200.jpg",
+      "is_reply": false,
+      "is_retweet": false,
+      "quoted_text": "",
+      "quoted_author": "",
+      "quoted_url": "",
+      "quoted_media": [],
+      "article_title": "",
+      "article_blocks": [],
+      "translation": "Мнения экономиста Джоша Ганса о написании множества научных статей с использованием ИИ, включая несовместимость того, как ИИ оформляет результаты, и то, что ожидают читатели-рецензенты. \\n\\nFrankenpaper, где ИИ пытается учесть все possible concerns, — еще один такой mismatch. https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating?r=i5f7&utm_medium=ios",
+      "context": "Ethan Mollick делится мнением Джоша Ганса об использовании ИИ в научных статьях, указывая на несовместимость между тем, как ИИ пишет результаты, и ожиданиями рецензентов.",
+      "headline": "Итан Моллик: мысли экономиста Джоша Ганса о несовместимости ИИ и ожиданий рецензентов при написании статьях",
+      "tag": "мнение",
+      "score": 6,
+      "avatar_local": "assets/avatars/emollick-0464a80efa.jpg",
+      "media_local": [
+        "assets/media/aab214e002-0.jpg",
+        "assets/media/aab214e002-1.jpg"
+      ]
+    }
+  ],
+  "telegram_sent": true
+}

@@ -40,5 +40,90 @@
     "quoted_media": [],
     "article_title": "",
     "article_blocks": []
+  },
+  {
+    "id": "x:2136636911665947119",
+    "source": "x",
+    "author_handle": "ClementDelangue",
+    "author_name": "clem 🤗",
+    "text": "Correct.\n\nAdding all sorts of biases and extra controls adds more risk, in particular one of overconcentration of power\n\nKlaus (@askKlaus)\n\nHUGGING FACE CEO CLÉMENT DELANGUE SAYS FRONTIER LAB GUARDRAILS ARE \"AI VIRTUE SIGNALING\"\n\n\"it makes the world more unsafe. it's the perfect example of what i call 'ai virtue signaling.'\"\n\n\"the defenders are not able to use it either. when it comes to the attackers, it's very easy for them to jailbreak these guardrails.\"\n\n\"it actually hurts more the good guys than the bad guys.\"\n\nVideo\n\n— http://nitter.mizuki.st/askKlaus/status/2136204774504640977#m",
+    "url": "https://x.com/ClementDelangue/status/2136636911665947119",
+    "created_at": "2026-12-26T01:35:11+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2136204720192573440/img/0NHCrl1ebESyd0L0.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_400x400.png",
+    "is_reply": false,
+    "is_retweet": true,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2136698840682226117",
+    "source": "x",
+    "author_handle": "AravSrinivas",
+    "author_name": "Aravind Srinivas",
+    "text": "Passed 1T tokens (just Mac App and CLI) within a week of launch. Good start on a new domain for us. More to come!\n\nPerplexity (@perplexity_ai)\n\nIntroducing Perplexity for Engineering.\n\nPerplexity is now a coding agent across local dev environments, remote machines, and the cloud.\n\nIt orchestrates frontier models and persistent Teammates from a single workspace.\n\nVideo\n\n— http://nitter.mizuki.st/perplexity_ai/status/2133618005741645871#m",
+    "url": "https://x.com/AravSrinivas/status/2136698840682226117",
+    "created_at": "2026-12-26T05:41:16+00:00",
+    "media": [
+      "https://pbs.twimg.com/amplify_video_thumb/2133617952310403072/img/G_S5FlHWFOy4--_l.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2136702976282567041",
+    "source": "x",
+    "author_handle": "emollick",
+    "author_name": "Ethan Mollick",
+    "text": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what human reviewers want to read\n\nThe Frankenpaper where AI tries to address every possible concern is one such mismatch. joshuagans.substack.com/p/my…",
+    "url": "https://x.com/emollick/status/2136702976282567041",
+    "created_at": "2026-12-26T05:57:42+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HacYB_yWoAAN_ki.jpg",
+      "https://pbs.twimg.com/media/HacYB_zWMAAAgJC.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
+  },
+  {
+    "id": "x:2136772170483482774",
+    "source": "x",
+    "author_handle": "swyx",
+    "author_name": "swyx (@thinkymachines shill account)",
+    "text": "elon confirmed link in top post is not deboosted for \"over a year\". i was calling this out in late 2024.\n\nmost social media received wisdom is cargo culting\n\n\"last post went viral because we turned around three times and sneezed when mercury was in retrograde\"\n\nfuck that life. poast your best shit at all times in ways that future you would be proud. the lion does not concern himself with the posting habits of sheep.\n\nswyx (@thinkymachines shill account) (@swyx)\n\nchoosing 1am friday night to randomly drop alpha that the link in top tweet thing no longer algo deboosts hard\n\nif u have any confidence in your content quality being higher than midtier linkedin slop then link away kings and queens\n\nfor evidence just scroll your own feed for a while and *notice* what % of them are top links\n\n— http://nitter.mizuki.st/swyx/status/1847557205446578694#m",
+    "url": "https://x.com/swyx/status/2136772170483482774",
+    "created_at": "2026-12-26T10:32:39+00:00",
+    "media": [
+      "https://pbs.twimg.com/media/HadWU7CbkAA9MzM.jpg"
+    ],
+    "author_avatar": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+    "is_reply": false,
+    "is_retweet": false,
+    "quoted_text": "",
+    "quoted_author": "",
+    "quoted_url": "",
+    "quoted_media": [],
+    "article_title": "",
+    "article_blocks": []
   }
 ]
